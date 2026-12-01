@@ -391,6 +391,9 @@
   <data name="AncientCanopy" xml:space="preserve">
     <value>Dosel ancestral</value>
   </data>
+  <data name="Archetypes" xml:space="preserve">
+    <value>Arquetipo</value>
+  </data>
   <data name="Archon" xml:space="preserve">
     <value>Arconte</value>
   </data>
@@ -409,6 +412,69 @@
   <data name="Armor_Body" xml:space="preserve">
     <value>Cuerpo</value>
   </data>
+  <data name="Armor_Body_Alchemist" xml:space="preserve">
+    <value>Abrigo de académico</value>
+  </data>
+  <data name="Armor_Body_Archon" xml:space="preserve">
+    <value>Manto del laberinto</value>
+  </data>
+  <data name="Armor_Body_Army" xml:space="preserve">
+    <value>Camisa de batalla</value>
+  </data>
+  <data name="Armor_Body_Challenger" xml:space="preserve">
+    <value>Armadura de pugilista</value>
+  </data>
+  <data name="Armor_Body_CrimsonGuard" xml:space="preserve">
+    <value>Placa de la guardia carmesí</value>
+  </data>
+  <data name="Armor_Body_Engineer" xml:space="preserve">
+    <value>Armadura de técnico</value>
+  </data>
+  <data name="Armor_Body_Explorer" xml:space="preserve">
+    <value>Túnica de caminarreinos</value>
+  </data>
+  <data name="Armor_Body_FaeRoyalGuard" xml:space="preserve">
+    <value>Armadura de realeza feérica</value>
+  </data>
+  <data name="Armor_Body_Gunslinger" xml:space="preserve">
+    <value>Andrajos de mediodía</value>
+  </data>
+  <data name="Armor_Body_Handler" xml:space="preserve">
+    <value>Ropa de entrenador</value>
+  </data>
+  <data name="Armor_Body_Hunter" xml:space="preserve">
+    <value>Ropaje de cazador nocturno</value>
+  </data>
+  <data name="Armor_Body_Invader" xml:space="preserve">
+    <value>Pechera de dendroide</value>
+  </data>
+  <data name="Armor_Body_Invoker" xml:space="preserve">
+    <value>Manto del discípulo</value>
+  </data>
+  <data name="Armor_Body_Leto2" xml:space="preserve">
+    <value>Armadura de Leto vers. II</value>
+  </data>
+  <data name="Armor_Body_Medic" xml:space="preserve">
+    <value>Abrigo de médico de campo</value>
+  </data>
+  <data name="Armor_Body_NerudWarrior" xml:space="preserve">
+    <value>Chasis phetyr</value>
+  </data>
+  <data name="Armor_Body_RedWidow" xml:space="preserve">
+    <value>Atuendo de viuda roja</value>
+  </data>
+  <data name="Armor_Body_Ritualist" xml:space="preserve">
+    <value>Abrigo de fanático</value>
+  </data>
+  <data name="Armor_Body_SpaceWorker" xml:space="preserve">
+    <value>Cuerpo de trabajador espacial</value>
+  </data>
+  <data name="Armor_Body_Summoner" xml:space="preserve">
+    <value>Jaula anudada</value>
+  </data>
+  <data name="Armor_Body_Warden" xml:space="preserve">
+    <value>Vestimentas con nanoplacas</value>
+  </data>
   <data name="Armor_Challenger" xml:space="preserve">
     <value>Pugilista</value>
   </data>
@@ -421,11 +487,224 @@
   <data name="Armor_Gloves" xml:space="preserve">
     <value>Guantes</value>
   </data>
+  <data name="Armor_Gloves_Alchemist" xml:space="preserve">
+    <value>Guantes de académico</value>
+  </data>
+  <data name="Armor_Gloves_Archon" xml:space="preserve">
+    <value>Guanteletes del laberinto</value>
+  </data>
+  <data name="Armor_Gloves_Army" xml:space="preserve">
+    <value>Guantes de batalla</value>
+  </data>
+  <data name="Armor_Gloves_Challenger" xml:space="preserve">
+    <value>Guantes de pugilista</value>
+  </data>
+  <data name="Armor_Gloves_CrimsonGuard" xml:space="preserve">
+    <value>Guanteletes de la guardia carmesí</value>
+  </data>
+  <data name="Armor_Gloves_Engineer" xml:space="preserve">
+    <value>Guantes de técnico</value>
+  </data>
+  <data name="Armor_Gloves_Explorer" xml:space="preserve">
+    <value>Guantes de caminarreinos</value>
+  </data>
+  <data name="Armor_Gloves_FaeRoyalGuard" xml:space="preserve">
+    <value>Brazales de realeza feérica</value>
+  </data>
+  <data name="Armor_Gloves_Gunslinger" xml:space="preserve">
+    <value>Guardabrazos de mediodía</value>
+  </data>
+  <data name="Armor_Gloves_Handler" xml:space="preserve">
+    <value>Brazales de entrenador</value>
+  </data>
+  <data name="Armor_Gloves_Hunter" xml:space="preserve">
+    <value>Guantes de cazador nocturno</value>
+  </data>
+  <data name="Armor_Gloves_Invader" xml:space="preserve">
+    <value>Puños de dendroide</value>
+  </data>
+  <data name="Armor_Gloves_Invoker" xml:space="preserve">
+    <value>Brazales del discípulo</value>
+  </data>
+  <data name="Armor_Gloves_Leto2" xml:space="preserve">
+    <value>Guantes de Leto vers. II</value>
+  </data>
+  <data name="Armor_Gloves_Medic" xml:space="preserve">
+    <value>Guantes de médico de campo</value>
+  </data>
+  <data name="Armor_Gloves_NerudWarrior" xml:space="preserve">
+    <value>Trituradores phetyr</value>
+  </data>
+  <data name="Armor_Gloves_RedWidow" xml:space="preserve">
+    <value>Brazales de viuda roja</value>
+  </data>
+  <data name="Armor_Gloves_Ritualist" xml:space="preserve">
+    <value>Vendas de fanático</value>
+  </data>
+  <data name="Armor_Gloves_SpaceWorker" xml:space="preserve">
+    <value>Guantes de trabajador espacial</value>
+  </data>
+  <data name="Armor_Gloves_Summoner" xml:space="preserve">
+    <value>Guantes anudados</value>
+  </data>
+  <data name="Armor_Gloves_Warden" xml:space="preserve">
+    <value>Manos con nanoplacas</value>
+  </data>
   <data name="Armor_Head" xml:space="preserve">
     <value>Cabeza</value>
   </data>
+  <data name="Armor_Head_Alchemist" xml:space="preserve">
+    <value>Sombrero de académico</value>
+  </data>
+  <data name="Armor_Head_Archon" xml:space="preserve">
+    <value>Placa frontal del laberinto</value>
+  </data>
+  <data name="Armor_Head_Army" xml:space="preserve">
+    <value>Yelmo de batalla</value>
+  </data>
+  <data name="Armor_Head_BloodlessCrown" xml:space="preserve">
+    <value>Corona sin sangre</value>
+  </data>
+  <data name="Armor_Head_Challenger" xml:space="preserve">
+    <value>Yelmo de pugilista</value>
+  </data>
+  <data name="Armor_Head_CrimsonGuard" xml:space="preserve">
+    <value>Mortaja de guardia carmesí</value>
+  </data>
+  <data name="Armor_Head_Engineer" xml:space="preserve">
+    <value>Yelmo de técnico</value>
+  </data>
+  <data name="Armor_Head_Explorer" xml:space="preserve">
+    <value>Boina de caminarreinos</value>
+  </data>
+  <data name="Armor_Head_FaeRoyalGuard" xml:space="preserve">
+    <value>Celada de realeza feérica</value>
+  </data>
+  <data name="Armor_Head_Gunslinger" xml:space="preserve">
+    <value>Sombrero de mediodía</value>
+  </data>
+  <data name="Armor_Head_Handler" xml:space="preserve">
+    <value>Gorra de entrenador</value>
+  </data>
+  <data name="Armor_Head_Hunter" xml:space="preserve">
+    <value>Velo de cazador nocturno</value>
+  </data>
+  <data name="Armor_Head_Invader" xml:space="preserve">
+    <value>Máscara de dendroide</value>
+  </data>
+  <data name="Armor_Head_Invoker" xml:space="preserve">
+    <value>Tocado de discípulo</value>
+  </data>
+  <data name="Armor_Head_Leto2" xml:space="preserve">
+    <value>Yelmo de Leto vers. II</value>
+  </data>
+  <data name="Armor_Head_LodestoneCrown" xml:space="preserve">
+    <value>Corona de piedra imán</value>
+  </data>
+  <data name="Armor_Head_Medic" xml:space="preserve">
+    <value>Máscara de médico de campo</value>
+  </data>
+  <data name="Armor_Head_MudtoothsHat" xml:space="preserve">
+    <value>Sombrero de Colmillo Fangoso</value>
+  </data>
+  <data name="Armor_Head_NerudWarrior" xml:space="preserve">
+    <value>Sensor phetyr</value>
+  </data>
+  <data name="Armor_Head_PilotsHelm" xml:space="preserve">
+    <value>Casco de navegante</value>
+  </data>
+  <data name="Armor_Head_RedPrince" xml:space="preserve">
+    <value>Corona del Príncipe Rojo</value>
+  </data>
+  <data name="Armor_Head_RedWidow" xml:space="preserve">
+    <value>Tocado de viuda roja</value>
+  </data>
+  <data name="Armor_Head_Ritualist" xml:space="preserve">
+    <value>Sombrero de fanático</value>
+  </data>
+  <data name="Armor_Head_SpaceWorker" xml:space="preserve">
+    <value>Máscara de trabajador espacial</value>
+  </data>
+  <data name="Armor_Head_Summoner" xml:space="preserve">
+    <value>Casco anudado</value>
+  </data>
+  <data name="Armor_Head_TopHat" xml:space="preserve">
+    <value>Adorno excelente</value>
+  </data>
+  <data name="Armor_Head_TrueCrimsonCrown" xml:space="preserve">
+    <value>Auténtica corona carmesí</value>
+  </data>
+  <data name="Armor_Head_Warden" xml:space="preserve">
+    <value>Transmisor con nanoplacas</value>
+  </data>
+  <data name="Armor_Head_WeldingGoggles" xml:space="preserve">
+    <value>Gafas de soldar</value>
+  </data>
   <data name="Armor_Legs" xml:space="preserve">
     <value>Piernas</value>
+  </data>
+  <data name="Armor_Legs_Alchemist" xml:space="preserve">
+    <value>Pantalones de académico</value>
+  </data>
+  <data name="Armor_Legs_Archon" xml:space="preserve">
+    <value>Botines del laberinto</value>
+  </data>
+  <data name="Armor_Legs_Army" xml:space="preserve">
+    <value>Pantalones de batalla</value>
+  </data>
+  <data name="Armor_Legs_Challenger" xml:space="preserve">
+    <value>Botas de pugilista</value>
+  </data>
+  <data name="Armor_Legs_CrimsonGuard" xml:space="preserve">
+    <value>Escarpes de la guardia carmesí</value>
+  </data>
+  <data name="Armor_Legs_Engineer" xml:space="preserve">
+    <value>Grebas de técnico</value>
+  </data>
+  <data name="Armor_Legs_Explorer" xml:space="preserve">
+    <value>Pantalones de caminarreinos</value>
+  </data>
+  <data name="Armor_Legs_FaeRoyalGuard" xml:space="preserve">
+    <value>Grebas de realeza feérica</value>
+  </data>
+  <data name="Armor_Legs_Gunslinger" xml:space="preserve">
+    <value>Calzado de mediodía</value>
+  </data>
+  <data name="Armor_Legs_Handler" xml:space="preserve">
+    <value>Botas de trabajo de entrenador</value>
+  </data>
+  <data name="Armor_Legs_Hunter" xml:space="preserve">
+    <value>Pantalones de cazador nocturno</value>
+  </data>
+  <data name="Armor_Legs_Invader" xml:space="preserve">
+    <value>Grebas de dendroide</value>
+  </data>
+  <data name="Armor_Legs_Invoker" xml:space="preserve">
+    <value>Grebas del discípulo</value>
+  </data>
+  <data name="Armor_Legs_Leto2" xml:space="preserve">
+    <value>Grebas de Leto vers. II</value>
+  </data>
+  <data name="Armor_Legs_Medic" xml:space="preserve">
+    <value>Pantalones de médico de campo</value>
+  </data>
+  <data name="Armor_Legs_NerudWarrior" xml:space="preserve">
+    <value>Locomotor phetyr</value>
+  </data>
+  <data name="Armor_Legs_RedWidow" xml:space="preserve">
+    <value>Grebas de viuda roja</value>
+  </data>
+  <data name="Armor_Legs_Ritualist" xml:space="preserve">
+    <value>Botas náuticas de fanático</value>
+  </data>
+  <data name="Armor_Legs_SpaceWorker" xml:space="preserve">
+    <value>Piernas de trabajador espacial</value>
+  </data>
+  <data name="Armor_Legs_Summoner" xml:space="preserve">
+    <value>Grebas anudadas</value>
+  </data>
+  <data name="Armor_Legs_Warden" xml:space="preserve">
+    <value>Cintura con nanoplacas</value>
   </data>
   <data name="Armor_Leto2" xml:space="preserve">
     <value>Armadura de Leto vers. II</value>
@@ -641,7 +920,7 @@
     <value>Barrio abandonado</value>
   </data>
   <data name="Gems" xml:space="preserve">
-    <value>Mutadores</value>
+    <value>Mutador</value>
   </data>
   <data name="GildedChambers" xml:space="preserve">
     <value>Cámaras Doradas</value>
@@ -956,7 +1235,7 @@
     <value>Señor de las armas</value>
   </data>
   <data name="Mods" xml:space="preserve">
-    <value>Modificadores</value>
+    <value>Modificador</value>
   </data>
   <data name="Mod_AbrasiveRounds" xml:space="preserve">
     <value>Munición abrasiva</value>
@@ -2078,7 +2357,7 @@
     <value>Tomo de conocimiento</value>
   </data>
   <data name="Traits" xml:space="preserve">
-    <value>Rasgos</value>
+    <value>Rasgo</value>
   </data>
   <data name="Trait_Affliction" xml:space="preserve">
     <value>Aflicción</value>
@@ -2216,7 +2495,7 @@
     <value>Base 13</value>
   </data>
   <data name="Weapons" xml:space="preserve">
-    <value>Armas</value>
+    <value>Arma</value>
   </data>
   <data name="Weapon_AbyssalHook" xml:space="preserve">
     <value>Gancho abisal</value>

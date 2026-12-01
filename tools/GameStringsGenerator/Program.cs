@@ -18,6 +18,7 @@ using Microsoft.Win32;
 //   3. Translate that localization key with each language's Remnant2.locres.
 // An entry whose comment pins it to a localization key ("loc:[namespace]key") skips steps 1 and 2.
 // --pin-locations adds those pins for location names, using the keys saved with zone labels.
+// --pin-assets adds them for entries matched in step 1.
 
 var opts = Options.Parse(args);
 if (opts == null) return 1;
@@ -176,6 +177,26 @@ foreach (var (name, english) in neutral)
     report.Add($"{name}\tok\t{r.Method}\t{Tsv(english)}\t{Tsv(en[r.Keys[0]])}\t{string.Join(" ", r.Keys.Select(k => $"[{k.Item1}]{k.Item2}"))}");
 }
 
+// ---- Pin asset matches (--pin-assets) ------------------------------------------------------------
+// An asset match may find several keys with the same English text (e.g. an item's name and its
+// pickup text). Pin one only if it gives the translation chosen below in every language, so pinning
+// never changes a translation.
+var assetPins = new Dictionary<string, (string Ns, string Key)>();
+var assetPinSkipped = new List<string>();
+var pinnedAssets = 0;
+if (opts.PinAssets)
+{
+    foreach (var (name, r) in resolved)
+    {
+        if (!r.Method.StartsWith("asset") || pins.ContainsKey(name)) continue;
+        var chosen = locres.Values.Select(t => (Table: t, Text: Translate(r.Keys, t).Text)).ToList();
+        var key = r.Keys.FirstOrDefault(k => chosen.All(c => (c.Table.TryGetValue(k, out var t) ? t.Trim() : null) is var own
+            && (c.Text == null ? string.IsNullOrEmpty(own) : own == c.Text)));
+        if (key != default) assetPins[name] = key;
+        else assetPinSkipped.Add(name);
+    }
+}
+
 // ---- Write each language's resx ------------------------------------------------------------------
 var summary = new List<string>();
 // The neutral GameStrings.resx is English; updating it brings names in line with the game's
@@ -204,18 +225,22 @@ foreach (var file in resxFiles)
         .ToDictionary(d => (string)d.Attribute("name")!);
     int added = 0, changed = 0, same = 0, missing = 0, conflicts = 0;
 
+    if (file == neutralPath)
+    {
+        foreach (var (name, key) in assetPins)
+            if (dataByName.TryGetValue(name, out var data) && data.Element("comment") == null)
+            {
+                SetPin(data, key);
+                pinnedAssets++;
+            }
+    }
+
     foreach (var (name, r) in resolved)
     {
         // Several loc keys can share one English text; take the most common translation.
-        var votes = r.Keys.Select(k => table.TryGetValue(k, out var t) ? t.Trim() : null)
-            .Where(t => !string.IsNullOrEmpty(t)).GroupBy(t => t!).OrderByDescending(g => g.Count()).ToList();
-        if (votes.Count == 0) { missing++; continue; }
-        if (votes.Count > 1)
-        {
-            conflicts++;
-            if (votes[0].Count() == votes[1].Count()) continue; // genuinely ambiguous, keep what we have
-        }
-        var text = votes[0].Key;
+        var (text, conflict) = Translate(r.Keys, table);
+        if (conflict) conflicts++;
+        if (text == null) { if (!conflict) missing++; continue; }
 
         if (dataByName.TryGetValue(name, out var data))
         {
@@ -234,7 +259,12 @@ foreach (var file in resxFiles)
     }
 
     summary.Add($"{lang,-8} added {added,4}, changed {changed,4}, unchanged {same,4}, not in game {missing,4}, conflicting {conflicts,3}, duplicates removed {removed,3}, keys renamed {renamed}");
-    if ((added > 0 || changed > 0 || removed > 0 || renamed > 0) && !opts.DryRun) SaveResx(doc, file);
+    if ((added > 0 || changed > 0 || removed > 0 || renamed > 0 || (file == neutralPath && pinnedAssets > 0)) && !opts.DryRun) SaveResx(doc, file);
+}
+if (opts.PinAssets)
+{
+    Console.WriteLine($"Pinned {pinnedAssets} asset matches to their localization key; {assetPinSkipped.Count} not pinned because no single key gives the same text in every language.");
+    if (assetPinSkipped.Count > 0) Console.WriteLine($"  Not pinned: {string.Join(", ", assetPinSkipped)}");
 }
 
 var ok = report.Count(l => l.Contains("\tok\t"));
@@ -299,18 +329,6 @@ static int PinLocations(List<string> saveDirs, string localesDir, bool dryRun)
     var problems = new List<string>();
     var pinByText = new Dictionary<string, (string Ns, string Key)>(StringComparer.Ordinal);
 
-    void Pin(XElement data, (string Ns, string Key) key)
-    {
-        var comment = data.Element("comment");
-        if (comment != null) comment.Value = FormatPin(key);
-        else
-        {
-            var value = data.Element("value")!;
-            var indent = value.PreviousNode is XText ws && string.IsNullOrWhiteSpace(ws.Value) ? ws.Value : "\n    ";
-            value.AddAfterSelf(new XText(indent), new XElement("comment", FormatPin(key)));
-        }
-    }
-
     foreach (var (name, keys) in found.OrderBy(f => f.Key, StringComparer.Ordinal))
     {
         if (keys.Count > 1)
@@ -339,7 +357,7 @@ static int PinLocations(List<string> saveDirs, string localesDir, bool dryRun)
             problems.Add($"{name}: English is \"{english}\" but the game calls the zone \"{text}\"; not pinned");
             continue;
         }
-        Pin(data, key);
+        SetPin(data, key);
         pinned++;
     }
 
@@ -354,7 +372,7 @@ static int PinLocations(List<string> saveDirs, string localesDir, bool dryRun)
             if (found.ContainsKey(name) || !dataByName.TryGetValue(name, out var data) || data.Element("comment") != null) continue;
             if (pinByText.TryGetValue(((string?)data.Element("value") ?? "").Trim(), out var key))
             {
-                Pin(data, key);
+                SetPin(data, key);
                 pinned++;
             }
         }
@@ -369,6 +387,29 @@ static int PinLocations(List<string> saveDirs, string localesDir, bool dryRun)
 }
 
 static string FormatPin((string Ns, string Key) key) => $"loc:[{key.Ns}]{key.Key}";
+
+static void SetPin(XElement data, (string Ns, string Key) key)
+{
+    var comment = data.Element("comment");
+    if (comment != null) comment.Value = FormatPin(key);
+    else
+    {
+        var value = data.Element("value")!;
+        var indent = value.PreviousNode is XText ws && string.IsNullOrWhiteSpace(ws.Value) ? ws.Value : "\n    ";
+        value.AddAfterSelf(new XText(indent), new XElement("comment", FormatPin(key)));
+    }
+}
+
+// The translation of a set of keys that share one English text: the most common one. Null when the
+// game has none, or when the keys disagree evenly (conflict).
+static (string? Text, bool Conflict) Translate(List<(string, string)> keys, Dictionary<(string Ns, string Key), string> table)
+{
+    var votes = keys.Select(k => table.TryGetValue(k, out var t) ? t.Trim() : null)
+        .Where(t => !string.IsNullOrEmpty(t)).GroupBy(t => t!).OrderByDescending(g => g.Count()).ToList();
+    if (votes.Count == 0) return (null, false);
+    if (votes.Count > 1 && votes[0].Count() == votes[1].Count()) return (null, true);
+    return (votes[0].Key, votes.Count > 1);
+}
 
 static (string Ns, string Key)? ParsePin(string? comment)
 {
@@ -563,7 +604,7 @@ class Options
 {
     public string AesKey = "";
     public string? GameDir, LocalesDir, ReportPath;
-    public bool DryRun, KeepExisting, SkipEnglish;
+    public bool DryRun, KeepExisting, SkipEnglish, PinAssets;
     public List<string> PinSaveDirs = new();
 
     public static Options? Parse(string[] args)
@@ -583,6 +624,7 @@ class Options
                 case "--keep-existing": o.KeepExisting = true; break;
                 case "--skip-english": o.SkipEnglish = true; break;
                 case "--pin-locations": o.PinSaveDirs.Add(Next()); break;
+                case "--pin-assets": o.PinAssets = true; break;
                 default:
                     Console.Error.WriteLine($"Unknown argument {args[i]}");
                     Usage();
@@ -593,6 +635,11 @@ class Options
         {
             Console.Error.WriteLine("No AES key. Set REMNANT2_AES_KEY or pass --aes / --aes-file.");
             Usage();
+            return null;
+        }
+        if (o.PinAssets && o.SkipEnglish)
+        {
+            Console.Error.WriteLine("--pin-assets writes the pins to GameStrings.resx, so it can't be used with --skip-english.");
             return null;
         }
         return o;
@@ -611,5 +658,7 @@ class Options
           --pin-locations <dir>  Instead of translating, pin location entries to the localization
                                keys saved with zone labels in this save folder (repeatable; no AES
                                key or game install needed)
+          --pin-assets         Also pin entries matched by asset to the key they matched, so later
+                               runs follow the game's key even if its English text changes
         """);
 }

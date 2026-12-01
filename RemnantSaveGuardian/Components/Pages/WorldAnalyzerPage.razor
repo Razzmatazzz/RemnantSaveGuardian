@@ -473,7 +473,13 @@
     private static void SearchItem(RemnantItem item)
     {
         var itemname = item.Name;
-        if (!Loc.Culture.ToString().StartsWith("en"))
+        // Armor pieces with their own name have their own wiki page.
+        var armorPiece = item.RawType == "Armor" && Loc.GameTHas(item.RawName);
+        if (armorPiece)
+        {
+            itemname = Loc.GameT(item.RawName, new() { { "locale", "en-US" } });
+        }
+        else if (!Loc.Culture.ToString().StartsWith("en"))
         {
             itemname = item.RawName;
             var setFound = false;
@@ -493,11 +499,11 @@
             }
         }
 
-        if (item.RawType == "Armor" && item.IsArmorSet)
+        if (!armorPiece && item.RawType == "Armor" && item.IsArmorSet)
         {
             itemname = itemname?.Substring(0, itemname.IndexOf("(")) + "Set";
         }
-        else if (item.RawType == "Armor")
+        else if (!armorPiece && item.RawType == "Armor")
         {
             itemname = itemname?.Substring(0, itemname.IndexOf(" ("));
         }

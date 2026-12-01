@@ -151,183 +151,245 @@
   </data>
   <data name="Amulet_AbrasiveWhetstone" xml:space="preserve">
     <value>Abrasive Whetstone</value>
+    <comment>loc:[]9702F8A8404AD16BF648089EBFAD267B</comment>
   </data>
   <data name="Amulet_AnkhOfPower" xml:space="preserve">
     <value>Ankh of Power</value>
+    <comment>loc:[]531FD01F46D476DCE8A22EBC92D004DA</comment>
   </data>
   <data name="Amulet_BrokenPocketWatch" xml:space="preserve">
     <value>Broken Pocket Watch</value>
+    <comment>loc:[]1FA32E964128C185DAF9138BC8605FBB</comment>
   </data>
   <data name="Amulet_ButchersFetish" xml:space="preserve">
     <value>Butcher's Fetish</value>
+    <comment>loc:[]49AF2F7440C24876B3A163B8CEF84F53</comment>
   </data>
   <data name="Amulet_ChainsOfAmplification" xml:space="preserve">
     <value>Chains Of Amplification</value>
+    <comment>loc:[]53EA563A4CCCE27FC11DF69507934AA3</comment>
   </data>
   <data name="Amulet_CleansingStone" xml:space="preserve">
     <value>Cleansing Stone</value>
+    <comment>loc:[]D05FA28D4786936740C35D9C7810AFBF</comment>
   </data>
   <data name="Amulet_CoreBooster" xml:space="preserve">
     <value>Core Booster</value>
+    <comment>loc:[]3A52C4FD455ACE9433019E84B1463797</comment>
   </data>
   <data name="Amulet_DaredevilsCharm" xml:space="preserve">
     <value>Daredevil's Charm</value>
+    <comment>loc:[]D37AD3F74084A50134EE99A226F29B3C</comment>
   </data>
   <data name="Amulet_DeathsEmbrace" xml:space="preserve">
     <value>Death's Embrace</value>
+    <comment>loc:[]01E089064E25B39E328652886C477CB0</comment>
   </data>
   <data name="Amulet_DecayedMargin" xml:space="preserve">
     <value>Decayed Margin</value>
+    <comment>loc:[]4E6870FE4F0C51685C546490875CA0B1</comment>
   </data>
   <data name="Amulet_DetonationTrigger" xml:space="preserve">
     <value>Detonation Trigger</value>
+    <comment>loc:[]FF0525334A304FBE5BDB439557DD69D5</comment>
   </data>
   <data name="Amulet_DifferenceEngine" xml:space="preserve">
     <value>Difference Engine</value>
+    <comment>loc:[]3CFFB89C4D45C4FFAA7A9392A3EF522F</comment>
   </data>
   <data name="Amulet_DownwardSpiral" xml:space="preserve">
     <value>Downward Spiral</value>
+    <comment>loc:[]8D90E52C44799EC18ECA2FB8B4F9E135</comment>
   </data>
   <data name="Amulet_EffigyPendant" xml:space="preserve">
     <value>Effigy Pendant</value>
+    <comment>loc:[]6E1924AF472D65D706D501B8A5934DE9</comment>
   </data>
   <data name="Amulet_EffluviumEnhancer" xml:space="preserve">
     <value>Effluvium Enhancer</value>
+    <comment>loc:[]681B4FFC4323A343C2846CBA5976667A</comment>
   </data>
   <data name="Amulet_EmergencySwitch" xml:space="preserve">
     <value>Emergency Switch</value>
+    <comment>loc:[]B866DB3B44D56B8A3628DEBC59D4DAA9</comment>
   </data>
   <data name="Amulet_EnergizedNeckCoil" xml:space="preserve">
     <value>Energized Neck Coil</value>
+    <comment>loc:[]E18F021F46C85BF9C6A2FBA0CA50AB08</comment>
   </data>
   <data name="Amulet_EnergyDiverter" xml:space="preserve">
     <value>Energy Diverter</value>
+    <comment>loc:[]D89498744EDA6531C8C7B18AF46F7F67</comment>
   </data>
   <data name="Amulet_EscalationProtocol" xml:space="preserve">
     <value>Escalation Protocol</value>
+    <comment>loc:[]E282C36040E6AD3B38430C9C79006A8E</comment>
   </data>
   <data name="Amulet_FullMoonCirclet" xml:space="preserve">
     <value>Full Moon Circlet</value>
+    <comment>loc:[]C143EA584CA0A137533A869C352AFB44</comment>
   </data>
   <data name="Amulet_GoldenRibbon" xml:space="preserve">
     <value>Golden Ribbon</value>
+    <comment>loc:[]ADC8082B4977A96202487C9848BF1441</comment>
   </data>
   <data name="Amulet_GunfireSecurityLanyard" xml:space="preserve">
     <value>Gunfire Security Lanyard</value>
+    <comment>loc:[]8DC47FF5460A2745E0374297F91FBA13</comment>
   </data>
   <data name="Amulet_GunslingersCharm" xml:space="preserve">
     <value>Gunslinger's Charm</value>
+    <comment>loc:[]656D41374CCA088237755791DB9754F2</comment>
   </data>
   <data name="Amulet_HallowedEgg" xml:space="preserve">
     <value>Hallowed Egg</value>
+    <comment>loc:[]3C8F884C43C7DAEC6B58A89C06838447</comment>
   </data>
   <data name="Amulet_Hyperconductor" xml:space="preserve">
     <value>Hyperconductor</value>
+    <comment>loc:[]F555D5434CB797117A3AA1A891DA680F</comment>
   </data>
   <data name="Amulet_IndignantFetish" xml:space="preserve">
     <value>Indignant Fetish</value>
+    <comment>loc:[]CE0EB0D6472DD6C36FEE7392417D2D38</comment>
   </data>
   <data name="Amulet_InertOvercharger" xml:space="preserve">
     <value>Inert Overcharger</value>
+    <comment>loc:[]221002394D38089ABCFE60A7C3245446</comment>
   </data>
   <data name="Amulet_InsulationDriver" xml:space="preserve">
     <value>Insulation Driver</value>
+    <comment>loc:[]F921857947EA15100FC009B36C180F59</comment>
   </data>
   <data name="Amulet_JestersBell" xml:space="preserve">
     <value>Jester's Bell</value>
+    <comment>loc:[]2749ABEB47AC04CF857426A87A56876E</comment>
   </data>
   <data name="Amulet_KineticShieldExchanger" xml:space="preserve">
     <value>Kinetic Shield Exchanger</value>
+    <comment>loc:[]503530AF4844BCC4AECF40AAF7567A48</comment>
   </data>
   <data name="Amulet_KoaraKuri" xml:space="preserve">
     <value>{Amulet_KuriKuriCharm}</value>
   </data>
   <data name="Amulet_KuriKuriCharm" xml:space="preserve">
     <value>Kuri Kuri Charm</value>
+    <comment>loc:[]588384DF4B0FAF0C691D09A504F007C6</comment>
   </data>
   <data name="Amulet_LaemirCenser" xml:space="preserve">
     <value>Laemir Censer</value>
+    <comment>loc:[]15CDD6114318BE77E10C759CBE04EAE8</comment>
   </data>
   <data name="Amulet_LetosAmulet" xml:space="preserve">
     <value>Leto's Amulet</value>
+    <comment>loc:[]4433648E4B147BE5B1EDFBB2A3DE0BEB</comment>
   </data>
   <data name="Amulet_MatriarchsInsignia" xml:space="preserve">
     <value>Matriarch's Insignia</value>
+    <comment>loc:[]31CA801F47368B1B95180D976D476235</comment>
   </data>
   <data name="Amulet_NavigatorsPendant" xml:space="preserve">
     <value>Navigator's Pendant</value>
+    <comment>loc:[]40C9C1354AC55918ED2E258F5FC851EC</comment>
   </data>
   <data name="Amulet_NeckboneNecklace" xml:space="preserve">
     <value>Neckbone Necklace</value>
+    <comment>loc:[]ED1132C84EC8F593EFD3A4882A82AD20</comment>
   </data>
   <data name="Amulet_NecklaceOfFlowingLife" xml:space="preserve">
     <value>Necklace of Flowing Life</value>
+    <comment>loc:[]8C014A7343D4766C3935A0AC4B6E89D5</comment>
   </data>
   <data name="Amulet_NecklaceOfSupremacy" xml:space="preserve">
     <value>Necklace of Supremacy</value>
+    <comment>loc:[]24F9350D4281F8D1302479ABAC78033F</comment>
   </data>
   <data name="Amulet_NightweaversGrudge" xml:space="preserve">
     <value>Nightweaver's Grudge</value>
+    <comment>loc:[]B21332304C0DE5340A5B02848E5092C2</comment>
   </data>
   <data name="Amulet_NimuesRibbon" xml:space="preserve">
     <value>Nimue's Ribbon</value>
+    <comment>loc:[]0B1B6206438DE71FE7887C8FAA1711AB</comment>
   </data>
   <data name="Amulet_OneEyedJokerIdol" xml:space="preserve">
     <value>One-Eyed Joker Idol</value>
+    <comment>loc:[]0E67E00A43538F3EF1FA3EA1342C7E23</comment>
   </data>
   <data name="Amulet_OneTrueKingSigil" xml:space="preserve">
     <value>One True King Sigil</value>
+    <comment>loc:[]C69BABEE48FE4D5377FAE191C9BB7D7B</comment>
   </data>
   <data name="Amulet_RangeFinder" xml:space="preserve">
     <value>Range Finder</value>
+    <comment>loc:[]F4E59B5D400AC736C46C528644F3C52A</comment>
   </data>
   <data name="Amulet_RavagersMark" xml:space="preserve">
     <value>Ravager's Mark</value>
+    <comment>loc:[]B68CA0B648A65EF6AB97CDADDC2AF382</comment>
   </data>
   <data name="Amulet_RedDoeSigil" xml:space="preserve">
     <value>Red Doe Sigil</value>
+    <comment>loc:[]82360BB64695CFFD938747A672641F2A</comment>
   </data>
   <data name="Amulet_RustedNavigatorsPendant" xml:space="preserve">
     <value>Rusted Navigator's Pendant</value>
+    <comment>loc:[]A960FA624AC49EDBADF37EAF63A28C05</comment>
   </data>
   <data name="Amulet_Samoflange" xml:space="preserve">
     <value>Samoflange</value>
+    <comment>loc:[]E9E329E64C53CB91010435BDC2944382</comment>
   </data>
   <data name="Amulet_ScavengersBauble" xml:space="preserve">
     <value>Scavenger's Bauble</value>
+    <comment>loc:[]9656563C44043997F1245EBAFE600B20</comment>
   </data>
   <data name="Amulet_ShadeBloomCrystal" xml:space="preserve">
     <value>Shaed Bloom Crystal</value>
+    <comment>loc:[]F5AAA5E148164944D6BEDD965DD51E7C</comment>
   </data>
   <data name="Amulet_ShockDevice" xml:space="preserve">
     <value>Shock Device</value>
+    <comment>loc:[]7546EB4A4D31BCBFF33E6F9CE6FD488D</comment>
   </data>
   <data name="Amulet_SilverRibbon" xml:space="preserve">
     <value>Silver Ribbon</value>
+    <comment>loc:[]E889198D40EBF7BD99D186BD7805827C</comment>
   </data>
   <data name="Amulet_SpiritWispAmulet" xml:space="preserve">
     <value>Spirit Wisp Amulet</value>
+    <comment>loc:[]40B0004B4A9F34588CBD3EBFAF20CEFF</comment>
   </data>
   <data name="Amulet_StalkersBrand" xml:space="preserve">
     <value>Stalker's Brand</value>
+    <comment>loc:[]AA95D3F240C5B3B4E3C28AA82DE40318</comment>
   </data>
   <data name="Amulet_TalismanOfTheSun" xml:space="preserve">
     <value>Talisman of the Sun</value>
+    <comment>loc:[]FD3DDED34676C06027D1FABD37936A94</comment>
   </data>
   <data name="Amulet_ToxicReleaseValve" xml:space="preserve">
     <value>Toxic Release Valve</value>
+    <comment>loc:[]DDDCC973478A9B32FC3FF59478969CA9</comment>
   </data>
   <data name="Amulet_TwistedIdol" xml:space="preserve">
     <value>Twisted Idol</value>
+    <comment>loc:[]2D5DD7734A77BFFEFBB7BCA6AFD47CCC</comment>
   </data>
   <data name="Amulet_VengeanceIdol" xml:space="preserve">
     <value>Vengeance Idol</value>
+    <comment>loc:[]FB4021CC4237611BE6429A9689004B86</comment>
   </data>
   <data name="Amulet_WeightlessWeight" xml:space="preserve">
     <value>Weightless Weight</value>
+    <comment>loc:[]FAD1F69346EA3144FAA83CBCDA1A1147</comment>
   </data>
   <data name="AncientCanopy" xml:space="preserve">
     <value>Ancient Canopy</value>
+  </data>
+  <data name="Archetypes" xml:space="preserve">
+    <value>Archetype</value>
+    <comment>loc:[]006ED01F48F7DBE7D97CED89BAAA04F6</comment>
   </data>
   <data name="Archon" xml:space="preserve">
     <value>Archon</value>
@@ -337,6 +399,7 @@
   </data>
   <data name="Armor" xml:space="preserve">
     <value>Armor</value>
+    <comment>loc:[]14C426A74A664DD5750E32845869B675</comment>
   </data>
   <data name="Armor_Alchemist" xml:space="preserve">
     <value>Alchemist</value>
@@ -346,6 +409,90 @@
   </data>
   <data name="Armor_Body" xml:space="preserve">
     <value>Body</value>
+  </data>
+  <data name="Armor_Body_Alchemist" xml:space="preserve">
+    <value>Academic's Overcoat</value>
+    <comment>loc:[]A39C566341C3ED3CB1ED669DDF5F1AFA</comment>
+  </data>
+  <data name="Armor_Body_Archon" xml:space="preserve">
+    <value>Labyrinth Mantle</value>
+    <comment>loc:[]2CB2B4794341828B12E8CE9077A37B4B</comment>
+  </data>
+  <data name="Armor_Body_Army" xml:space="preserve">
+    <value>Battle Shirt</value>
+    <comment>loc:[]DF4D15444BC81066400A8F94E62638A0</comment>
+  </data>
+  <data name="Armor_Body_Challenger" xml:space="preserve">
+    <value>Bruiser Bodyplate</value>
+    <comment>loc:[]AEEC67674C7968CF9195B98951762782</comment>
+  </data>
+  <data name="Armor_Body_CrimsonGuard" xml:space="preserve">
+    <value>Crimson Guard Plate</value>
+    <comment>loc:[]82BCEA3944D1BB71E0AEBABE4B206C98</comment>
+  </data>
+  <data name="Armor_Body_Engineer" xml:space="preserve">
+    <value>Technician Bodyplate</value>
+    <comment>loc:[]4A836EE048220CB87898EABC9E1CD46A</comment>
+  </data>
+  <data name="Armor_Body_Explorer" xml:space="preserve">
+    <value>Realmwalker Tunic</value>
+    <comment>loc:[]E154318741A8B2E92E222B8A544D82EA</comment>
+  </data>
+  <data name="Armor_Body_FaeRoyalGuard" xml:space="preserve">
+    <value>Fae Royal Bodyplate</value>
+    <comment>loc:[]B422681047447BD0849030AE7F746EA7</comment>
+  </data>
+  <data name="Armor_Body_Gunslinger" xml:space="preserve">
+    <value>High Noon Duds</value>
+    <comment>loc:[]07E28948484ADCDAB95C359595C1ACD8</comment>
+  </data>
+  <data name="Armor_Body_Handler" xml:space="preserve">
+    <value>Trainer Clothes</value>
+    <comment>loc:[]5240DDAF49CC68874F1B0F82E179B98C</comment>
+  </data>
+  <data name="Armor_Body_Hunter" xml:space="preserve">
+    <value>Nightstalker Garb</value>
+    <comment>loc:[]4660AD06454B721BD83F1E9B93A93140</comment>
+  </data>
+  <data name="Armor_Body_Invader" xml:space="preserve">
+    <value>Dendroid Chest</value>
+    <comment>loc:[]9ACAF50440F9A176DC1FF1B2A49A0D02</comment>
+  </data>
+  <data name="Armor_Body_Invoker" xml:space="preserve">
+    <value>Disciple Mantle</value>
+    <comment>loc:[]CF26DDA14C0EEFCD5D6C72B6EC22E9DF</comment>
+  </data>
+  <data name="Armor_Body_Leto2" xml:space="preserve">
+    <value>Leto Mark II Armor</value>
+    <comment>loc:[]C0B746C14343C4C31AA6F7A617871A23</comment>
+  </data>
+  <data name="Armor_Body_Medic" xml:space="preserve">
+    <value>Field Medic Overcoat</value>
+    <comment>loc:[]B4BF4A134CA16078D01C339F99FA6D00</comment>
+  </data>
+  <data name="Armor_Body_NerudWarrior" xml:space="preserve">
+    <value>Phetyr Chassis</value>
+    <comment>loc:[]133B964748CAD90051CD25817C319885</comment>
+  </data>
+  <data name="Armor_Body_RedWidow" xml:space="preserve">
+    <value>Red Widow Raiment</value>
+    <comment>loc:[]D8FA100C467DCCA806C14E8D3BC1C0DC</comment>
+  </data>
+  <data name="Armor_Body_Ritualist" xml:space="preserve">
+    <value>Zealot's Overcoat</value>
+    <comment>loc:[]C46C602F427B9727A251A89DEE2EECB0</comment>
+  </data>
+  <data name="Armor_Body_SpaceWorker" xml:space="preserve">
+    <value>Space Worker Body</value>
+    <comment>loc:[]FAE8058347730F30DE7A708B1A5395D9</comment>
+  </data>
+  <data name="Armor_Body_Summoner" xml:space="preserve">
+    <value>Knotted Cage</value>
+    <comment>loc:[]7BABEEFD4EB2E3479C28338012A93BFF</comment>
+  </data>
+  <data name="Armor_Body_Warden" xml:space="preserve">
+    <value>Nanoplated Vestments</value>
+    <comment>loc:[]ED07CD994CC668CD897C8BAF5AEF5D5F</comment>
   </data>
   <data name="Armor_Challenger" xml:space="preserve">
     <value>Bruiser</value>
@@ -362,6 +509,90 @@
   <data name="Armor_Gloves" xml:space="preserve">
     <value>Gloves</value>
   </data>
+  <data name="Armor_Gloves_Alchemist" xml:space="preserve">
+    <value>Academic's Gloves</value>
+    <comment>loc:[]DC0082E4435A31F8962A148CBD49935F</comment>
+  </data>
+  <data name="Armor_Gloves_Archon" xml:space="preserve">
+    <value>Labyrinth Gauntlets</value>
+    <comment>loc:[]B0CEB71345B4D786E947338484917361</comment>
+  </data>
+  <data name="Armor_Gloves_Army" xml:space="preserve">
+    <value>Battle Gloves</value>
+    <comment>loc:[]D7C3C547490BBDB2BED1CD82EA6D7643</comment>
+  </data>
+  <data name="Armor_Gloves_Challenger" xml:space="preserve">
+    <value>Bruiser Gloves</value>
+    <comment>loc:[]18DAAB184E29B5DA5FE15E810A66F5F6</comment>
+  </data>
+  <data name="Armor_Gloves_CrimsonGuard" xml:space="preserve">
+    <value>Crimson Guard Gauntlets</value>
+    <comment>loc:[]4F14E724425208C34C61859F50064D01</comment>
+  </data>
+  <data name="Armor_Gloves_Engineer" xml:space="preserve">
+    <value>Technician Gloves</value>
+    <comment>loc:[]178101634A25CA1B60F4B2B4AA255623</comment>
+  </data>
+  <data name="Armor_Gloves_Explorer" xml:space="preserve">
+    <value>Realmwalker Gloves</value>
+    <comment>loc:[]71F9D624438D422F3D0369A99A14AC3E</comment>
+  </data>
+  <data name="Armor_Gloves_FaeRoyalGuard" xml:space="preserve">
+    <value>Fae Royal Vambraces</value>
+    <comment>loc:[]FECAB0024D01BF316315DD90C99F2DA1</comment>
+  </data>
+  <data name="Armor_Gloves_Gunslinger" xml:space="preserve">
+    <value>High Noon Armguards</value>
+    <comment>loc:[]CC93F84C437EAC77318A92B85FFDCD24</comment>
+  </data>
+  <data name="Armor_Gloves_Handler" xml:space="preserve">
+    <value>Trainer Bracer</value>
+    <comment>loc:[]ADD418C14B92FDC788EA9682818067CD</comment>
+  </data>
+  <data name="Armor_Gloves_Hunter" xml:space="preserve">
+    <value>Nightstalker Gloves</value>
+    <comment>loc:[]CD7651254BD57040DC514C93DA0F9EA7</comment>
+  </data>
+  <data name="Armor_Gloves_Invader" xml:space="preserve">
+    <value>Dendroid Grips</value>
+    <comment>loc:[]79870F4145EA47C7E0E20B91FD2DE1A5</comment>
+  </data>
+  <data name="Armor_Gloves_Invoker" xml:space="preserve">
+    <value>Disciple Vambraces</value>
+    <comment>loc:[]85B97E9F4B67EBC94FF26C83FCEA009D</comment>
+  </data>
+  <data name="Armor_Gloves_Leto2" xml:space="preserve">
+    <value>Leto Mark II Gloves</value>
+    <comment>loc:[]3E6DCFE6492E07F6AA70CAA751320B06</comment>
+  </data>
+  <data name="Armor_Gloves_Medic" xml:space="preserve">
+    <value>Field Medic Gloves</value>
+    <comment>loc:[]911258A945DAB793F2A6BE9262A7D4B4</comment>
+  </data>
+  <data name="Armor_Gloves_NerudWarrior" xml:space="preserve">
+    <value>Phetyr Crushers</value>
+    <comment>loc:[]9D8AAD91461660D8F45041B38EC3B137</comment>
+  </data>
+  <data name="Armor_Gloves_RedWidow" xml:space="preserve">
+    <value>Red Widow Bracers</value>
+    <comment>loc:[]38D90D6D415D11322A468BA53185F221</comment>
+  </data>
+  <data name="Armor_Gloves_Ritualist" xml:space="preserve">
+    <value>Zealot's Wraps</value>
+    <comment>loc:[]C97D3DD14336286A3EF34A8484EC305F</comment>
+  </data>
+  <data name="Armor_Gloves_SpaceWorker" xml:space="preserve">
+    <value>Space Worker Gloves</value>
+    <comment>loc:[]3AC9C8274651CF57DEE2568DE8A1AD94</comment>
+  </data>
+  <data name="Armor_Gloves_Summoner" xml:space="preserve">
+    <value>Knotted Gloves</value>
+    <comment>loc:[]17A84E0049D740DBE571CC9369899560</comment>
+  </data>
+  <data name="Armor_Gloves_Warden" xml:space="preserve">
+    <value>Nanoplated Hands</value>
+    <comment>loc:[]095EE01C4041C0C9944D559CD66A0654</comment>
+  </data>
   <data name="Armor_Gunslinger" xml:space="preserve">
     <value>High Noon</value>
   </data>
@@ -371,6 +602,122 @@
   <data name="Armor_Head" xml:space="preserve">
     <value>Head</value>
   </data>
+  <data name="Armor_Head_Alchemist" xml:space="preserve">
+    <value>Academic's Hat</value>
+    <comment>loc:[]A038389E4EB963C34FBBA4BD52895029</comment>
+  </data>
+  <data name="Armor_Head_Archon" xml:space="preserve">
+    <value>Labyrinth Headplate</value>
+    <comment>loc:[]848E7C0A48961FFE64B0259BF9B6A104</comment>
+  </data>
+  <data name="Armor_Head_Army" xml:space="preserve">
+    <value>Battle Helmet</value>
+    <comment>loc:[]0FD2B6F44E16C428D0A1D28FE7F60AB3</comment>
+  </data>
+  <data name="Armor_Head_BloodlessCrown" xml:space="preserve">
+    <value>Bloodless Crown</value>
+    <comment>loc:[]C096632447F467F5F9D8048E91D2FAFC</comment>
+  </data>
+  <data name="Armor_Head_Challenger" xml:space="preserve">
+    <value>Bruiser Helmet</value>
+    <comment>loc:[]BF50ECBB46BD7E7A1798CF95CF8F6B83</comment>
+  </data>
+  <data name="Armor_Head_CrimsonGuard" xml:space="preserve">
+    <value>Crimson Guard Shroud</value>
+    <comment>loc:[]C5F976754B0C79F91E2BB1B828663B92</comment>
+  </data>
+  <data name="Armor_Head_Engineer" xml:space="preserve">
+    <value>Technician Helmet</value>
+    <comment>loc:[]28F288E647DAACE4A51E1286A63EB011</comment>
+  </data>
+  <data name="Armor_Head_Explorer" xml:space="preserve">
+    <value>Realmwalker Beret</value>
+    <comment>loc:[]BBA5CC7E466B995D245C4B836860EC28</comment>
+  </data>
+  <data name="Armor_Head_FaeRoyalGuard" xml:space="preserve">
+    <value>Fae Royal Headcover</value>
+    <comment>loc:[]31D9368449610EB5B7C6E7833D010DA3</comment>
+  </data>
+  <data name="Armor_Head_Gunslinger" xml:space="preserve">
+    <value>High Noon Hat</value>
+    <comment>loc:[]2B4C3A4545A571A4B660F98C86EC02D7</comment>
+  </data>
+  <data name="Armor_Head_Handler" xml:space="preserve">
+    <value>Trainer Cap</value>
+    <comment>loc:[]8938339E47CC5D55612A51BCFC5365C7</comment>
+  </data>
+  <data name="Armor_Head_Hunter" xml:space="preserve">
+    <value>Nightstalker Shroud</value>
+    <comment>loc:[]87434286491F7783A9901DA33010AB26</comment>
+  </data>
+  <data name="Armor_Head_Invader" xml:space="preserve">
+    <value>Dendroid Mask</value>
+    <comment>loc:[]E410FB954D4A56077984B29B05ADD99E</comment>
+  </data>
+  <data name="Armor_Head_Invoker" xml:space="preserve">
+    <value>Disciple Headpiece</value>
+    <comment>loc:[]FAE9B48B4F9BDC2159E10FB24F7F4CBC</comment>
+  </data>
+  <data name="Armor_Head_Leto2" xml:space="preserve">
+    <value>Leto Mark II Helmet</value>
+    <comment>loc:[]6D9BD5A940DAC36881F02785997F3D67</comment>
+  </data>
+  <data name="Armor_Head_LodestoneCrown" xml:space="preserve">
+    <value>Lodestone Crown</value>
+    <comment>loc:[]237A581F49159AD961E961A7A49B8A1F</comment>
+  </data>
+  <data name="Armor_Head_Medic" xml:space="preserve">
+    <value>Field Medic Mask</value>
+    <comment>loc:[]561958794510D4F2F875FB9FC748EB82</comment>
+  </data>
+  <data name="Armor_Head_MudtoothsHat" xml:space="preserve">
+    <value>Mudtooth's Hat</value>
+    <comment>loc:[]9E1E02FB4516F0BB53786DABDA7DF9DA</comment>
+  </data>
+  <data name="Armor_Head_NerudWarrior" xml:space="preserve">
+    <value>Phetyr Sensor</value>
+    <comment>loc:[]4DD2F052496CD5CFF6274AB711D86060</comment>
+  </data>
+  <data name="Armor_Head_PilotsHelm" xml:space="preserve">
+    <value>Navigator's Helm</value>
+    <comment>loc:[]6F453A9B472CBA0EE1F44F982D0BFD61</comment>
+  </data>
+  <data name="Armor_Head_RedPrince" xml:space="preserve">
+    <value>Crown of the Red Prince</value>
+    <comment>loc:[]2322F80E4A01ACC23D5D4BAEACCD8A5F</comment>
+  </data>
+  <data name="Armor_Head_RedWidow" xml:space="preserve">
+    <value>Red Widow Headdress</value>
+    <comment>loc:[]F6118D6443EDBE505965E39FF944E5B6</comment>
+  </data>
+  <data name="Armor_Head_Ritualist" xml:space="preserve">
+    <value>Zealot's Hat</value>
+    <comment>loc:[]1EF874A2442E842998C1ECA7B464FB47</comment>
+  </data>
+  <data name="Armor_Head_SpaceWorker" xml:space="preserve">
+    <value>Space Worker Mask</value>
+    <comment>loc:[]F7B196934E08A0290FBFEB9D2FAA2EE0</comment>
+  </data>
+  <data name="Armor_Head_Summoner" xml:space="preserve">
+    <value>Knotted Helm</value>
+    <comment>loc:[]97165AAC464557B3B2DE2182A718E091</comment>
+  </data>
+  <data name="Armor_Head_TopHat" xml:space="preserve">
+    <value>Dandy Topper</value>
+    <comment>loc:[]97EEC92C450A7E622E56D7B8421AE34A</comment>
+  </data>
+  <data name="Armor_Head_TrueCrimsonCrown" xml:space="preserve">
+    <value>True Crimson Crown</value>
+    <comment>loc:[]7E6B87C44D1461A13E30A4BE5947EABD</comment>
+  </data>
+  <data name="Armor_Head_Warden" xml:space="preserve">
+    <value>Nanoplated Transmitter</value>
+    <comment>loc:[]B0CAFF334688E1F95E8A49AD43DAAB94</comment>
+  </data>
+  <data name="Armor_Head_WeldingGoggles" xml:space="preserve">
+    <value>Welding Goggles</value>
+    <comment>loc:[]5328223F44ADC5B83D4123B95011CA27</comment>
+  </data>
   <data name="Armor_Hunter" xml:space="preserve">
     <value>Nightstalker</value>
   </data>
@@ -379,6 +726,90 @@
   </data>
   <data name="Armor_Legs" xml:space="preserve">
     <value>Legs</value>
+  </data>
+  <data name="Armor_Legs_Alchemist" xml:space="preserve">
+    <value>Academic's Trousers</value>
+    <comment>loc:[]9DC0C5FD41563AFBD5805E9B8FF5E18B</comment>
+  </data>
+  <data name="Armor_Legs_Archon" xml:space="preserve">
+    <value>Labyrinth Treads</value>
+    <comment>loc:[]54946BC24EECFC138FA0A588ECB55300</comment>
+  </data>
+  <data name="Armor_Legs_Army" xml:space="preserve">
+    <value>Battle Slacks</value>
+    <comment>loc:[]2699F34744B91BB7AC4F6F97DF10F24C</comment>
+  </data>
+  <data name="Armor_Legs_Challenger" xml:space="preserve">
+    <value>Bruiser Boots</value>
+    <comment>loc:[]6B7BF3AA442E26AD4AB5A0A700AC2D4E</comment>
+  </data>
+  <data name="Armor_Legs_CrimsonGuard" xml:space="preserve">
+    <value>Crimson Guard Sabatons</value>
+    <comment>loc:[]A396DAAB4FB2A5FAED2F6189816079AC</comment>
+  </data>
+  <data name="Armor_Legs_Engineer" xml:space="preserve">
+    <value>Technician Greaves</value>
+    <comment>loc:[]2B2AED06405CEBE8163F6B83849BDE38</comment>
+  </data>
+  <data name="Armor_Legs_Explorer" xml:space="preserve">
+    <value>Realmwalker Pantaloons</value>
+    <comment>loc:[]A4FA9BC0475FDAC39071A0A7B0157758</comment>
+  </data>
+  <data name="Armor_Legs_FaeRoyalGuard" xml:space="preserve">
+    <value>Fae Royal Greaves</value>
+    <comment>loc:[]8C1B274C4B7BD8CCACF0F29362538552</comment>
+  </data>
+  <data name="Armor_Legs_Gunslinger" xml:space="preserve">
+    <value>High Noon Soles</value>
+    <comment>loc:[]0DC93DB8462F1EECA9E545A7E8B24FE4</comment>
+  </data>
+  <data name="Armor_Legs_Handler" xml:space="preserve">
+    <value>Trainer Workboots</value>
+    <comment>loc:[]9CF635C74FC50221037D3FACF6329666</comment>
+  </data>
+  <data name="Armor_Legs_Hunter" xml:space="preserve">
+    <value>Nightstalker Pants</value>
+    <comment>loc:[]F2625B3E452E7DFDA61E9F987D96C00E</comment>
+  </data>
+  <data name="Armor_Legs_Invader" xml:space="preserve">
+    <value>Dendroid Leggings</value>
+    <comment>loc:[]4EA04EF1497BBDFB47C5F99D24E49155</comment>
+  </data>
+  <data name="Armor_Legs_Invoker" xml:space="preserve">
+    <value>Disciple Greaves</value>
+    <comment>loc:[]553067834D4DE4C50A7F269FE52544FB</comment>
+  </data>
+  <data name="Armor_Legs_Leto2" xml:space="preserve">
+    <value>Leto Mark II Leggings</value>
+    <comment>loc:[]83337A124714DD070F0B7CAE81E83E6B</comment>
+  </data>
+  <data name="Armor_Legs_Medic" xml:space="preserve">
+    <value>Field Medic Trousers</value>
+    <comment>loc:[]38BAD61E471B5BF097F3A58BEE8AAF39</comment>
+  </data>
+  <data name="Armor_Legs_NerudWarrior" xml:space="preserve">
+    <value>Phetyr Locomotor</value>
+    <comment>loc:[]E73DF2FA47A91FFD74EF928572784FF6</comment>
+  </data>
+  <data name="Armor_Legs_RedWidow" xml:space="preserve">
+    <value>Red Widow Leggings</value>
+    <comment>loc:[]8B0089A04C6C42B9C37F1A9741CE7CA8</comment>
+  </data>
+  <data name="Armor_Legs_Ritualist" xml:space="preserve">
+    <value>Zealot's Seaboots</value>
+    <comment>loc:[]56C9128147BBEF2F51FB09A7CC0D5E3D</comment>
+  </data>
+  <data name="Armor_Legs_SpaceWorker" xml:space="preserve">
+    <value>Space Worker Legs</value>
+    <comment>loc:[]3B955FAF40D41B5041169CA4A979BFF5</comment>
+  </data>
+  <data name="Armor_Legs_Summoner" xml:space="preserve">
+    <value>Knotted Greaves</value>
+    <comment>loc:[]32A49841477B16A15D519FB74CE0D9DA</comment>
+  </data>
+  <data name="Armor_Legs_Warden" xml:space="preserve">
+    <value>Nanoplated Waist</value>
+    <comment>loc:[]3770808C42E5325F858E4691F89B6840</comment>
   </data>
   <data name="Armor_Leto2" xml:space="preserve">
     <value>Leto Mark II Armor</value>
@@ -584,7 +1015,8 @@
     <value>Engineer</value>
   </data>
   <data name="Engrams" xml:space="preserve">
-    <value>Engrams</value>
+    <value>Engram</value>
+    <comment>loc:[]AFF883114FED62E1E2D0038E16B2055C</comment>
   </data>
   <data name="EtherealManor" xml:space="preserve">
     <value>Ethereal Manor</value>
@@ -646,7 +1078,8 @@
     <comment>loc:[]52E585C44CAC472F5F8D9389FFED43A4</comment>
   </data>
   <data name="Gems" xml:space="preserve">
-    <value>Mutators</value>
+    <value>Mutator</value>
+    <comment>loc:[]0E3A531E42321E12AF6C2782E60A5425</comment>
   </data>
   <data name="GildedChambers" xml:space="preserve">
     <value>Gilded Chambers</value>
@@ -780,10 +1213,12 @@
     <value>Corruptor</value>
   </data>
   <data name="Materials" xml:space="preserve">
-    <value>Materials</value>
+    <value>Material</value>
+    <comment>loc:[]28591A894F2C065CE32D22AEDABB3101</comment>
   </data>
   <data name="Material_ThaenLeaf" xml:space="preserve">
     <value>Thaen Leaf</value>
+    <comment>loc:[]21889DEF4B67064C69D60DA0BD1A45DD</comment>
   </data>
   <data name="McCabe" xml:space="preserve">
     <value>McCabe</value>
@@ -793,147 +1228,195 @@
   </data>
   <data name="MetaGem_Bandit" xml:space="preserve">
     <value>Bandit</value>
+    <comment>loc:[]69462EC94B96C2FDAA922C9CBB0AEEB1</comment>
   </data>
   <data name="MetaGem_Bulletweaver" xml:space="preserve">
     <value>Bulletweaver</value>
+    <comment>loc:[]C43280284E8200E7B5AF6E82E61072ED</comment>
   </data>
   <data name="MetaGem_Disengage" xml:space="preserve">
     <value>Disengage</value>
+    <comment>loc:[]5DAD03394F0E70AB2107159138997290</comment>
   </data>
   <data name="MetaGem_Extender" xml:space="preserve">
     <value>Extender</value>
+    <comment>loc:[]CBBFE3CD4F1FB2C9DA3F478F6F8E6E02</comment>
   </data>
   <data name="MetaGem_Failsafe" xml:space="preserve">
     <value>Failsafe</value>
+    <comment>loc:[]8F4BB3EF471E09EE18A79D9BE9A72663</comment>
   </data>
   <data name="MetaGem_Lithely" xml:space="preserve">
     <value>Lithely</value>
+    <comment>loc:[]2533F16345A4F4F6E6A64E8035160524</comment>
   </data>
   <data name="MetaGem_Misfortune" xml:space="preserve">
     <value>Misfortune</value>
+    <comment>loc:[]CB34928946DBA6FAAC79AB952F51D7A7</comment>
   </data>
   <data name="MetaGem_Momentum" xml:space="preserve">
     <value>Momentum</value>
+    <comment>loc:[]C3BDDA6F452D5F2F48EE8B95DBE043C2</comment>
   </data>
   <data name="MetaGem_Overdrive" xml:space="preserve">
     <value>Overdrive</value>
+    <comment>loc:[]3463661E4A9EA84331082EB8E38C82D9</comment>
   </data>
   <data name="MetaGem_Refunder" xml:space="preserve">
     <value>Refunder</value>
+    <comment>loc:[]F6C6B0CF481DE52CEA207BB5916E4781</comment>
   </data>
   <data name="MetaGem_Reinvigorate" xml:space="preserve">
     <value>Reinvigorate</value>
+    <comment>loc:[]51027BC743A7216F018554801DA401CB</comment>
   </data>
   <data name="MetaGem_Steadfast" xml:space="preserve">
     <value>Steadfast</value>
+    <comment>loc:[]D28A485F4EBA26E47052B285DBB98A07</comment>
   </data>
   <data name="MetaGem_Striker" xml:space="preserve">
     <value>Striker</value>
+    <comment>loc:[]AEE5F77E439C90D9B07C38B71D7ACFF3</comment>
   </data>
   <data name="MetaGem_Supercharger" xml:space="preserve">
     <value>Supercharger</value>
+    <comment>loc:[]20ACD48D4FE67964E369E49FF38B3AB3</comment>
   </data>
   <data name="MetaGem_Timewave" xml:space="preserve">
     <value>Timewave</value>
+    <comment>loc:[]651D8E86415DA682F0E62C8BADB68CC4</comment>
   </data>
   <data name="MetaGem_Transference" xml:space="preserve">
     <value>Transference</value>
+    <comment>loc:[]4039301E4C273BF5A875B9ADD3985D65</comment>
   </data>
   <data name="MetaGem_Transpose" xml:space="preserve">
     <value>Transpose</value>
+    <comment>loc:[]1E73EAC1475914A1890E4CBCE6F505EC</comment>
   </data>
   <data name="MetaGem_TwistingWounds" xml:space="preserve">
     <value>Twisting Wounds</value>
+    <comment>loc:[]877AE34C4B425560C1888EA34C635D03</comment>
   </data>
   <data name="MetaGem_VampireBlade" xml:space="preserve">
     <value>Vampire Blade</value>
+    <comment>loc:[]DEFFF3754E3259FB452D509F073DA551</comment>
   </data>
   <data name="MetaGem_VengefulStrike" xml:space="preserve">
     <value>Vengeful Strike</value>
+    <comment>loc:[]79D059954FCD1669A62A8F9A866AD97E</comment>
   </data>
   <data name="Mods" xml:space="preserve">
-    <value>Mods</value>
+    <value>Mod</value>
+    <comment>loc:[]566F054A4D3E91BAA39DA7BDC25E56F3</comment>
   </data>
   <data name="Mod_AstralBurst" xml:space="preserve">
     <value>Astral Burst</value>
+    <comment>loc:[]B3A7C9E54C57876773447884F4CD0286</comment>
   </data>
   <data name="Mod_BloodDraw" xml:space="preserve">
     <value>Blood Draw</value>
+    <comment>loc:[]D81D8FB94DE15CF81A64F0A505707CE9</comment>
   </data>
   <data name="Mod_Bore" xml:space="preserve">
     <value>Bore</value>
+    <comment>loc:[]E68EE68D4460B0380EEE408C3E729BD4</comment>
   </data>
   <data name="Mod_ConcussiveShot" xml:space="preserve">
     <value>Concussive Shot</value>
+    <comment>loc:[]CF0EC955449BD10476B2EEBCF338918D</comment>
   </data>
   <data name="Mod_CorrosiveRounds" xml:space="preserve">
     <value>Corrosive Rounds</value>
+    <comment>loc:[]A59B4DA84E7D1045974527A138239D4A</comment>
   </data>
   <data name="Mod_Defrag" xml:space="preserve">
     <value>Defrag</value>
+    <comment>loc:[]EB420FBE4FCA99503A42C8B83F50BF24</comment>
   </data>
   <data name="Mod_EnergyWall" xml:space="preserve">
     <value>Energy Wall</value>
+    <comment>loc:[]1C0528E940084BFAFC62668940618EB1</comment>
   </data>
   <data name="Mod_Familiar" xml:space="preserve">
     <value>Familiar</value>
+    <comment>loc:[]A8436D12499448509D285C8F3052EDD4</comment>
   </data>
   <data name="Mod_Fargazer" xml:space="preserve">
     <value>Fargazer</value>
+    <comment>loc:[]14A2117A450470A0C35D4E858E712EB9</comment>
   </data>
   <data name="Mod_Firestorm" xml:space="preserve">
     <value>Firestorm</value>
+    <comment>loc:[]50487A9A47AFFF289DBF73864F905CD2</comment>
   </data>
   <data name="Mod_HealingShot" xml:space="preserve">
     <value>Healing Shot</value>
+    <comment>loc:[]62DC585F48A805DF56FBC18D942DFF8F</comment>
   </data>
   <data name="Mod_Helix" xml:space="preserve">
     <value>Helix</value>
+    <comment>loc:[]F02E19B8480755BC2AEC72A1AEEDF8EF</comment>
   </data>
   <data name="Mod_Hotshot" xml:space="preserve">
     <value>Hot Shot</value>
+    <comment>loc:[]6A9A38984C6D576D1F4BD6B25A8DC3BB</comment>
   </data>
   <data name="Mod_Overflow" xml:space="preserve">
     <value>Overflow</value>
+    <comment>loc:[]8D51A04C4D01072F1E45088A9D60B6A7</comment>
   </data>
   <data name="Mod_PrismaticDriver" xml:space="preserve">
     <value>Prismatic Driver</value>
+    <comment>loc:[]9A0296E54A10EC0A4F5F3A9A40A3477E</comment>
   </data>
   <data name="Mod_Rootlash" xml:space="preserve">
     <value>Rootlash</value>
+    <comment>loc:[]4D89510A4C750EF5EA5A759D59100B70</comment>
   </data>
   <data name="Mod_RottedArrow" xml:space="preserve">
     <value>Rotted Arrow</value>
+    <comment>loc:[]2F80C6214770ADC6C631EE88284139C6</comment>
   </data>
   <data name="Mod_ScrapShot" xml:space="preserve">
     <value>Scrap Shot</value>
+    <comment>loc:[]350CBF1C4CC33E2F7E146F80C6FCC3FA</comment>
   </data>
   <data name="Mod_Skewer" xml:space="preserve">
     <value>Skewer 2.0</value>
+    <comment>loc:[]26E0BD2649621D76536CA5B652E418C8</comment>
   </data>
   <data name="Mod_SongOfEafir" xml:space="preserve">
     <value>Song of Eafir</value>
+    <comment>loc:[]B74576E045BE468EAECB08A7188DE29E</comment>
   </data>
   <data name="Mod_Soulbinder" xml:space="preserve">
     <value>Soulbinder</value>
+    <comment>loc:[]442CF964477359EDD1BBD3A9641F7402</comment>
   </data>
   <data name="Mod_SpaceCrabs" xml:space="preserve">
     <value>Space Crabs</value>
+    <comment>loc:[]689939FF4D052A9185D3EB9E7F2997CD</comment>
   </data>
   <data name="Mod_StasisBeam" xml:space="preserve">
     <value>Stasis Beam</value>
+    <comment>loc:[]C8D11F66448E808241CB06B8E7816EDF</comment>
   </data>
   <data name="Mod_TimeLapse" xml:space="preserve">
     <value>Time Lapse</value>
+    <comment>loc:[]84DB6D4E4F354EF736FD89A1DA246587</comment>
   </data>
   <data name="Mod_Tremor" xml:space="preserve">
     <value>Tremor</value>
+    <comment>loc:[]C79CBF4349DCB3374E1D9AB387EC663C</comment>
   </data>
   <data name="Mod_VoltaicRondure" xml:space="preserve">
     <value>Voltaic Rondure</value>
+    <comment>loc:[]7AB81BC44D6B127DB1FC5D89096A55F9</comment>
   </data>
   <data name="Mod_Witchfire" xml:space="preserve">
     <value>Witchfire</value>
+    <comment>loc:[]1282D72F4F957A25F1334CB18F615F16</comment>
   </data>
   <data name="MorrowParish" xml:space="preserve">
     <value>Morrow Parish</value>
@@ -1002,9 +1485,11 @@
   </data>
   <data name="Quest_Item_Extermination_AICore" xml:space="preserve">
     <value>Memory Core II</value>
+    <comment>loc:[]1C8AFC1C4D27A8E3B50959920AAD8076</comment>
   </data>
   <data name="Quest_Item_Train_AICore" xml:space="preserve">
     <value>Decorum Cipher</value>
+    <comment>loc:[]9D5C621B46DA57091FF56CAF8CC566F0</comment>
   </data>
   <data name="Quest_Story_AllFather_DranCity1_Template" xml:space="preserve">
     <value>Brocwithe Quarter</value>
@@ -1029,60 +1514,79 @@
   </data>
   <data name="Relic" xml:space="preserve">
     <value>Relic</value>
+    <comment>loc:[]1DB823C940A38C7C3BE6CF81893CA86E</comment>
   </data>
   <data name="Relic_Consumable_BloomingHeart" xml:space="preserve">
     <value>Blooming Heart</value>
+    <comment>loc:[]90487A8F449654373AA535AFCD77952C</comment>
   </data>
   <data name="Relic_Consumable_CrystalHeart" xml:space="preserve">
     <value>Crystal Heart</value>
+    <comment>loc:[]DD141CF5412A695FD94BF5A3EB075867</comment>
   </data>
   <data name="Relic_Consumable_DecayedHeart" xml:space="preserve">
     <value>Decayed Heart</value>
+    <comment>loc:[]AB2F499A42910903153AC09B5656280B</comment>
   </data>
   <data name="Relic_Consumable_EnlargedHeart" xml:space="preserve">
     <value>Enlarged Heart</value>
+    <comment>loc:[]F3422D0F446FE6066988AF8AAE5A11E3</comment>
   </data>
   <data name="Relic_Consumable_LifelessHeart" xml:space="preserve">
     <value>Lifeless Heart</value>
+    <comment>loc:[]ABB8A7B04C4CFE2B9FD709A27C931D81</comment>
   </data>
   <data name="Relic_Consumable_PulsingHeart" xml:space="preserve">
     <value>Pulsing Heart</value>
+    <comment>loc:[]C7A586A14D85914CE8C84D857433C423</comment>
   </data>
   <data name="Relic_Consumable_QuiltedHeart" xml:space="preserve">
     <value>Quilted Heart</value>
+    <comment>loc:[]B123B03C4F8B54522CB8A4A634ED1DB2</comment>
   </data>
   <data name="Relic_Consumable_ReprocessedHeart" xml:space="preserve">
     <value>Reprocessed Heart</value>
+    <comment>loc:[]78AB04B041E16A72FEEEBF81026107A5</comment>
   </data>
   <data name="Relic_Consumable_ResonatingHeart" xml:space="preserve">
     <value>Resonating Heart</value>
+    <comment>loc:[]E532C0244B899A020AC8D0A9D2A9AC6B</comment>
   </data>
   <data name="Relic_Consumable_RipenedHeart" xml:space="preserve">
     <value>Ripened Heart</value>
+    <comment>loc:[]79DB71EB4CD5107A3718BFBA025DD118</comment>
   </data>
   <data name="Relic_Consumable_RunedHeart" xml:space="preserve">
     <value>Runed Heart</value>
+    <comment>loc:[]39A35D334AFB4EA496F42C87AD9A9628</comment>
   </data>
   <data name="Relic_Consumable_SalvagedHeart" xml:space="preserve">
     <value>Salvaged Heart</value>
+    <comment>loc:[]1FADD0F649C96269FA99FA93E8321F0E</comment>
   </data>
   <data name="Relic_Consumable_ShieldedHeart" xml:space="preserve">
     <value>Shielded Heart</value>
+    <comment>loc:[]C100A13442CEBFA9218F77ABFF4CAD73</comment>
   </data>
   <data name="Relic_Consumable_SiphonHeart" xml:space="preserve">
     <value>Siphon Heart</value>
+    <comment>loc:[]CFBE19214BBDDCD8263D1E8153B26005</comment>
   </data>
   <data name="Relic_Consumable_TormentedHeart" xml:space="preserve">
     <value>Tormented Heart</value>
+    <comment>loc:[]AD201F0848CEB0E3D42049A770F8DDD5</comment>
   </data>
   <data name="Relic_Consumable_TranquilHeart" xml:space="preserve">
     <value>Tranquil Heart</value>
+    <comment>loc:[]AA4F06D244078D083BD7ED9571B785C3</comment>
   </data>
   <data name="Relic_Consumable_UnsulliedHeart" xml:space="preserve">
     <value>Unsullied Heart</value>
+    <comment>loc:[]0901DD6C4EF8CF108912158E2F1DF2EE</comment>
   </data>
   <data name="Relic_Consumable_VoidHeart" xml:space="preserve">
     <value>Void Heart</value>
+    <comment>loc:[]D88CA7B84A02C94E9775E0BE0D315140</comment>
   </data>
   <data name="RemainsBelow" xml:space="preserve">
     <value>Restless Spirit</value>
@@ -1097,423 +1601,559 @@
   </data>
   <data name="Ring_AcidStone" xml:space="preserve">
     <value>Acid Stone</value>
+    <comment>loc:[]236B1D3644CBA05EE0239F9E26A29BA5</comment>
   </data>
   <data name="Ring_AkariWarBand" xml:space="preserve">
     <value>Akari War Band</value>
+    <comment>loc:[]C269DD95439D93DD964E6C94CBE86901</comment>
   </data>
   <data name="Ring_AlchemyStone" xml:space="preserve">
     <value>Alchemy Stone</value>
+    <comment>loc:[]E7C37292446A68DC832F0DB2B0273FA8</comment>
   </data>
   <data name="Ring_AlumniRing" xml:space="preserve">
     <value>Alumni Ring</value>
+    <comment>loc:[]E44D4B324F32493A5BAB308E827F5540</comment>
   </data>
   <data name="Ring_AmberMoonstone" xml:space="preserve">
     <value>Amber Moonstone</value>
+    <comment>loc:[]58A883544A04CC0DFCB58A8F3CD52C8C</comment>
   </data>
   <data name="Ring_AnastasijasInspiration" xml:space="preserve">
     <value>Anastasija's Inspiration</value>
+    <comment>loc:[]6ABDF257441CBB8D7C3B72BEBA02F705</comment>
   </data>
   <data name="Ring_ArchersCrest" xml:space="preserve">
     <value>Archer's Crest</value>
+    <comment>loc:[]CC3FBFD04D618E1B336A8EAF102859F6</comment>
   </data>
   <data name="Ring_AssassinsSeal" xml:space="preserve">
     <value>Assassin's Seal</value>
+    <comment>loc:[]AB46ADA94C6BD584E37BA8B7DF1E1C87</comment>
   </data>
   <data name="Ring_BandBand" xml:space="preserve">
     <value>Band Band</value>
+    <comment>loc:[]81DA985D451AEDA40A9E69BA6F05C99C</comment>
   </data>
   <data name="Ring_BisectedRing" xml:space="preserve">
     <value>Bisected Ring</value>
+    <comment>loc:[]57416E8F4221FDE94E89CFAE4BE74B95</comment>
   </data>
   <data name="Ring_BlackCatBand" xml:space="preserve">
     <value>Black Cat Band</value>
+    <comment>loc:[]411DD3C34DDAE88D8B5359A4023983E4</comment>
   </data>
   <data name="Ring_BlackoutRing" xml:space="preserve">
     <value>Blackout Ring</value>
+    <comment>loc:[]22A984DA4E5785B18B1FB5ACB19EC347</comment>
   </data>
   <data name="Ring_BlackPawnStamp" xml:space="preserve">
     <value>Black Pawn Stamp</value>
+    <comment>loc:[]4AE5AA4947D3483E19E81780E70371D7</comment>
   </data>
   <data name="Ring_BlastingCapRing" xml:space="preserve">
     <value>Blasting Cap Ring</value>
+    <comment>loc:[]3D68BA41417FE3E979751DA2145A34D9</comment>
   </data>
   <data name="Ring_BlessedRing" xml:space="preserve">
     <value>Blessed Ring</value>
+    <comment>loc:[]CAF70A9F4B1C726E13160197F308A025</comment>
   </data>
   <data name="Ring_BloodJewel" xml:space="preserve">
     <value>Blood Jewel</value>
+    <comment>loc:[]F28096FC43CAF13E75B09486B7A431C4</comment>
   </data>
   <data name="Ring_BloodStamp" xml:space="preserve">
     <value>{Ring_WaxSealedRing}</value>
   </data>
   <data name="Ring_BloodTingedRing" xml:space="preserve">
     <value>Blood Tinged Ring</value>
+    <comment>loc:[]10383E0443DE9A9780798B957483B2ED</comment>
   </data>
   <data name="Ring_BoosterRing" xml:space="preserve">
     <value>Booster Ring</value>
+    <comment>loc:[]F385E52B479597D2739FC9B9247E72A1</comment>
   </data>
   <data name="Ring_BraidedThorns" xml:space="preserve">
     <value>Braided Thorns</value>
+    <comment>loc:[]D733AAE943E9F5F694F20799A7866548</comment>
   </data>
   <data name="Ring_BurdenOfTheAudacious" xml:space="preserve">
     <value>Burden of the Audacious</value>
+    <comment>loc:[]7F6EA72C4F558B793E9B39A1DBE39FE3</comment>
   </data>
   <data name="Ring_BurdenOfTheDestroyer" xml:space="preserve">
     <value>Burden of the Destroyer</value>
+    <comment>loc:[]55E57826479C26BD2960318099174FC9</comment>
   </data>
   <data name="Ring_BurdenOfTheDivine" xml:space="preserve">
     <value>Burden of the Divine</value>
+    <comment>loc:[]BFF9E2744A6CD6EA4EC742A3E58D495F</comment>
   </data>
   <data name="Ring_BurdenOfTheFollower" xml:space="preserve">
     <value>Burden Of The Follower</value>
+    <comment>loc:[]DC90F6134BB7B025F921669699CC3F4B</comment>
   </data>
   <data name="Ring_BurdenOfTheGambler" xml:space="preserve">
     <value>Burden of the Gambler</value>
+    <comment>loc:[]ACB7D3D44B96AE0C09FE0D8B88FBD645</comment>
   </data>
   <data name="Ring_BurdenOfTheMariner" xml:space="preserve">
     <value>Burden of the Mariner</value>
+    <comment>loc:[]FEF3D3B2483C87240704779F6730A330</comment>
   </data>
   <data name="Ring_BurdenOfTheRebel" xml:space="preserve">
     <value>Burden Of The Rebel</value>
+    <comment>loc:[]8B4F573B424EFA5ADD3E8AA9A3BAC939</comment>
   </data>
   <data name="Ring_BurdenOfTheStargazer" xml:space="preserve">
     <value>Burden of the Stargazer</value>
+    <comment>loc:[]68FDD77F4BE73EF184A14F9759AA09ED</comment>
   </data>
   <data name="Ring_BurdenOfTheWarlock" xml:space="preserve">
     <value>Burden of the Warlock</value>
+    <comment>loc:[]BBF4A7D84DEFD75CA3ABC48DC8D40D19</comment>
   </data>
   <data name="Ring_CaptainsInsignia" xml:space="preserve">
     <value>Captain's Insignia</value>
+    <comment>loc:[]7AA9C29C449BDCB60014499539063A66</comment>
   </data>
   <data name="Ring_CatalogersJewel" xml:space="preserve">
     <value>Cataloger's Jewel</value>
+    <comment>loc:[]A0B695E5413C09C67B952C92A28E96F6</comment>
   </data>
   <data name="Ring_CelerityStone" xml:space="preserve">
     <value>Celerity Stone</value>
+    <comment>loc:[]FBA86C794FC70AE841B789851D4E225C</comment>
   </data>
   <data name="Ring_CompulsionLoop" xml:space="preserve">
     <value>Compulsion Loop</value>
+    <comment>loc:[]CEFEECDA4A1FE6C3B1658985531D9C94</comment>
   </data>
   <data name="Ring_ConservationSeal" xml:space="preserve">
     <value>Conservation Seal</value>
+    <comment>loc:[]D1007D7C4714AA4293B79E8477FC2268</comment>
   </data>
   <data name="Ring_ConstantVariableRing" xml:space="preserve">
     <value>Constant Variable Ring</value>
+    <comment>loc:[]37055FF7475F8C063C22428BF0ED60F8</comment>
   </data>
   <data name="Ring_DeadKingsMemento" xml:space="preserve">
     <value>Dead King's Memento</value>
+    <comment>loc:[]DF4B454740416095A320249F0BDEBD53</comment>
   </data>
   <data name="Ring_DeceiversBand" xml:space="preserve">
     <value>Deceiver's Band</value>
+    <comment>loc:[]29971BF842D0DA576FCB23A763779BF1</comment>
   </data>
   <data name="Ring_DeepPocketRing" xml:space="preserve">
     <value>Deep Pocket Ring</value>
+    <comment>loc:[]A4A97FCE49DE84CC6C3CDCB242743836</comment>
   </data>
   <data name="Ring_DefensiveActionLoop" xml:space="preserve">
     <value>Defensive Action Loop</value>
+    <comment>loc:[]081BC1CF4D0CA70BFA838DA11431523E</comment>
   </data>
   <data name="Ring_DenseSiliconRing" xml:space="preserve">
     <value>Dense Silicon Ring</value>
+    <comment>loc:[]C299730E44B667021E8FB1A9EB349510</comment>
   </data>
   <data name="Ring_DowngradedRing" xml:space="preserve">
     <value>Embrace of Sha'Hala</value>
+    <comment>loc:[]89E1AE3340BA12EEDFDCBA8EF72EB843</comment>
   </data>
   <data name="Ring_DrakestonePearl" xml:space="preserve">
     <value>Drakestone Pearl</value>
+    <comment>loc:[]302111FB49B364676C28B1BD85CA645F</comment>
   </data>
   <data name="Ring_DranMemento" xml:space="preserve">
     <value>Dran Memento</value>
+    <comment>loc:[]6041ADCF4CA51878EB1C2085DB017ED3</comment>
   </data>
   <data name="Ring_DranScavengerSigil" xml:space="preserve">
     <value>Dran Scavenger Ring</value>
+    <comment>loc:[]3077AFA54A0C130707C024BCB8B9FFCE</comment>
   </data>
   <data name="Ring_DreadFont" xml:space="preserve">
     <value>Dread Font</value>
+    <comment>loc:[]271505444C565D0223A81CAE96B9D924</comment>
   </data>
   <data name="Ring_DrzyrSniperSigil" xml:space="preserve">
     <value>Drzyr Sniper Sigil</value>
+    <comment>loc:[]5BA1E63E42751602636B148126178FC8</comment>
   </data>
   <data name="Ring_DyingEmber" xml:space="preserve">
     <value>Dying Ember</value>
+    <comment>loc:[]D751D21C442754E87F9EB69FA2983982</comment>
   </data>
   <data name="Ring_EncryptedLoop" xml:space="preserve">
     <value>Encrypted Loop</value>
   </data>
   <data name="Ring_EndairasEndlessLoop" xml:space="preserve">
     <value>Endaira's Endless Loop</value>
+    <comment>loc:[]9128D7EF47196D690B86E08ED58BB28C</comment>
   </data>
   <data name="Ring_ExcessCoil" xml:space="preserve">
     <value>Excess Coil</value>
+    <comment>loc:[]8ACA3F5E495085F8D22DE3936B1A543F</comment>
   </data>
   <data name="Ring_FaeBruiserRing" xml:space="preserve">
     <value>Fae Bruiser Ring</value>
+    <comment>loc:[]324D18384872C3FDFDF410AE54B16533</comment>
   </data>
   <data name="Ring_FaeHunterRing" xml:space="preserve">
     <value>Fae Hunter Ring</value>
+    <comment>loc:[]DB2EEAF7427003DE6809BBAE8E59CB22</comment>
   </data>
   <data name="Ring_FaelinsSigil" xml:space="preserve">
     <value>Faelin's Sigil</value>
+    <comment>loc:[]E3D46E804A6400CD95BF04BAD3970A76</comment>
   </data>
   <data name="Ring_FaeProtectorSignet" xml:space="preserve">
     <value>Fae Protector Signet</value>
+    <comment>loc:[]9DF6CDDF48B78C3108A756B7E10438B4</comment>
   </data>
   <data name="Ring_FaerinsSigil" xml:space="preserve">
     <value>Faerin's Sigil</value>
+    <comment>loc:[]C4B95A5E431BABB9F9F063AFA964343B</comment>
   </data>
   <data name="Ring_FaeShamanRing" xml:space="preserve">
     <value>Fae Shaman Ring</value>
+    <comment>loc:[]2C5D49C045C916CA9AC90C8455221221</comment>
   </data>
   <data name="Ring_FaeWarriorRing" xml:space="preserve">
     <value>Fae Warrior Ring</value>
+    <comment>loc:[]A6EC4B5441A2AB9DF6D1D087ABFAC626</comment>
   </data>
   <data name="Ring_FeastmastersSignet" xml:space="preserve">
     <value>Feastmaster's Signet</value>
+    <comment>loc:[]1E7FA7CF4D42665E29D44C91E5A66B43</comment>
   </data>
   <data name="Ring_FeedbackLoop" xml:space="preserve">
     <value>Feedback Loop</value>
+    <comment>loc:[]A3BECF1E4CE6022532C8AF9FD4FB03CE</comment>
   </data>
   <data name="Ring_FireStone" xml:space="preserve">
     <value>Fire Stone</value>
+    <comment>loc:[]AC2D73AA4EF27B4045A6868A5B544A0F</comment>
   </data>
   <data name="Ring_FlyweightsSting" xml:space="preserve">
     <value>Flyweight's Sting</value>
+    <comment>loc:[]2E4EA80546981023F3D9C591180249FC</comment>
   </data>
   <data name="Ring_FocusedJewel" xml:space="preserve">
     <value>Focusing Shard</value>
+    <comment>loc:[]A37E4EC241EC036321C17987852F22F8</comment>
   </data>
   <data name="Ring_FrivolousBand" xml:space="preserve">
     <value>Frivolous Band</value>
+    <comment>loc:[]B64A67BD433540882A60C4AFC705E562</comment>
   </data>
   <data name="Ring_GalvanizedResupplyBand" xml:space="preserve">
     <value>Galvanized Resupply Band</value>
+    <comment>loc:[]D01D4A314324A2F440D4439779A373BD</comment>
   </data>
   <data name="Ring_GameMastersPride" xml:space="preserve">
     <value>Game Master's Pride</value>
+    <comment>loc:[]B472B49546DE1ECFD4DCA9B2930A81D2</comment>
   </data>
   <data name="Ring_GeneratingBand" xml:space="preserve">
     <value>Generating Band</value>
+    <comment>loc:[]840060384BDBE1C4611B058D63A2E6C0</comment>
   </data>
   <data name="Ring_GroundingStone" xml:space="preserve">
     <value>Grounding Stone</value>
+    <comment>loc:[]D22F8A384A4AFF4C7FCB19A0736C490D</comment>
   </data>
   <data name="Ring_GuardiansRing" xml:space="preserve">
     <value>Guardian's Ring</value>
+    <comment>loc:[]08BDDA6C4AB12D7FDC503A8E0E460ADF</comment>
   </data>
   <data name="Ring_GunslingersRing" xml:space="preserve">
     <value>Gunslinger's Ring</value>
+    <comment>loc:[]0A27A79147F1EFA05FF89D9AC2BA4FD7</comment>
   </data>
   <data name="Ring_HardcoreMetalBand" xml:space="preserve">
     <value>Hardcore Metal Band</value>
+    <comment>loc:[]890544F746BD5C13C5887D95655230DF</comment>
   </data>
   <data name="Ring_HardenedCoil" xml:space="preserve">
     <value>Hardened Coil</value>
+    <comment>loc:[]65FE6E284DB51B3CE1ABF1AFB8726043</comment>
   </data>
   <data name="Ring_HaymakersRing" xml:space="preserve">
     <value>Haymaker's Ring</value>
+    <comment>loc:[]5D745BA7473BAA828425BB92349A8E14</comment>
   </data>
   <data name="Ring_HeartOfTheWolf" xml:space="preserve">
     <value>Heart Of The Wolf</value>
+    <comment>loc:[]880BAD8947B9D918281136AC48BA225E</comment>
   </data>
   <data name="Ring_HexWard" xml:space="preserve">
     <value>Hex Ward</value>
+    <comment>loc:[]3355D2654E1DA5CD5775078F44C0D061</comment>
   </data>
   <data name="Ring_KineticCycleStone" xml:space="preserve">
     <value>Kinetic Cycle Stone</value>
+    <comment>loc:[]199ADAB74E8DABAEE05BE29242DB6E98</comment>
   </data>
   <data name="Ring_LithicSignet" xml:space="preserve">
     <value>Lithic Signet</value>
+    <comment>loc:[]F482794A49F697E13A5A0F9956203E81</comment>
   </data>
   <data name="Ring_LivingStone" xml:space="preserve">
     <value>{Ring_LithicSignet}</value>
   </data>
   <data name="Ring_LodestoneRing" xml:space="preserve">
     <value>Lodestone Ring</value>
+    <comment>loc:[]A81B771A4B26B4580BA8859567D840FD</comment>
   </data>
   <data name="Ring_LowYieldRecoveryRing" xml:space="preserve">
     <value>Low Yield Recovery Ring</value>
+    <comment>loc:[]D3B3BB1D472D0CF9ABFF9293BF0F4EBB</comment>
   </data>
   <data name="Ring_MechanicsCog" xml:space="preserve">
     <value>Mechanic's Cog</value>
+    <comment>loc:[]396E520F432B6CA7D8A2A7A7ECB3D346</comment>
   </data>
   <data name="Ring_MetalDriver" xml:space="preserve">
     <value>Metal Driver</value>
+    <comment>loc:[]00A89ED847280F768DFFC18C0166D2ED</comment>
   </data>
   <data name="Ring_MeteoriteShardRing" xml:space="preserve">
     <value>Meteorite Shard Ring</value>
+    <comment>loc:[]9EFBCE1749C19DD7A4EA2BB195199BDE</comment>
   </data>
   <data name="Ring_Microcompressor" xml:space="preserve">
     <value>Microcompressor</value>
+    <comment>loc:[]2994914942A763077F2569AC9777932E</comment>
   </data>
   <data name="Ring_MomentumDriver" xml:space="preserve">
     <value>Momentum Driver</value>
+    <comment>loc:[]120E38EC4B4F7A72BC235F82E7EDE017</comment>
   </data>
   <data name="Ring_OutcastRing" xml:space="preserve">
     <value>Outcast Ring</value>
+    <comment>loc:[]3F823F8E42094C5B2F284594D1B01A07</comment>
   </data>
   <data name="Ring_PanMageSigil" xml:space="preserve">
     <value>Ahanae Crystal</value>
+    <comment>loc:[]14BDA8964602B89DACE869A1459EDCEC</comment>
   </data>
   <data name="Ring_PointFocusRing" xml:space="preserve">
     <value>Point Focus Ring</value>
+    <comment>loc:[]1429503041B6371748CD7BA48DF1EE8D</comment>
   </data>
   <data name="Ring_PowerSaver" xml:space="preserve">
     <value>Power Saver</value>
+    <comment>loc:[]D1474B164BFBFAFFAF381B82E5E51B2C</comment>
   </data>
   <data name="Ring_ProbabilityCord" xml:space="preserve">
     <value>Probability Cord</value>
+    <comment>loc:[]55138FF743F42C19099462954D3AF148</comment>
   </data>
   <data name="Ring_PropulsionLoop" xml:space="preserve">
     <value>Propulsion Loop</value>
+    <comment>loc:[]A204389E4FBF07DA0D756DBF3B296484</comment>
   </data>
   <data name="Ring_ProvisionerRing" xml:space="preserve">
     <value>Provisioner Ring</value>
+    <comment>loc:[]F5D42B72458D588B0626F481B5AD025A</comment>
   </data>
   <data name="Ring_ReapingStone" xml:space="preserve">
     <value>Reaping Stone</value>
+    <comment>loc:[]3B84593440AEB9D6344B3B819A22C4E8</comment>
   </data>
   <data name="Ring_ReroutingCable" xml:space="preserve">
     <value>Rerouting Cable</value>
+    <comment>loc:[]44BB612A41C5321ECF8E89A05966C4BC</comment>
   </data>
   <data name="Ring_ReserveBoostingGem" xml:space="preserve">
     <value>Reserve Boosting Gem</value>
+    <comment>loc:[]4F65E2EA49C30B12CD869C9854C32638</comment>
   </data>
   <data name="Ring_RingOfCrisis" xml:space="preserve">
     <value>Ring of Crisis</value>
+    <comment>loc:[]03AE2A674E92922935269C8FEACB7617</comment>
   </data>
   <data name="Ring_RingOfDeflection" xml:space="preserve">
     <value>Ring of Deflection</value>
+    <comment>loc:[]E39F7E1F484B1B9B3EFD8BB64A1E07DB</comment>
   </data>
   <data name="Ring_RingOfDiversion" xml:space="preserve">
     <value>Ring of Diversion</value>
+    <comment>loc:[]A137BAC14889731EC1EBF2959E3461EA</comment>
   </data>
   <data name="Ring_RingOfFlawedBeauty" xml:space="preserve">
     <value>Ring of Flawed Beauty</value>
+    <comment>loc:[]2F5E3972497BA84449A03CAE8AA2DB1B</comment>
   </data>
   <data name="Ring_RingOfGrace" xml:space="preserve">
     <value>Ring of Grace</value>
+    <comment>loc:[]D5BDCECE4C3B2A3FC55709A3C0C13811</comment>
   </data>
   <data name="Ring_RingOfOmens" xml:space="preserve">
     <value>Ring of Omens</value>
+    <comment>loc:[]F70F0D064CDD1937D0EECD9D81787F81</comment>
   </data>
   <data name="Ring_RingOfRestocking" xml:space="preserve">
     <value>Ring Of Restocking</value>
+    <comment>loc:[]BBF93A8449AF9A05FBED3B81A0A5B446</comment>
   </data>
   <data name="Ring_RingOfRetribution" xml:space="preserve">
     <value>Ring of Retribution</value>
+    <comment>loc:[]457F009947A38BAF9F8EF0B2A82CE9E6</comment>
   </data>
   <data name="Ring_RingOfTheAdmiral" xml:space="preserve">
     <value>Worn Admiral's Ring</value>
+    <comment>loc:[]5C7D6C0143688F955D89EF8D5E88E3E8</comment>
   </data>
   <data name="Ring_RingOfTheForestSpirit" xml:space="preserve">
     <value>Ring of the Forest Spirit</value>
+    <comment>loc:[]065D763745A48C4C0029FCB716744FDF</comment>
   </data>
   <data name="Ring_RingOfTheRobust" xml:space="preserve">
     <value>Ring Of The Robust</value>
+    <comment>loc:[]0B57CBE346F6A3F928F97991036E8E73</comment>
   </data>
   <data name="Ring_RockOfAnguish" xml:space="preserve">
     <value>Rock of Anguish</value>
+    <comment>loc:[]0A15956245300574B3522C9981CA772B</comment>
   </data>
   <data name="Ring_Rotward" xml:space="preserve">
     <value>Rotward</value>
+    <comment>loc:[]79D7626746E07F123172F6A2FEA34679</comment>
   </data>
   <data name="Ring_RustedHeirloom" xml:space="preserve">
     <value>Rusted Heirloom</value>
+    <comment>loc:[]CE74AABF43C1AC0BBE097AAA1052C748</comment>
   </data>
   <data name="Ring_Sagestone" xml:space="preserve">
     <value>Sagestone</value>
+    <comment>loc:[]D5D5EA424406CD4704C6E2B64F502693</comment>
   </data>
   <data name="Ring_SealOfTheEmpress" xml:space="preserve">
     <value>Seal of the Empress</value>
+    <comment>loc:[]0ED2BDFB44027904AECE30B701A32F3B</comment>
   </data>
   <data name="Ring_ShaedBloomCrystal" xml:space="preserve">
     <value>Shaed Bloom Crystal</value>
   </data>
   <data name="Ring_ShardBandedRing" xml:space="preserve">
     <value>Shard Banded Ring</value>
+    <comment>loc:[]75CF5D7D478F91CBF1D05F80AAA5E337</comment>
   </data>
   <data name="Ring_ShinyHogLure" xml:space="preserve">
     <value>Shiny Hog Lure</value>
+    <comment>loc:[]BBE5D8EA419D7261213F31B400F54D25</comment>
   </data>
   <data name="Ring_SingedRing" xml:space="preserve">
     <value>Singed Ring</value>
+    <comment>loc:[]054277744C2DB9D2FE77E390F1CEEB6F</comment>
   </data>
   <data name="Ring_SlayersCrest" xml:space="preserve">
     <value>Slayer's Crest</value>
+    <comment>loc:[]148A26084F4F9A09498ACB881B054433</comment>
   </data>
   <data name="Ring_SoulLink" xml:space="preserve">
     <value>Soul Link</value>
+    <comment>loc:[]E6F5DF6044AEC2606E7FB2B834FF9141</comment>
   </data>
   <data name="Ring_SpiritStone" xml:space="preserve">
     <value>Spirit Stone</value>
+    <comment>loc:[]EED7EB284E7DEFD3456B0A84BB7CB301</comment>
   </data>
   <data name="Ring_StockpileCharger" xml:space="preserve">
     <value>Stockpile Charger</value>
+    <comment>loc:[]3CD189D94A597E17565FDE99855385B1</comment>
   </data>
   <data name="Ring_StoneOfBalance" xml:space="preserve">
     <value>Stone of Balance</value>
+    <comment>loc:[]BEA8D4754533F4E3B1C18CB53454216A</comment>
   </data>
   <data name="Ring_StoneOfContinuance" xml:space="preserve">
     <value>Stone of Continuance</value>
+    <comment>loc:[]F7F23F5E4EE5B7CAFAFB968F4D4B5937</comment>
   </data>
   <data name="Ring_StoneOfExpanse" xml:space="preserve">
     <value>Stone of Expanse</value>
+    <comment>loc:[]9F3A2F6B496309F469764EB72F73B513</comment>
   </data>
   <data name="Ring_StoneOfMalevolence" xml:space="preserve">
     <value>Stone Of Malevolence</value>
+    <comment>loc:[]26821ADC47E8E5E5693AC48C0C7D4B1C</comment>
   </data>
   <data name="Ring_StreamCoupler" xml:space="preserve">
     <value>Stream Coupler</value>
+    <comment>loc:[]BA447C3745B3EA755C7E78B215B2BD30</comment>
   </data>
   <data name="Ring_StrongArmBand" xml:space="preserve">
     <value>Ring of the Damned</value>
+    <comment>loc:[]40D66F63483A5C3675483EB8B3A21B6D</comment>
   </data>
   <data name="Ring_SubterfugeLink" xml:space="preserve">
     <value>Subterfuge Link</value>
+    <comment>loc:[]55D6A2444EE6E2F29DC1D4B19FFD3066</comment>
   </data>
   <data name="Ring_SuppressionWard" xml:space="preserve">
     <value>Suppression Ward</value>
+    <comment>loc:[]D8B41EBE432AE5761D90FCA9DEEE9E4C</comment>
   </data>
   <data name="Ring_TargetingJewel" xml:space="preserve">
     <value>Targeting Jewel</value>
+    <comment>loc:[]629A8B95438138D2D17B8B8B11701AE2</comment>
   </data>
   <data name="Ring_TarnishedRing" xml:space="preserve">
     <value>Tarnished Ring</value>
+    <comment>loc:[]09452D40467D92F288323796E3A67D0A</comment>
   </data>
   <data name="Ring_TearOfKaeula" xml:space="preserve">
     <value>Tear of Kaeula</value>
+    <comment>loc:[]394172EF4B681D67C2C4DDA5AB28B66D</comment>
   </data>
   <data name="Ring_TempestConduit" xml:space="preserve">
     <value>Tempest Conduit</value>
+    <comment>loc:[]37D6A84C4A87A001886DE7A05F4296BE</comment>
   </data>
   <data name="Ring_TightlyWoundCoil" xml:space="preserve">
     <value>Tightly Wound Coil</value>
+    <comment>loc:[]FE53BC4341230F4C0DBC6FAE7B6F80DC</comment>
   </data>
   <data name="Ring_TimekeepersJewel" xml:space="preserve">
     <value>Timekeeper's Jewel</value>
+    <comment>loc:[]51BCA61B445EBD37033DB890169789AB</comment>
   </data>
   <data name="Ring_TombDwellersRing" xml:space="preserve">
     <value>Tomb Dweller's Ring</value>
+    <comment>loc:[]5331420B47B4ABA42149C9A9D671680D</comment>
   </data>
   <data name="Ring_VacuumSeal" xml:space="preserve">
     <value>Vacuum Seal</value>
+    <comment>loc:[]74287D44446E862A155A5EB204F85F1D</comment>
   </data>
   <data name="Ring_VestigeOfPower" xml:space="preserve">
     <value>Vestige of Power</value>
+    <comment>loc:[]4FADE13B42571ECE9008BFACF42C833A</comment>
   </data>
   <data name="Ring_WaxSealedRing" xml:space="preserve">
     <value>Wax Sealed Ring</value>
+    <comment>loc:[]A683983F436A1CE895AFBEBF24D7AA9C</comment>
   </data>
   <data name="Ring_WhitePawnStamp" xml:space="preserve">
     <value>White Pawn Stamp</value>
+    <comment>loc:[]E71025CE4D664DB37C62738F51FF3579</comment>
   </data>
   <data name="Ring_WindHollowCirclet" xml:space="preserve">
     <value>Wind Hollow Circlet</value>
+    <comment>loc:[]A33E917842D137CF19A158934B5DFD17</comment>
   </data>
   <data name="Ring_ZaniasMalice" xml:space="preserve">
     <value>Zania's Malice</value>
+    <comment>loc:[]4EE6BDAB431F383583D8A692954FD70D</comment>
   </data>
   <data name="Ring_ZoheesRing" xml:space="preserve">
     <value>Zohee's Ring</value>
+    <comment>loc:[]4EA70E8D41A347AAB6F4F592F6A82070</comment>
   </data>
   <data name="RisingTides" xml:space="preserve">
     <value>Flooding Sewer</value>
@@ -1736,103 +2376,136 @@
     <value>Tome of Knowledge</value>
   </data>
   <data name="Traits" xml:space="preserve">
-    <value>Traits</value>
+    <value>Trait</value>
+    <comment>loc:[]683F8F6642E47111F9A3A7AE06BFCA38</comment>
   </data>
   <data name="Trait_AmmoReserves" xml:space="preserve">
     <value>Ammo Reserves</value>
+    <comment>loc:[]0DBA4A014F91FBE167D27FAEB7B38A75</comment>
   </data>
   <data name="Trait_Amplitude" xml:space="preserve">
     <value>Amplitude</value>
+    <comment>loc:[]82A72AEB40D121995C04DAB6098683C9</comment>
   </data>
   <data name="Trait_ArcaneStrike" xml:space="preserve">
     <value>Arcane Strike</value>
+    <comment>loc:[]B2C3CA94428F7AF0390A9FAFE95EB7A9</comment>
   </data>
   <data name="Trait_Barkskin" xml:space="preserve">
     <value>Barkskin</value>
+    <comment>loc:[]34C1F5B4469FC6A432F6998040B69730</comment>
   </data>
   <data name="Trait_BloodBond" xml:space="preserve">
     <value>Blood Bond</value>
+    <comment>loc:[]1DC2476F4570775FE29CAE872B8B956E</comment>
   </data>
   <data name="Trait_Bloodstream" xml:space="preserve">
     <value>Bloodstream</value>
+    <comment>loc:[]BA50292B4CAC5C639F1707B24316804A</comment>
   </data>
   <data name="Trait_Endurance" xml:space="preserve">
     <value>Endurance</value>
+    <comment>loc:[]903CF7D9428E18205D3F8E8AB88B9FBD</comment>
   </data>
   <data name="Trait_Expertise" xml:space="preserve">
     <value>Expertise</value>
+    <comment>loc:[]2058F0B542AAAA962BF04D952F35909C</comment>
   </data>
   <data name="Trait_Fitness" xml:space="preserve">
     <value>Fitness</value>
+    <comment>loc:[]A43AAAC74A119A2D25C0038B3E5A34A9</comment>
   </data>
   <data name="Trait_FlashCaster" xml:space="preserve">
     <value>Flash Caster</value>
+    <comment>loc:[]51E92AB74F4B968B0142AE987FDBCF6E</comment>
   </data>
   <data name="Trait_Footwork" xml:space="preserve">
     <value>Footwork</value>
+    <comment>loc:[]FEC70C5845804275F42032AC444BE281</comment>
   </data>
   <data name="Trait_Fortify" xml:space="preserve">
     <value>Fortify</value>
+    <comment>loc:[]68B50B194F708739867F75B09B2CAF59</comment>
   </data>
   <data name="Trait_Glutton" xml:space="preserve">
     <value>Glutton</value>
+    <comment>loc:[]228E5A624CDC7E078C1FD9802ED81EEB</comment>
   </data>
   <data name="Trait_Handling" xml:space="preserve">
     <value>Handling</value>
+    <comment>loc:[]C8892DCD4EA6272AA73E7C86669FFB8C</comment>
   </data>
   <data name="Trait_Kinship" xml:space="preserve">
     <value>Kinship</value>
+    <comment>loc:[]0BC52F9C4EF640C0407E4F873378D397</comment>
   </data>
   <data name="Trait_Longshot" xml:space="preserve">
     <value>Longshot</value>
+    <comment>loc:[]3708FACF4A4F961A9A088694AD856404</comment>
   </data>
   <data name="Trait_Potency" xml:space="preserve">
     <value>Potency</value>
+    <comment>loc:[]2A82AB9D45345E9F77E952A16876E28A</comment>
   </data>
   <data name="Trait_Recovery" xml:space="preserve">
     <value>Recovery</value>
+    <comment>loc:[]9C9FD4D347A22EB61889878CE176B72C</comment>
   </data>
   <data name="Trait_Regrowth" xml:space="preserve">
     <value>Regrowth</value>
+    <comment>loc:[]2773F7F940ABA9FDF19203903397609C</comment>
   </data>
   <data name="Trait_Resonance" xml:space="preserve">
     <value>Resonance</value>
+    <comment>loc:[]D0F95F75485FB10E1CC69097329C1933</comment>
   </data>
   <data name="Trait_Revivalist" xml:space="preserve">
     <value>Revivalist</value>
+    <comment>loc:[]386046CB4FBAE0F5B38F19AA75F61F57</comment>
   </data>
   <data name="Trait_Rugged" xml:space="preserve">
     <value>Rugged</value>
+    <comment>loc:[]6B44529E45B25DB0AB34D39671AC7673</comment>
   </data>
   <data name="Trait_Scholar" xml:space="preserve">
     <value>Scholar</value>
+    <comment>loc:[]E25CDDB9417AE1BDA125E895D9A75EEB</comment>
   </data>
   <data name="Trait_Shadeskin" xml:space="preserve">
     <value>Shadeskin</value>
+    <comment>loc:[]399DC89E4BB4F8D5F64C42A3913300CA</comment>
   </data>
   <data name="Trait_Siphoner" xml:space="preserve">
     <value>Siphoner</value>
+    <comment>loc:[]49D4221248156902CBA1C9AB9A59FE3B</comment>
   </data>
   <data name="Trait_Spirit" xml:space="preserve">
     <value>Spirit</value>
+    <comment>loc:[]F6654FEF4B4875921C9DBD94C22B4B4D</comment>
   </data>
   <data name="Trait_StrongBack" xml:space="preserve">
     <value>Strong Back</value>
+    <comment>loc:[]8AF34FBC4A101FA1875223B38F4DD3CD</comment>
   </data>
   <data name="Trait_Swiftness" xml:space="preserve">
     <value>Swiftness</value>
+    <comment>loc:[]4BBB38204CDD7B6B37B33AB2C74CA670</comment>
   </data>
   <data name="Trait_Triage" xml:space="preserve">
     <value>Triage</value>
+    <comment>loc:[]BFC85AB54CAC47A90382F395F497B002</comment>
   </data>
   <data name="Trait_Untouchable" xml:space="preserve">
     <value>Untouchable</value>
+    <comment>loc:[]EB2DF1F04CD4308E5878D9A9917CE5CC</comment>
   </data>
   <data name="Trait_Vigor" xml:space="preserve">
     <value>Vigor</value>
+    <comment>loc:[]5E29E2294D390756AC7E2485E49CE80C</comment>
   </data>
   <data name="Trait_Wayfarer" xml:space="preserve">
     <value>Wayfarer</value>
+    <comment>loc:[]815E8A844DA9D41A809C40A74A101420</comment>
   </data>
   <data name="TwilightVale" xml:space="preserve">
     <value>Twilight Vale</value>
@@ -1858,199 +2531,264 @@
     <value>Ward 13</value>
   </data>
   <data name="Weapons" xml:space="preserve">
-    <value>Weapons</value>
+    <value>Weapon</value>
+    <comment>loc:[]070115864098D9A6A44628884AF169B3</comment>
   </data>
   <data name="Weapon_Aphelion" xml:space="preserve">
     <value>Aphelion</value>
+    <comment>loc:[]8FE00F834E02E118F54AB7A1EC886600</comment>
   </data>
   <data name="Weapon_AssassinsDagger" xml:space="preserve">
     <value>Assassin's Dagger</value>
+    <comment>loc:[]E344B0DC4D636C3EC776BF857F6FD1A7</comment>
   </data>
   <data name="Weapon_AssaultRifle" xml:space="preserve">
     <value>Blackmaw AR-47</value>
+    <comment>loc:[]CA084D5F4002D7358B471C9DF9139E19</comment>
   </data>
   <data name="Weapon_AtomSmasher" xml:space="preserve">
     <value>Atom Smasher</value>
+    <comment>loc:[]26F166FA4AFD23526CCF9F8C063B6061</comment>
   </data>
   <data name="Weapon_AtomSplitter" xml:space="preserve">
     <value>Atom Splitter</value>
+    <comment>loc:[]73BD40B44698300CCD55EBA33E4E21A1</comment>
   </data>
   <data name="Weapon_BladeOfGul" xml:space="preserve">
     <value>Blade of Gul</value>
+    <comment>loc:[]5E7852714781B9BE31F1669C4CF8E3FF</comment>
   </data>
   <data name="Weapon_BoltDriver" xml:space="preserve">
     <value>Bolt Driver</value>
+    <comment>loc:[]2AF803474094043823ECCFA0508D6591</comment>
   </data>
   <data name="Weapon_BoneChopper" xml:space="preserve">
     <value>Bone Chopper</value>
+    <comment>loc:[]93DA4FAB4E2B3BA9948A768F3B16FA4B</comment>
   </data>
   <data name="Weapon_Bow" xml:space="preserve">
     <value>Royal Hunting Bow</value>
+    <comment>loc:[]9B85EAE74B54BA39126882BB43614C1F</comment>
   </data>
   <data name="Weapon_CrescentMoon" xml:space="preserve">
     <value>Crescent Moon</value>
+    <comment>loc:[]9286531145FDF96B49B6D2858CE874AF</comment>
   </data>
   <data name="Weapon_Crossbow" xml:space="preserve">
     <value>Crossbow</value>
+    <comment>loc:[]09D8CF7B4789209027550894FD93B6F3</comment>
   </data>
   <data name="Weapon_CubeGun" xml:space="preserve">
     <value>Cube Gun</value>
+    <comment>loc:[]08BA45F6456668F7AD9391B688F2F48D</comment>
   </data>
   <data name="Weapon_Deceit" xml:space="preserve">
     <value>Deceit</value>
+    <comment>loc:[]2B2980F24A5ACD42F71D7F96B238F256</comment>
   </data>
   <data name="Weapon_Dreamcatcher" xml:space="preserve">
     <value>Dreamcatcher</value>
+    <comment>loc:[]EB8637AF4F6BA42E661351B2D04FF1E3</comment>
   </data>
   <data name="Weapon_EdgeOfTheForest" xml:space="preserve">
     <value>Edge of the Forest</value>
+    <comment>loc:[]1AFDF22D4077A4D80A037B86DE67C163</comment>
   </data>
   <data name="Weapon_Enigma" xml:space="preserve">
     <value>Enigma</value>
+    <comment>loc:[]42DA7FD44766E6F7955E95B27ABB94F4</comment>
   </data>
   <data name="Weapon_FeralJudgment" xml:space="preserve">
     <value>Feral Judgment</value>
+    <comment>loc:[]9A1CAB44416BD64F8289DE84055E9033</comment>
   </data>
   <data name="Weapon_Flail" xml:space="preserve">
     <value>Steel Flail</value>
+    <comment>loc:[]F37A104F430BD9772345278C6070AD0C</comment>
   </data>
   <data name="Weapon_Godsplitter" xml:space="preserve">
     <value>Godsplitter</value>
+    <comment>loc:[]6C8E624B4B4D4D2BECC89B9A2B7E7A40</comment>
   </data>
   <data name="Weapon_Greatsword" xml:space="preserve">
     <value>Iron Greatsword</value>
+    <comment>loc:[]ED6A2FEE4D490C208F63C89975CD0546</comment>
   </data>
   <data name="Weapon_Hatchet" xml:space="preserve">
     <value>Scrap Hatchet</value>
+    <comment>loc:[]7061C1254D20EB4C279DFF897915DB6C</comment>
   </data>
   <data name="Weapon_Hellfire" xml:space="preserve">
     <value>Hellfire</value>
+    <comment>loc:[]FCB14070457404A5BBE5A4BDCF2264C8</comment>
   </data>
   <data name="Weapon_HerosSword" xml:space="preserve">
     <value>Hero's Sword</value>
+    <comment>loc:[]DE491392430C388931FA01B95EC80D6D</comment>
   </data>
   <data name="Weapon_HuntingPistol" xml:space="preserve">
     <value>Sureshot</value>
+    <comment>loc:[]D65C32F44034C920523BF389FC778086</comment>
   </data>
   <data name="Weapon_HuntressSpear" xml:space="preserve">
     <value>Huntress Spear</value>
+    <comment>loc:[]E6A48E4147E000D272DEA586C3D1778B</comment>
   </data>
   <data name="Weapon_Katana" xml:space="preserve">
     <value>Steel Katana</value>
+    <comment>loc:[]F34690D5432B8F1C0C0C97AF15B56877</comment>
   </data>
   <data name="Weapon_KrellAxe" xml:space="preserve">
     <value>Krell Axe</value>
+    <comment>loc:[]F0DCE8C840E5085711656E89A3C6CBB8</comment>
   </data>
   <data name="Weapon_LabyrinthStaff" xml:space="preserve">
     <value>Labyrinth Staff</value>
+    <comment>loc:[]17900432450368A5163275BB8F6B39FF</comment>
   </data>
   <data name="Weapon_LeverAction" xml:space="preserve">
     <value>Wrangler 1860</value>
+    <comment>loc:[]B517B6CB485483533354B3A6E12FFE05</comment>
   </data>
   <data name="Weapon_LeverAction_Rusty" xml:space="preserve">
     <value>Rusty Lever Action</value>
+    <comment>loc:[]31FD8883493E9BB41D85FEBE36211AAA</comment>
   </data>
   <data name="Weapon_LMG" xml:space="preserve">
     <value>XMG57 "Bonesaw"</value>
+    <comment>loc:[]E78D003E450C55A1E0A0DB83FA5D0441</comment>
   </data>
   <data name="Weapon_Magnum" xml:space="preserve">
     <value>Silverback Model 500</value>
+    <comment>loc:[]A37191A94D057AE8D2B075BD0777DE14</comment>
   </data>
   <data name="Weapon_Merciless" xml:space="preserve">
     <value>Merciless</value>
+    <comment>loc:[]15400D9349ECB9DE143648919A5D8893</comment>
   </data>
   <data name="Weapon_Meridian" xml:space="preserve">
     <value>Meridian</value>
+    <comment>loc:[]74990729463F2EBA7EBF67851DD10540</comment>
   </data>
   <data name="Weapon_Nebula" xml:space="preserve">
     <value>Nebula</value>
+    <comment>loc:[]88F655794AF1F2E142C488927EA8447B</comment>
   </data>
   <data name="Weapon_Nightfall" xml:space="preserve">
     <value>Nightfall</value>
+    <comment>loc:[]E60131BB4DD7587126AD35A21E25C617</comment>
   </data>
   <data name="Weapon_Nightshade" xml:space="preserve">
     <value>Nightshade</value>
+    <comment>loc:[]37C7D29D4384F83631B676903B6A69D1</comment>
   </data>
   <data name="Weapon_OrnateBlade" xml:space="preserve">
     <value>Ornate Blade</value>
+    <comment>loc:[]E7FC1DA542EE7ADD6F7705AB5E9E3B69</comment>
   </data>
   <data name="Weapon_PlasmaCutter" xml:space="preserve">
     <value>Plasma Cutter</value>
+    <comment>loc:[]D2B9E14443951727C50C75A2E12991C2</comment>
   </data>
   <data name="Weapon_PulseRifle" xml:space="preserve">
     <value>Pulse Rifle</value>
+    <comment>loc:[]01FA67C645C404FD760BD7BCDB113FBB</comment>
   </data>
   <data name="Weapon_RedDoeStaff" xml:space="preserve">
     <value>Red Doe Staff</value>
+    <comment>loc:[]B43B9ECD497DB14A474C15A9578B671A</comment>
   </data>
   <data name="Weapon_Repeater_Rusty" xml:space="preserve">
     <value>Rusty Repeater</value>
+    <comment>loc:[]72D05C32481F46D9D3EEBE8F7072A14F</comment>
   </data>
   <data name="Weapon_Revolver" xml:space="preserve">
     <value>Western Classic</value>
+    <comment>loc:[]CA3932C44038BB748E80B599B2D8D6CB</comment>
   </data>
   <data name="Weapon_RoyalBroadsword" xml:space="preserve">
     <value>Royal Broadsword</value>
+    <comment>loc:[]E2DC97264DBCB1247E17829726D80DFE</comment>
   </data>
   <data name="Weapon_RunePistol" xml:space="preserve">
     <value>Rune Pistol</value>
+    <comment>loc:[]944A046B473097D347389B9AD5E2004C</comment>
   </data>
   <data name="Weapon_RuptureCannon" xml:space="preserve">
     <value>Rupture Cannon</value>
+    <comment>loc:[]963D52DE4DB159DA593673A04067BF6A</comment>
   </data>
   <data name="Weapon_Sagittarius" xml:space="preserve">
     <value>Sagittarius</value>
+    <comment>loc:[]C8CA6BED48F045BD05FDC99E4A24AB1C</comment>
   </data>
   <data name="Weapon_Savior" xml:space="preserve">
     <value>Savior</value>
+    <comment>loc:[]1AFA69A14D612A3D5C16859CCA409BA1</comment>
   </data>
   <data name="Weapon_ServicePistol" xml:space="preserve">
     <value>Service Pistol</value>
+    <comment>loc:[]C8CDF03E4EF6E5E783675D98109BF6D3</comment>
   </data>
   <data name="Weapon_ShortBarrel" xml:space="preserve">
     <value>Double Barrel</value>
+    <comment>loc:[]BF26A48A4228ED746A72EE98E24A39C7</comment>
   </data>
   <data name="Weapon_Shotgun" xml:space="preserve">
     <value>Ford's Scattergun</value>
+    <comment>loc:[]643E159443D67AB85AE36EB7FCBF3AF5</comment>
   </data>
   <data name="Weapon_SMG" xml:space="preserve">
     <value>MP60-R</value>
+    <comment>loc:[]CC95DB7E4C7851824413BB8E6744B569</comment>
   </data>
   <data name="Weapon_Smolder" xml:space="preserve">
     <value>Smolder</value>
+    <comment>loc:[]4B1A324A42EB02B7E15E16B3AD31B741</comment>
   </data>
   <data name="Weapon_Sorrow" xml:space="preserve">
     <value>Sorrow</value>
+    <comment>loc:[]738C4F8E461AFC2220F7839A505375D1</comment>
   </data>
   <data name="Weapon_SpectralBlade" xml:space="preserve">
     <value>Spectral Blade</value>
+    <comment>loc:[]C2EA69F644CC0526EC3DD99D31DD2525</comment>
   </data>
   <data name="Weapon_Sporebloom" xml:space="preserve">
     <value>Sporebloom</value>
+    <comment>loc:[]6138405E49001E75A02259A9EF44CE80</comment>
   </data>
   <data name="Weapon_Starkiller" xml:space="preserve">
     <value>Starkiller</value>
+    <comment>loc:[]ABC1A5EA49E13D4F285565BF0072B422</comment>
   </data>
   <data name="Weapon_StarShot" xml:space="preserve">
     <value>Star Shot</value>
+    <comment>loc:[]E38BF782451BA8A2412500994CC67E21</comment>
   </data>
   <data name="Weapon_Stonebreaker" xml:space="preserve">
     <value>Stonebreaker</value>
+    <comment>loc:[]EDAF5CBB40F4140DEDDA1D93C59FA07C</comment>
   </data>
   <data name="Weapon_TalRatha_Hammer" xml:space="preserve">
     <value>Gas Giant</value>
+    <comment>loc:[]BA6B270B429032F62DBCD3B8E3C313F5</comment>
   </data>
   <data name="Weapon_TommyGun" xml:space="preserve">
     <value>Chicago Typewriter</value>
+    <comment>loc:[]42ADEA3B4B8A413FB09958BD9902AC72</comment>
   </data>
   <data name="Weapon_TwistedArbalest" xml:space="preserve">
     <value>Twisted Arbalest</value>
+    <comment>loc:[]B316DEC04B5A457FCED6F6A50E8F5E46</comment>
   </data>
   <data name="Weapon_ViceGrips" xml:space="preserve">
     <value>Vice Grips</value>
+    <comment>loc:[]486E06A8452AADF1B2279BB9C930565A</comment>
   </data>
   <data name="Weapon_WorldsEdge" xml:space="preserve">
     <value>World's Edge</value>
+    <comment>loc:[]93DE94BB49D2B2EA313DBFB7A7211E7F</comment>
   </data>
   <data name="WindHollow" xml:space="preserve">
     <value>Flute Tower</value>
@@ -2078,9 +2816,11 @@
   </data>
   <data name="Weapon_CoachGun" xml:space="preserve">
     <value>Coach Gun</value>
+    <comment>loc:[]2B99EB274865D7A7397A24B7050B0438</comment>
   </data>
   <data name="Ring_BandOfAccord" xml:space="preserve">
     <value>Band of Accord</value>
+    <comment>loc:[]D25FE3A04CE847B638E18B8F5892F2AF</comment>
   </data>
   <data name="Armor_Arcanist" xml:space="preserve">
     <value>Labyrinth</value>
@@ -2090,36 +2830,47 @@
   </data>
   <data name="Amulet_NightmareSpiral" xml:space="preserve">
     <value>Nightmare Spiral</value>
+    <comment>loc:[]AAE053994DF7D4445DEF20BDB7B97D7C</comment>
   </data>
   <data name="Amulet_OnyxPendulum" xml:space="preserve">
     <value>Onyx Pendulum</value>
+    <comment>loc:[]ACD1D39547D911EE963E97A0C64922D4</comment>
   </data>
   <data name="Amulet_SoulAnchor" xml:space="preserve">
     <value>Soul Anchor</value>
+    <comment>loc:[]D15FBE0C4E5B45CC87FB9BABA45FB8B1</comment>
   </data>
   <data name="Amulet_VoidIdol" xml:space="preserve">
     <value>Void Idol</value>
+    <comment>loc:[]92B672434CE6B049EB9AE6B0ED2CD61B</comment>
   </data>
   <data name="MetaGem_Battery" xml:space="preserve">
     <value>Battery</value>
+    <comment>loc:[]F3FF16AF49234996F36450AA9B1BEE1C</comment>
   </data>
   <data name="MetaGem_DeadlyCalm" xml:space="preserve">
     <value>Deadly Calm</value>
+    <comment>loc:[]61226C5A4CAD0F6EE04637BFEC09DFF7</comment>
   </data>
   <data name="MetaGem_Dervish" xml:space="preserve">
     <value>Dervish</value>
+    <comment>loc:[]DEC99CBD42CC95CCA5B852957063FB5B</comment>
   </data>
   <data name="MetaGem_Feedback" xml:space="preserve">
     <value>Feedback</value>
+    <comment>loc:[]ACE26DEF4508E07F1A97968DD6992498</comment>
   </data>
   <data name="MetaGem_GhostShell" xml:space="preserve">
     <value>Ghost Shell</value>
+    <comment>loc:[]98BAFA1C4D4AD38DCE6F68B738CC2C29</comment>
   </data>
   <data name="MetaGem_Harmonizer" xml:space="preserve">
     <value>Harmonizer</value>
+    <comment>loc:[]E3C10C7D4B3973C99CFE099317261FD9</comment>
   </data>
   <data name="MetaGem_Resentment" xml:space="preserve">
     <value>Resentment</value>
+    <comment>loc:[]703CD2FD4208DBBDEA6E84A223CB537E</comment>
   </data>
   <data name="MetaGem_ShieldBreaker" xml:space="preserve">
     <value>Shielded Strike</value>
@@ -2127,141 +2878,183 @@
   </data>
   <data name="MetaGem_Slayer" xml:space="preserve">
     <value>Slayer</value>
+    <comment>loc:[]E0315A0B47640A9738B3E4B9D11158A4</comment>
   </data>
   <data name="MetaGem_WeaponLord" xml:space="preserve">
     <value>Weaponlord</value>
+    <comment>loc:[]E53D24AF43CC82809CADC1B421F53A65</comment>
   </data>
   <data name="RedDoeStatue" xml:space="preserve">
     <value>Red Doe Statue</value>
   </data>
   <data name="Relic_Consumable_DivertingHeart" xml:space="preserve">
     <value>Diverting Heart</value>
+    <comment>loc:[]D97640DD479F9E7CA914DFBA6721F67F</comment>
   </data>
   <data name="Ring_BrightSteelRing" xml:space="preserve">
     <value>Dull Steel Ring</value>
+    <comment>loc:[]EE1D4B3341E2EF8E52A2D0B9FA6930C1</comment>
   </data>
   <data name="Ring_SapphireDreamstone" xml:space="preserve">
     <value>Sapphire Dreamstone</value>
+    <comment>loc:[]8402942A411E68E8D09B9CB8DFDC8A3A</comment>
   </data>
   <data name="Weapon_OrnateFlail" xml:space="preserve">
     <value>Ornate Flail</value>
+    <comment>loc:[]FE72B6C448202A2C65E77E8F3C3A9E62</comment>
   </data>
   <data name="WidowsCourt" xml:space="preserve">
     <value>The Widow's Court</value>
   </data>
   <data name="Ring_BerserkersCrest" xml:space="preserve">
     <value>Berserker's Crest</value>
+    <comment>loc:[]94963E6C4AE4FEBE6E46FC8E919D1407</comment>
   </data>
   <data name="Ring_DevouringLoop" xml:space="preserve">
     <value>Devoured Loop</value>
+    <comment>loc:[]4C4CAC234CE7FD67CC1E3CAE52A7CB36</comment>
   </data>
   <data name="Weapon_RebellionSpear" xml:space="preserve">
     <value>Rebellion Spear</value>
+    <comment>loc:[]898E589A45D0388C5E2792861A797524</comment>
   </data>
   <data name="Weapon_Repeater" xml:space="preserve">
     <value>Repeater Pistol</value>
+    <comment>loc:[]91EC99EF4B40AC081E6AA8A2CFFEB721</comment>
   </data>
   <data name="Weapon_MachinePistol" xml:space="preserve">
     <value>Tech 22</value>
+    <comment>loc:[]57510857473DEEE718F362BFE8399102</comment>
   </data>
   <data name="Weapon_Repulsor" xml:space="preserve">
     <value>Repulsor</value>
+    <comment>loc:[]818B341D4A2E603FE9AB31B82816589D</comment>
   </data>
   <data name="Weapon_Huntmaster" xml:space="preserve">
     <value>Huntmaster M1</value>
+    <comment>loc:[]FB754E13470D2A90705BB387C736506E</comment>
   </data>
   <data name="Weapon_Sword" xml:space="preserve">
     <value>Steel Sword</value>
+    <comment>loc:[]FCF519CB41286A1FAFD68A97D3D749D0</comment>
   </data>
   <data name="Weapon_Claws" xml:space="preserve">
     <value>Rusted Claws</value>
+    <comment>loc:[]9100E4E04BD954169AC384BD878ECB1B</comment>
   </data>
   <data name="Weapon_DecayedClaws" xml:space="preserve">
     <value>Decayed Claws</value>
+    <comment>loc:[]D47D4E1A4B462F5E8E15DA8DEC51D520</comment>
   </data>
   <data name="Weapon_Hammer" xml:space="preserve">
     <value>Scrap Hammer</value>
+    <comment>loc:[]774E249E4081B1D1DCEE6B889DF2F183</comment>
   </data>
   <data name="Weapon_Spear" xml:space="preserve">
     <value>Steel Spear</value>
+    <comment>loc:[]9E22B67044597F3923A8D789A50BA581</comment>
   </data>
   <data name="Weapon_Staff" xml:space="preserve">
     <value>Scrap Staff</value>
+    <comment>loc:[]D67EDC4640BD81A51CE72A8DE16EB505</comment>
   </data>
   <data name="Weapon_KnuckleDusters" xml:space="preserve">
     <value>Knuckle Dusters</value>
+    <comment>loc:[]626383FD4AE9746078D76085EA71250F</comment>
   </data>
   <data name="Weapon_AutoShotgun" xml:space="preserve">
     <value>AS-10 "Bulldog"</value>
+    <comment>loc:[]B70C637A4DCED9C9E1999281FB47EF5F</comment>
   </data>
   <data name="Weapon_SniperRifle" xml:space="preserve">
     <value>Widowmaker</value>
+    <comment>loc:[]902B13FB40F386384A898D9D53167505</comment>
   </data>
   <data name="Relic_Consumable_ConstrainedHeart" xml:space="preserve">
     <value>Constrained Heart</value>
+    <comment>loc:[]0CBAE044400561B31103DA94BA10BB9B</comment>
   </data>
   <data name="TheNest" xml:space="preserve">
     <value>Severed Hand</value>
   </data>
   <data name="Trait_Affliction" xml:space="preserve">
     <value>Affliction</value>
+    <comment>loc:[]C2E86523425F80E8D8112DB74A8E60DA</comment>
   </data>
   <data name="Ritualist" xml:space="preserve">
     <value>Ritualist</value>
   </data>
   <data name="Weapon_AbyssalHook" xml:space="preserve">
     <value>Abyssal Hook</value>
+    <comment>loc:[]C77AF32645D813833C875894DDA0D209</comment>
   </data>
   <data name="Weapon_Anguish" xml:space="preserve">
     <value>Anguish</value>
+    <comment>loc:[]26A7049041E77DE5396737B7B6FF7C80</comment>
   </data>
   <data name="Weapon_Monarch" xml:space="preserve">
     <value>Monarch</value>
+    <comment>loc:[]B06A7FB042C3BBD4A04FC5928F910EB2</comment>
   </data>
   <data name="Weapon_RitualistScythe" xml:space="preserve">
     <value>Ritualist Scythe</value>
+    <comment>loc:[]AA81BD3141F543C6403501A344F38DEF</comment>
   </data>
   <data name="Weapon_Sparkfire" xml:space="preserve">
     <value>Sparkfire Shotgun</value>
+    <comment>loc:[]B3599ADB45A7E76AA0819D8C77F31C1D</comment>
   </data>
   <data name="Weapon_Scythe" xml:space="preserve">
     <value>Steel Scythe</value>
+    <comment>loc:[]DF90A9C1459A3CABC46FEF9D7613530C</comment>
   </data>
   <data name="Amulet_BirthrightOfTheLost" xml:space="preserve">
     <value>Birthright of the Lost</value>
+    <comment>loc:[]12860CF8486A08B7A557BB8EA52220EB</comment>
   </data>
   <data name="Amulet_BrewmastersCork" xml:space="preserve">
     <value>Brewmaster's Cork</value>
+    <comment>loc:[]CDE8F18B4B81D37058E1DEB118F7C7BF</comment>
   </data>
   <data name="Amulet_CostOfBetrayal" xml:space="preserve">
     <value>Cost of Betrayal</value>
+    <comment>loc:[]4DE6047941B9173CFF70F58D97BE92A4</comment>
   </data>
   <data name="Amulet_DeathSoakedIdol" xml:space="preserve">
     <value>Death-Soaked Idol</value>
+    <comment>loc:[]F9279AE34653293D1205EC9DF98C32BC</comment>
   </data>
   <data name="Amulet_GiftOfEuphoria" xml:space="preserve">
     <value>Gift of Euphoria</value>
+    <comment>loc:[]454DCE3049B79EC3E2A78882E1883470</comment>
   </data>
   <data name="Amulet_GiftOfMelancholy" xml:space="preserve">
     <value>Gift of Melancholy</value>
+    <comment>loc:[]3BF85D4B4B6A315C1012668B7E83E425</comment>
   </data>
   <data name="Amulet_GiftOfTheUnbound" xml:space="preserve">
     <value>Gift of the Unbound</value>
+    <comment>loc:[]10D45B054A0D169476F80EB3E27E2F15</comment>
   </data>
   <data name="Amulet_IndexOfTheScribe" xml:space="preserve">
     <value>Index of the Scribe</value>
+    <comment>loc:[]10007CD14AD17E8E4709B9B7A43314FF</comment>
   </data>
   <data name="Amulet_LegacyProtocol" xml:space="preserve">
     <value>Legacy Protocol</value>
+    <comment>loc:[]74353CD74658C75CD3E8B5BC4A18620D</comment>
   </data>
   <data name="Amulet_ParticipationMedal" xml:space="preserve">
     <value>Participation Medal</value>
+    <comment>loc:[]67E567A34982B8E65EA08A898D52C745</comment>
   </data>
   <data name="Amulet_SinisterTotem" xml:space="preserve">
     <value>Sinister Totem</value>
+    <comment>loc:[]D161692648E9160E1A4C1E900AB61EF8</comment>
   </data>
   <data name="Amulet_WhisperingMarble" xml:space="preserve">
     <value>Whispering Marble</value>
+    <comment>loc:[]8D314320449E6AC1D2BB1C97E6C37879</comment>
   </data>
   <data name="Armor_RedPrinceArmor" xml:space="preserve">
     <value>Crimson Guard</value>
@@ -2298,9 +3091,11 @@
   </data>
   <data name="Relic_Consumable_BrokenHeart" xml:space="preserve">
     <value>Broken Heart</value>
+    <comment>loc:[]862CFA8B48C569517D92FD844B61534D</comment>
   </data>
   <data name="Relic_Consumable_PaperHeart" xml:space="preserve">
     <value>Paper Heart</value>
+    <comment>loc:[]1E4BE28147A64759029AFA9BC9A80BA6</comment>
   </data>
   <data name="Item_Material_Engram_Ritualist" xml:space="preserve">
     <value>Ritualist</value>
@@ -2333,114 +3128,151 @@
   </data>
   <data name="Weapon_Wrathbringer" xml:space="preserve">
     <value>Wrathbringer</value>
+    <comment>loc:[]B90A9B1D4D2498ECE9928BA9A7522BAB</comment>
   </data>
   <data name="Mod_CreepingMist" xml:space="preserve">
     <value>Creeping Mist</value>
+    <comment>loc:[]7974BD064837C86015A862A468BF6025</comment>
   </data>
   <data name="Mod_KnightGuard" xml:space="preserve">
     <value>Knight Guard</value>
+    <comment>loc:[]D55B09E54139B1AB1951A399390FCB52</comment>
   </data>
   <data name="Mod_RingOfSpears" xml:space="preserve">
     <value>Ring Of Spears</value>
+    <comment>loc:[]0A758EAD45008A9E68AC3B86E99B53C7</comment>
   </data>
   <data name="MetaGem_Dreadful" xml:space="preserve">
     <value>Dreadful</value>
+    <comment>loc:[]5DE4768244F0D21BEB68929016C2876E</comment>
   </data>
   <data name="MetaGem_Executor" xml:space="preserve">
     <value>Executor</value>
+    <comment>loc:[]4D1007C441DCAA8027D5B59C295A8FF9</comment>
   </data>
   <data name="MetaGem_FetidWounds" xml:space="preserve">
     <value>Fetid Wounds</value>
+    <comment>loc:[]7A274C56422F028A084B91BC99B4F7AC</comment>
   </data>
   <data name="MetaGem_Guts" xml:space="preserve">
     <value>Guts</value>
+    <comment>loc:[]07F8262E437A4115DDBFFC9B026FA4A7</comment>
   </data>
   <data name="MetaGem_Maelstrom" xml:space="preserve">
     <value>Maelstrom</value>
+    <comment>loc:[]CAB2529B46AD00C5A7122F8AB0F16665</comment>
   </data>
   <data name="MetaGem_Prophecy" xml:space="preserve">
     <value>Prophecy</value>
+    <comment>loc:[]16F64CFA43204ABCAF15A4B7146D94D3</comment>
   </data>
   <data name="MetaGem_Sleeper" xml:space="preserve">
     <value>Sleeper</value>
+    <comment>loc:[]B10A0AA7494C23BE8FAD0187D81FB937</comment>
   </data>
   <data name="MetaGem_TaintedBlade" xml:space="preserve">
     <value>Tainted Blade</value>
+    <comment>loc:[]E16426A943880FEA3A9FFB9656AF3908</comment>
   </data>
   <data name="Ring_AtonementFold" xml:space="preserve">
     <value>Atonement Fold</value>
+    <comment>loc:[]94A675E04FFEF1CC82E930924AAFB682</comment>
   </data>
   <data name="Ring_BandOfTheFanatic" xml:space="preserve">
     <value>Band of the Fanatic</value>
+    <comment>loc:[]D46C76874B6C5E0CEDD77A846C7F218E</comment>
   </data>
   <data name="Ring_BitterMemento" xml:space="preserve">
     <value>Bitter Memento</value>
+    <comment>loc:[]C6F65DC94DA06716BE5DCEB9ED5422BE</comment>
   </data>
   <data name="Ring_BridgeWardensCrest" xml:space="preserve">
     <value>Bridge Warden's Crest</value>
+    <comment>loc:[]F20891B949FDF3AAB99A658FE0D80371</comment>
   </data>
   <data name="Ring_BrawlersPride" xml:space="preserve">
     <value>Brawler's Pride</value>
+    <comment>loc:[]C0C5AEC94D83F34BF8A115A7A70A1C4B</comment>
   </data>
   <data name="Ring_BurdenOfTheDeparted" xml:space="preserve">
     <value>Burden of the Departed</value>
+    <comment>loc:[]10E8535249C8E594551430BB6E80956E</comment>
   </data>
   <data name="Ring_BurdenOfTheSciolist" xml:space="preserve">
     <value>Burden of the Sciolist</value>
+    <comment>loc:[]7F2A4F974825BE094DEBC0BB277752E8</comment>
   </data>
   <data name="Ring_CrimsonDreamstone" xml:space="preserve">
     <value>Crimson Dreamstone</value>
+    <comment>loc:[]9E64C27346E4B60B2A656D9055A0EFE9</comment>
   </data>
   <data name="Ring_DigestedHogLure" xml:space="preserve">
     <value>Digested Hog Lure</value>
+    <comment>loc:[]77F7DF114F802FFD7CCB99858842626A</comment>
   </data>
   <data name="Ring_DriedClayRing" xml:space="preserve">
     <value>Dried Clay Ring</value>
+    <comment>loc:[]5F0F971344F79C3B324615B0C347107D</comment>
   </data>
   <data name="Ring_ElevatedRing" xml:space="preserve">
     <value>Elevated Ring</value>
+    <comment>loc:[]22C527554F703E27CC3FA4BAAA9ED588</comment>
   </data>
   <data name="Ring_JewelOfTheBeholden" xml:space="preserve">
     <value>Jewel of the Beholden</value>
+    <comment>loc:[]B8E2AB034A950226EA9F56A9178B3551</comment>
   </data>
   <data name="Ring_LightHouseKeepersRing" xml:space="preserve">
     <value>Lighthouse Keeper's Ring</value>
+    <comment>loc:[]51D48DAE45778C4906FA55A49F22465C</comment>
   </data>
   <data name="Ring_OfferingStone" xml:space="preserve">
     <value>Offering Stone</value>
+    <comment>loc:[]379FD3714A5954A413F1DE8F5E590871</comment>
   </data>
   <data name="Ring_PainlessObsidian" xml:space="preserve">
     <value>Painless Obsidian</value>
+    <comment>loc:[]4B26D8664A2D1A43034C28A5BECB400E</comment>
   </data>
   <data name="Ring_PowerComplex" xml:space="preserve">
     <value>Power Complex</value>
+    <comment>loc:[]B2AB5FCA4F836AE61165029A4E8A168D</comment>
   </data>
   <data name="Ring_RingOfInfiniteDamage" xml:space="preserve">
     <value>Ring of Infinite Damage</value>
+    <comment>loc:[]28C4D7104A930381891323AB8DF7F7CE</comment>
   </data>
   <data name="Ring_RingOfTheCastaway" xml:space="preserve">
     <value>Ring of the Castaway</value>
+    <comment>loc:[]A0BE018A4B26D30DD0C4B8961DE3EF2F</comment>
   </data>
   <data name="Ring_RingOfTheVain" xml:space="preserve">
     <value>Ring of the Vain</value>
+    <comment>loc:[]0BF8CBF84F827DFA252943A3833F8A0E</comment>
   </data>
   <data name="Ring_ShadowOfMisery" xml:space="preserve">
     <value>Shadow of Misery</value>
+    <comment>loc:[]8463AA314E97C55C94DF8CBCA9CCEFD3</comment>
   </data>
   <data name="Ring_ShaedStone" xml:space="preserve">
     <value>Shaed Stone</value>
+    <comment>loc:[]E0E7342142740F9F118CE6B94F933CC1</comment>
   </data>
   <data name="Ring_SoulShard" xml:space="preserve">
     <value>Soul Shard</value>
+    <comment>loc:[]1B41C7D44E27D5BF7B493986B98FE780</comment>
   </data>
   <data name="Ring_WoodRing" xml:space="preserve">
     <value>Wood Ring</value>
+    <comment>loc:[]8D1617134984C5B48B798F806E95374E</comment>
   </data>
   <data name="Ring_RedRingOfDeath" xml:space="preserve">
     <value>Red Ring of Death</value>
+    <comment>loc:[]55EDC94542BB6F279BC5059BF3B65896</comment>
   </data>
   <data name="Ring_WhiteGlassBead" xml:space="preserve">
     <value>White Glass Bead</value>
+    <comment>loc:[]02A5E0F44F3EC10C09CA398D97C11EF0</comment>
   </data>
   <data name="Leywise" xml:space="preserve">
     <value></value>
@@ -2451,141 +3283,182 @@
   </data>
   <data name="MetaGem_BottomHeavy" xml:space="preserve">
     <value>Bottom Heavy</value>
+    <comment>loc:[]30E245C94970FB945CE1E693FDFD04DD</comment>
   </data>
   <data name="MetaGem_Edgelord" xml:space="preserve">
     <value>Edgelord</value>
+    <comment>loc:[]5E49CB3F4DCBA962D0958E9A44E8E949</comment>
   </data>
   <data name="MetaGem_Ingenuity" xml:space="preserve">
     <value>Ingenuity</value>
+    <comment>loc:[]7B83A446477F26F5563C4C8A7B8D499E</comment>
   </data>
   <data name="MetaGem_KillSwitch" xml:space="preserve">
     <value>Kill Switch</value>
+    <comment>loc:[]64DEA7AB40861A2F8033A5954176EE1B</comment>
   </data>
   <data name="MetaGem_Latency" xml:space="preserve">
     <value>Latency</value>
+    <comment>loc:[]229E5C284369EEA75BD63D8F15ABB852</comment>
   </data>
   <data name="MetaGem_Opportunist" xml:space="preserve">
     <value>Opportunist</value>
+    <comment>loc:[]A5F370FC42413EF9FBADA8A334736741</comment>
   </data>
   <data name="MetaGem_SequencedShot" xml:space="preserve">
     <value>Sequenced Shot</value>
+    <comment>loc:[]08309CA94225FE2ADAA0E79427D0BE05</comment>
   </data>
   <data name="MetaGem_Shocker" xml:space="preserve">
     <value>Shocker</value>
+    <comment>loc:[]538E8E75405D6B77BAAECAA433B2732F</comment>
   </data>
   <data name="MetaGem_SpiritHealer" xml:space="preserve">
     <value>Spirit Healer</value>
+    <comment>loc:[]8D3F6EE14A413DD271312CB2E2A27D2E</comment>
   </data>
   <data name="MetaGem_Stormbringer" xml:space="preserve">
     <value>Stormbringer</value>
+    <comment>loc:[]1B30A68A42EE254D541E58AD2DBF54DA</comment>
   </data>
   <data name="MetaGem_TopHeavy" xml:space="preserve">
     <value>Top Heavy</value>
+    <comment>loc:[]8C1323764C403D0ABB1F5EBF67921C35</comment>
   </data>
   <data name="Weapon_CorruptedAphelion" xml:space="preserve">
     <value>Corrupted Aphelion</value>
+    <comment>loc:[]D78CC1A845805595EF540CA2E2773E7D</comment>
   </data>
   <data name="Weapon_CorruptedDeceit" xml:space="preserve">
     <value>Corrupted Deceit</value>
+    <comment>loc:[]34795576446ED77D3F7DCB8D35B64A2B</comment>
   </data>
   <data name="Weapon_CorruptedMerciless" xml:space="preserve">
     <value>Corrupted Merciless</value>
+    <comment>loc:[]CAA0A4604859801F50E1C197B9D98ABA</comment>
   </data>
   <data name="Weapon_CorruptedMeridian" xml:space="preserve">
     <value>Corrupted Meridian</value>
+    <comment>loc:[]307D3BD64279319879047AAB193A7297</comment>
   </data>
   <data name="Weapon_CorruptedRunePistol" xml:space="preserve">
     <value>Corrupted Rune Pistol</value>
+    <comment>loc:[]E8576DA346C6944D597EFE8C6764BB06</comment>
   </data>
   <data name="Trait_DarkPact" xml:space="preserve">
     <value>Dark Pact</value>
+    <comment>loc:[]E3C1032B4BF1147BC77F99B85B4A2C6B</comment>
   </data>
   <data name="Ring_ATaeriiBooster" xml:space="preserve">
     <value>A'Taerii Booster</value>
+    <comment>loc:[]6B96B6604C5675E77A032A92CBC01DBD</comment>
   </data>
   <data name="Mod_ChainOfCommand" xml:space="preserve">
     <value>Chain of Command</value>
+    <comment>loc:[]F3F01F894BA26BD73E96059891D0265C</comment>
   </data>
   <data name="Trait_Leech" xml:space="preserve">
     <value>Leech</value>
+    <comment>loc:[]9B5A782F43DA003281287489753E59B6</comment>
   </data>
   <data name="Trait_Chakra" xml:space="preserve">
     <value>Chakra</value>
+    <comment>loc:[]D51BFD774A0D96611A0E77B7BA270CFA</comment>
   </data>
   <data name="DLC2Story" xml:space="preserve">
     <value>The Forgotten Kingdom</value>
   </data>
   <data name="Amulet_WornDogTags" xml:space="preserve">
     <value>Worn Dog Tags</value>
+    <comment>loc:[]6B627B5B4D6F6CE186A2468EE9F5815C</comment>
   </data>
   <data name="Amulet_ZeroDivide" xml:space="preserve">
     <value>Zero Divide</value>
+    <comment>loc:[]59527B024D31499202D0058F345A821E</comment>
   </data>
   <data name="Amulet_ReedOfTheVaunnt" xml:space="preserve">
     <value>Reed of the Vaunnt</value>
+    <comment>loc:[]69979BAD4F589A9CAF2F55AC2BE6C659</comment>
   </data>
   <data name="Amulet_SoulStone" xml:space="preserve">
     <value>Soul Stone</value>
+    <comment>loc:[]FE6CB9634BEC8C3808254D9511DE498D</comment>
   </data>
   <data name="Amulet_ProfaneSoulStone" xml:space="preserve">
     <value>Profane Soul Stone</value>
+    <comment>loc:[]A75027D34DC2EFBD386823A6F3E42240</comment>
   </data>
   <data name="Ziggurat_DLC" xml:space="preserve">
     <value>Moon Puzzle Room</value>
   </data>
   <data name="Amulet_StoneshapersChisel" xml:space="preserve">
     <value>Stoneshaper's Chisel</value>
+    <comment>loc:[]6C5A99B8482639BD3B7F09A0F5098AAC</comment>
   </data>
   <data name="Amulet_MoonStone" xml:space="preserve">
     <value>Moon Stone</value>
+    <comment>loc:[]CCD61626446E088AAB91B28994B0629D</comment>
   </data>
   <data name="Amulet_MagnifyingGlass" xml:space="preserve">
     <value>Magnifying Glass</value>
+    <comment>loc:[]8060704346F85431E712E5A5C0BA738C</comment>
   </data>
   <data name="Amulet_FragrantThorn" xml:space="preserve">
     <value>Fragrant Thorn</value>
+    <comment>loc:[]9C34C891429AA4E4E20FD28194C05F25</comment>
   </data>
   <data name="Amulet_EchoOfTheForest" xml:space="preserve">
     <value>Echo of the Forest</value>
+    <comment>loc:[]746CE7054F3487A68095ACB9539D885C</comment>
   </data>
   <data name="Amulet_CervineKeepsake" xml:space="preserve">
     <value>Cervine Keepsake</value>
+    <comment>loc:[]864FC12646A37B28145414A18C2367C6</comment>
   </data>
   <data name="Island_DLC" xml:space="preserve">
     <value>Doe Statue</value>
   </data>
   <data name="Ring_TokenOfFavor" xml:space="preserve">
     <value>Token of Favor</value>
+    <comment>loc:[]5DED1DA246EB899FD7B67381F2D6107A</comment>
   </data>
   <data name="Ring_ThalosEyelet" xml:space="preserve">
     <value>Thalos Eyelet</value>
+    <comment>loc:[]1F33F24A4960F02F0B68E586A3A9CD4A</comment>
   </data>
   <data name="Ring_TearOfLydusa" xml:space="preserve">
     <value>Tear of Lydusa</value>
+    <comment>loc:[]7DFB937A4640956BF35AF2AF2BB46A69</comment>
   </data>
   <data name="Ring_SoulFeast" xml:space="preserve">
     <value>Soul Feast</value>
+    <comment>loc:[]6D1AF1AB4F08956C238B63867B07D180</comment>
   </data>
   <data name="Ring_SealedResinLoop" xml:space="preserve">
     <value>Sealed Resin Loop</value>
+    <comment>loc:[]C91AE83E48DC229E93D29EBFA67586AF</comment>
   </data>
   <data name="Amulet_BeadsOfTheValorous" xml:space="preserve">
     <value>Beads of the Valorous</value>
+    <comment>loc:[]9459843D4A22DAA18301E68661852139</comment>
   </data>
   <data name="Kiln" xml:space="preserve">
     <value>Cinderclad Monolith</value>
   </data>
   <data name="Ring_BurdenOfTheMesmer" xml:space="preserve">
     <value>Burden of the Mesmer</value>
+    <comment>loc:[]9082646646040E3278869F973CD2DD0C</comment>
   </data>
   <data name="Ring_RavagersBargain" xml:space="preserve">
     <value>Ravager's Bargain</value>
+    <comment>loc:[]197C271041373830E2DF3E9685391948</comment>
   </data>
   <data name="Rothinderahenwalt" xml:space="preserve">
     <value>Ro'thinderahenwalt</value>
   </data>
   <data name="Ring_RallyBand" xml:space="preserve">
     <value>Rally Band</value>
+    <comment>loc:[]C82FF69A465DED7A8B51749C7293B653</comment>
   </data>
   <data name="LuminousValeStory" xml:space="preserve">
     <value>{Story}: {LuminousVale}</value>
@@ -2595,54 +3468,70 @@
   </data>
   <data name="Ring_BurdenOfTheMason" xml:space="preserve">
     <value>Burden of the Mason</value>
+    <comment>loc:[]D669B54B43B942D77D0CC889D6407369</comment>
   </data>
   <data name="Ring_MatriarchsRing" xml:space="preserve">
     <value>Matriarch's Ring</value>
+    <comment>loc:[]B894324143DCE7AAE112978410116735</comment>
   </data>
   <data name="Ring_MarkOfTheDestroyer" xml:space="preserve">
     <value>Mark of the Destroyer</value>
+    <comment>loc:[]18BB336F47F95CFF04E708BF09A3AE80</comment>
   </data>
   <data name="Ring_LeakingGemstone" xml:space="preserve">
     <value>Leaking Gemstone</value>
+    <comment>loc:[]C5B265164B8154486BAB6C8FB1AF55A0</comment>
   </data>
   <data name="Ring_KolketEyelet" xml:space="preserve">
     <value>Kolket Eyelet</value>
+    <comment>loc:[]F6071F854AD02102DDF8C79CCB7025AD</comment>
   </data>
   <data name="Ring_GulSignet" xml:space="preserve">
     <value>Gul Signet</value>
+    <comment>loc:[]E507A5ED4244AA9570AFF5815A108694</comment>
   </data>
   <data name="Ring_FloodlitDiamond" xml:space="preserve">
     <value>Floodlit Diamond</value>
+    <comment>loc:[]EB43E89B4E3AD4929B2080818E645792</comment>
   </data>
   <data name="ForlornCoastStory" xml:space="preserve">
     <value>{Story}: {ForlornCoast}</value>
   </data>
   <data name="Ring_BlackSpinel" xml:space="preserve">
     <value>Black Spinel</value>
+    <comment>loc:[]C696DD9148645210191D14A55ECB8EB7</comment>
   </data>
   <data name="Ring_BloodlessKingsVow" xml:space="preserve">
     <value>Bloodless King's Vow</value>
+    <comment>loc:[]1FA6678B4660C2F210B6B9B14F36BD7D</comment>
   </data>
   <data name="Ring_ClosedLoop" xml:space="preserve">
     <value>Closed Loop</value>
+    <comment>loc:[]962E258F4CBA1DD54BD0D6A39837C5FF</comment>
   </data>
   <data name="Ring_ConjurersCircle" xml:space="preserve">
     <value>Conjurer's Circle</value>
+    <comment>loc:[]DD1B693D4765420B14B3189DEF59CE68</comment>
   </data>
   <data name="Ring_DarkSeaArmadaCrest" xml:space="preserve">
     <value>Dark Sea Armada Crest</value>
+    <comment>loc:[]D88AF76540B5342A401BB985A1C4CAAE</comment>
   </data>
   <data name="Ring_FeatheryBinding" xml:space="preserve">
     <value>Feathery Binding</value>
+    <comment>loc:[]66EA86B444F186428F7EC695AA4ADA9C</comment>
   </data>
   <data name="Ring_PanWarBand" xml:space="preserve">
     <value>Pan War Band</value>
+    <comment>loc:[]65A27A184EFBE8AD63E0A5B1BC33DA33</comment>
   </data>
   <data name="Ring_RingOfOrdnance" xml:space="preserve">
     <value>Ring Of Ordnance</value>
+    <comment>loc:[]CDF64E4D478E639AC796F08A5759CB73</comment>
   </data>
   <data name="Ring_RingOfSpirits" xml:space="preserve">
     <value>Ring of Spirits</value>
+    <comment>loc:[]AA4024044031C9EB384AE69724B495CB</comment>
   </data>
   <data name="Armor_TopHat" xml:space="preserve">
     <value>Dandy Topper</value>
@@ -2671,69 +3560,91 @@
   </data>
   <data name="Weapon_BasicShovel" xml:space="preserve">
     <value>Shovel</value>
+    <comment>loc:[]CEFA186241686B5830ECEDA68CBBC0A3</comment>
   </data>
   <data name="Weapon_Polygun" xml:space="preserve">
     <value>Polygun</value>
+    <comment>loc:[]F4102C8B4F3752328482AF8068189433</comment>
   </data>
   <data name="Weapon_Monolith" xml:space="preserve">
     <value>Monolith</value>
+    <comment>loc:[]7DEB36444A80F11CE395BD91262DD94D</comment>
   </data>
   <data name="Weapon_Mirage" xml:space="preserve">
     <value>Mirage</value>
+    <comment>loc:[]D8EC67B049F1086C2F951EB56ED89D48</comment>
   </data>
   <data name="Weapon_CrystalStaff" xml:space="preserve">
     <value>Crystal Staff</value>
+    <comment>loc:[]744551C9493E9CC1C0E01581402ACD03</comment>
   </data>
   <data name="Weapon_TrinityCrossbow" xml:space="preserve">
     <value>Trinity Crossbow</value>
+    <comment>loc:[]F5D18B3144E43AB98846DCB0A785152D</comment>
   </data>
   <data name="Weapon_Thorn" xml:space="preserve">
     <value>Thorn</value>
+    <comment>loc:[]05FE58CD448D190C65EA08927F3647D5</comment>
   </data>
   <data name="Mod_Heatwave" xml:space="preserve">
     <value>Heatwave</value>
+    <comment>loc:[]DA9090E84937D65DE3F76D96098748F2</comment>
   </data>
   <data name="Mod_AbrasiveRounds" xml:space="preserve">
     <value>Abrasive Rounds</value>
+    <comment>loc:[]9794B81440405D7AD05B679474A5DCD5</comment>
   </data>
   <data name="Mod_FlyingBombTrap" xml:space="preserve">
     <value>Flying Bomb Trap</value>
+    <comment>loc:[]C335D19441753ADFD9D25CAB6DA5CE9B</comment>
   </data>
   <data name="Trait_Gifted" xml:space="preserve">
     <value>Gifted</value>
+    <comment>loc:[]7B912BEF42BE44788B1ECD8022C3030F</comment>
   </data>
   <data name="MetaGem_FarSighted" xml:space="preserve">
     <value>Far-Sighted</value>
+    <comment>loc:[]B4B40D6A4B39AB6959786AA8EED7F588</comment>
   </data>
   <data name="MetaGem_PressurePoint" xml:space="preserve">
     <value>Pressure Point</value>
+    <comment>loc:[]76F143334931D49949A48EA3F6FC210C</comment>
   </data>
   <data name="MetaGem_ThousandCuts" xml:space="preserve">
     <value>Thousand Cuts</value>
+    <comment>loc:[]FEDCA1CA4BDDBD696C1853A411F77D55</comment>
   </data>
   <data name="MetaGem_NearSighted" xml:space="preserve">
     <value>Near-Sighted</value>
+    <comment>loc:[]FCC194F243DC16C529BD348DD130646B</comment>
   </data>
   <data name="Relic_Consumable_ProfaneHeart" xml:space="preserve">
     <value>Profane Heart</value>
+    <comment>loc:[]E5CB635740684BBD941DF3A99E1D0ED7</comment>
   </data>
   <data name="Trait_Resolute" xml:space="preserve">
     <value>Resolute</value>
+    <comment>loc:[]4DC214954E58D095B58F809F3D7E741D</comment>
   </data>
   <data name="Relic_Consumable_BloodlessHeart" xml:space="preserve">
     <value>Bloodless Heart</value>
+    <comment>loc:[]F1D9B77D483934AF3EE3CFB4D4051A62</comment>
   </data>
   <data name="MetaGem_SearingWounds" xml:space="preserve">
     <value>Searing Wounds</value>
+    <comment>loc:[]61792C144430F1A3CD494BB9C5AB5417</comment>
   </data>
   <data name="MetaGem_Gladiator" xml:space="preserve">
     <value>Gladiator</value>
+    <comment>loc:[]994B21504CCF09FF3FB8B48FB393F2DB</comment>
   </data>
   <data name="MetaGem_BattleMage" xml:space="preserve">
     <value>Battle Mage</value>
+    <comment>loc:[]2B4145C74D969B1E16681788815435EC</comment>
   </data>
   <data name="MetaGem_Spellweaver" xml:space="preserve">
     <value>Spellweaver</value>
+    <comment>loc:[]F047861342BAA4884BA4B6BAFC759336</comment>
   </data>
   <data name="RootMadness" xml:space="preserve">
     <value>Infested Abyss</value>
@@ -2795,54 +3706,71 @@
   </data>
   <data name="Amulet_BrazenAlloy">
     <value>Brazen Amalgam</value>
+    <comment>loc:[]964F48074CC3C0D592CC91AF97234349</comment>
   </data>
   <data name="Amulet_CanineKeepsake">
     <value>Canine Keepsake</value>
+    <comment>loc:[]E0F719E64201629207132F9E50E750B0</comment>
   </data>
   <data name="Amulet_CessationBulbel">
     <value>Cessation Bulbel</value>
+    <comment>loc:[]ABD1B63C4235183B3795A09249C6BDFF</comment>
   </data>
   <data name="Amulet_ChefMedal">
     <value>Chef Medal</value>
+    <comment>loc:[]1A900BF9421A1EDDEC8D8FB619B6F709</comment>
   </data>
   <data name="Amulet_CrisisCore">
     <value>Crisis Core</value>
+    <comment>loc:[]EC02BE764509424080F6E1BA13B67F52</comment>
   </data>
   <data name="Amulet_EchoChamber">
     <value>Echo Chamber</value>
+    <comment>loc:[]0DF85851445AC21CF1482F8223F48910</comment>
   </data>
   <data name="Amulet_ExhaustValve">
     <value>Exhaust Valve</value>
+    <comment>loc:[]1FC57C744A9E7AC2DF3E49A7981D86A9</comment>
   </data>
   <data name="Amulet_HangmansNoose">
     <value>Hangman's Noose</value>
+    <comment>loc:[]91B96EBA48F2CC8FF1922FB0354DB508</comment>
   </data>
   <data name="Amulet_InsipidTalon">
     <value>Insipid Talon</value>
+    <comment>loc:[]8C7A81BD4BC453FC286937B6205ECA3C</comment>
   </data>
   <data name="Amulet_OrnateAmulet">
     <value>Ornate Amulet</value>
+    <comment>loc:[]5694ACE347B83DAE1310D6ADC6273B09</comment>
   </data>
   <data name="Amulet_QuantumMemory">
     <value>Quantum Memory</value>
+    <comment>loc:[]D641783C40596D035B1962AAA82A5279</comment>
   </data>
   <data name="Amulet_ReactionChain">
     <value>Reaction Chain</value>
+    <comment>loc:[]6948C9F34C86F4B1D3B363B6CDAC8A3C</comment>
   </data>
   <data name="Amulet_RelayDevice">
     <value>Relay Device</value>
+    <comment>loc:[]914334944B3EF03A105CCCBB0D947C70</comment>
   </data>
   <data name="Amulet_ShortCircuit">
     <value>Short Circuit</value>
+    <comment>loc:[]6A33B5794BEBA3C9DBE849AA9F2FCAAC</comment>
   </data>
   <data name="Amulet_TimekeepersForfeit">
     <value>Timekeeper's Forfeit</value>
+    <comment>loc:[]228F581C468E6A35A01A71B7D2AB99FC</comment>
   </data>
   <data name="Amulet_VolatileCartridge">
     <value>Volatile Cartridge</value>
+    <comment>loc:[]E940D8ED4E090A0CD1041795F33681BF</comment>
   </data>
   <data name="Amulet_ZeroHour">
     <value>Zero Hour</value>
+    <comment>loc:[]8F2B4E2D4B20723BC4CC0D86EE343095</comment>
   </data>
   <data name="Armor_NerudWarrior">
     <value>Phetyr</value>
@@ -2858,167 +3786,221 @@
   </data>
   <data name="MetaGem_Detonator">
     <value>Detonator</value>
+    <comment>loc:[]DF114DBF49EA1EEB98512EAECBF5807B</comment>
   </data>
   <data name="MetaGem_HiddenPower">
     <value>Hidden Power</value>
+    <comment>loc:[]3CC629AF4DE487D615C23F827FF966D3</comment>
   </data>
   <data name="MetaGem_HyperCharger">
     <value>Hyper Charger</value>
+    <comment>loc:[]39BECAAF449C2DB54623099BCDBAA550</comment>
   </data>
   <data name="MetaGem_Insulator">
     <value>Insulator</value>
+    <comment>loc:[]68C81E7D4AD8D1EBA29475BCCAE8ABB3</comment>
   </data>
   <data name="MetaGem_Repercussion">
     <value>Repercussion</value>
+    <comment>loc:[]C60E8F6F4E6D0196A4418D975A16554E</comment>
   </data>
   <data name="MetaGem_SuperHeated">
     <value>Superheated</value>
+    <comment>loc:[]123A640D48B812E8D4271492AAE45D38</comment>
   </data>
   <data name="MetaGem_VolatileStrike">
     <value>Volatile Strike</value>
+    <comment>loc:[]DE94BB1342AF7A45AA0D0A857D88EC3D</comment>
   </data>
   <data name="Mod_HarvesterBots">
     <value>Harvester Bots</value>
+    <comment>loc:[]AADF305B4B0EE504658C9BA828D42A44</comment>
   </data>
   <data name="Mod_ShieldingShot">
     <value>Shielding Shot</value>
+    <comment>loc:[]AABE493547F12E32A3FACD812B7DA936</comment>
   </data>
   <data name="Mod_Voidlight">
     <value>Voidlight</value>
+    <comment>loc:[]8F6C72254D459D07041819A3B31B724A</comment>
   </data>
   <data name="Quest_Hidden_Item_SparkWard13">
     <value>Rescue Spark</value>
   </data>
   <data name="Relic_Consumable_GossamerHeart">
     <value>Gossamer Heart</value>
+    <comment>loc:[]77A82E814FC98ED68014C3841FCCF9FC</comment>
   </data>
   <data name="Relic_Consumable_LatentHeart">
     <value>Latent Heart</value>
+    <comment>loc:[]915F0324421B859644AD218717EEAAF8</comment>
   </data>
   <data name="Ring_BreachAccelerator">
     <value>Breach Accelerator</value>
+    <comment>loc:[]82C4D4B948902F55D29EBFBEFFF6EC6B</comment>
   </data>
   <data name="Ring_BurdenOfTheExcavator">
     <value>Burden of the Excavator</value>
+    <comment>loc:[]50651C434E745ACD27468A85955022CD</comment>
   </data>
   <data name="Ring_BurdenOfTheProtector">
     <value>Burden of the Protector</value>
+    <comment>loc:[]86E995724C83371A2EE5029E289C9FEF</comment>
   </data>
   <data name="Ring_BypassPrimer">
     <value>Bypass Primer</value>
+    <comment>loc:[]8BAC2FAF45ACC49F04C0F79C6FAAB61E</comment>
   </data>
   <data name="Ring_ClearHalo">
     <value>Clear Halo</value>
+    <comment>loc:[]74D87B754B615F684F252E8B03BB789E</comment>
   </data>
   <data name="Ring_CombatShieldGenerator">
     <value>Combat Shield Generator</value>
+    <comment>loc:[]4B96E75741D5D626A1487E84929E327E</comment>
   </data>
   <data name="Ring_CustodiansBastion">
     <value>Custodian's Bastion</value>
+    <comment>loc:[]79B22B1E410BFE63E3F9E4A9558B4875</comment>
   </data>
   <data name="Ring_DemolitionCoil">
     <value>Demolition Coil</value>
+    <comment>loc:[]E790CFA64CDE71BCB43B46B44EB7C437</comment>
   </data>
   <data name="Ring_DetonatingCord">
     <value>Detonating Cord</value>
+    <comment>loc:[]ACE49DBB4D6E9E32F63899A2C53EB6E6</comment>
   </data>
   <data name="Ring_DisasterConverter">
     <value>Disaster Converter</value>
+    <comment>loc:[]2569BD2C479DB612C94D109D2446FE3C</comment>
   </data>
   <data name="Ring_EmpoweringLoop">
     <value>Empowering Loop</value>
+    <comment>loc:[]5A20CCDB4CEAB008FA824BB209101CF6</comment>
   </data>
   <data name="Ring_FeedingTube">
     <value>Feeding Tube</value>
+    <comment>loc:[]9B5CAC524A09E1497D50109D5E2DC1F2</comment>
   </data>
   <data name="Ring_ForceMultiplier">
     <value>Force Multiplier</value>
+    <comment>loc:[]C8B6593442D317ABF053A18AA308F206</comment>
   </data>
   <data name="Ring_ImpactAugment">
     <value>Impact Augment</value>
+    <comment>loc:[]5E51B8954671EDEDFD4B89B588806124</comment>
   </data>
   <data name="Ring_InfinityPocket">
     <value>Infinity Pocket</value>
+    <comment>loc:[]00FBE7B44EA1A77F97EB2DA1AF749FBE</comment>
   </data>
   <data name="Ring_MortalCoil">
     <value>Mortal Coil</value>
+    <comment>loc:[]14E720634E6894A93E572DB69853C3BB</comment>
   </data>
   <data name="Ring_NanoFiberStrand">
     <value>Nanofiber Strand</value>
+    <comment>loc:[]EB052A0C4A40B5687B481FBE0B081D58</comment>
   </data>
   <data name="Ring_NightmareSigil">
     <value>Nightmare Sigil</value>
+    <comment>loc:[]C646A33144C514DFB8F070986E7CA01F</comment>
   </data>
   <data name="Ring_PhantomPain">
     <value>Ring Of Phantom Pain</value>
+    <comment>loc:[]BACE8B754A4A214D9BF5BF82A091048E</comment>
   </data>
   <data name="Ring_RingOfAshes">
     <value>Ring of Ashes</value>
+    <comment>loc:[]392F2CE742CC904E6515D9AA097A02FC</comment>
   </data>
   <data name="Ring_RingOfBones">
     <value>Ring Of Bones</value>
+    <comment>loc:[]563CB86740857B83EFD2A09ED224A7BE</comment>
   </data>
   <data name="Ring_SecurityHalfMeasure">
     <value>Security Half-Measure</value>
+    <comment>loc:[]53B3B29A4CD2D566E91E9CA89F329416</comment>
   </data>
   <data name="Ring_ShieldAlternator">
     <value>Shield Alternator</value>
+    <comment>loc:[]5261FDE14AE221C03F07A99B8EF2ACA8</comment>
   </data>
   <data name="Ring_SiphonFilter">
     <value>Siphon Filter</value>
+    <comment>loc:[]14E1F0F84EF8199273DDF1847BC2CA09</comment>
   </data>
   <data name="Ring_SpiritAlternator">
     <value>Spirit Alternator</value>
+    <comment>loc:[]92CD382C46D68E321132DCB4E0FEFEA5</comment>
   </data>
   <data name="Ring_StoneOfRevelation">
     <value>Stone of Revelation</value>
+    <comment>loc:[]B5629F0F4D99578B34D42FBBAAA66F39</comment>
   </data>
   <data name="Ring_StrandOfSinew">
     <value>Strand of Sinew</value>
+    <comment>loc:[]47212ACF47682E534EC98F91919EB8D4</comment>
   </data>
   <data name="Ring_SymbolOfRoyalty">
     <value>Symbol of Royalty</value>
+    <comment>loc:[]FEBBDBE840BE601EF32B5780F2CD9F9E</comment>
   </data>
   <data name="Ring_ToleranceBand">
     <value>Tolerance Band</value>
+    <comment>loc:[]232CC92F4E92B61ED69CF1B8BAF52EFB</comment>
   </data>
   <data name="Ring_TransientCord">
     <value>Transient Cord</value>
+    <comment>loc:[]210E67FB4CBDB14DDFDDEC8BBA908A64</comment>
   </data>
   <data name="Ring_WiredInhibitor">
     <value>Wired Inhibitor</value>
+    <comment>loc:[]C9641D3648D7CA92E3D8348F04B50EFF</comment>
   </data>
   <data name="Trait_Barrier">
     <value>Barrier</value>
+    <comment>loc:[]7C7323B24976434F76C17CA7E21CBDB8</comment>
   </data>
   <data name="Trait_Insight">
     <value>Insight</value>
+    <comment>loc:[]5071653D40EE85B408706F87CCEFC994</comment>
   </data>
   <data name="Trait_Perception">
     <value>Perception</value>
+    <comment>loc:[]92C59B5645AF9AE26DEF929A02BA9630</comment>
   </data>
   <data name="Trait_Preservation">
     <value>Preservation</value>
+    <comment>loc:[]E15B65EA41CBC41FC311A5A5FE54D492</comment>
   </data>
   <data name="Weapon_BlackGreatsword">
     <value>Black Greatsword</value>
+    <comment>loc:[]F42A810F478E6A6FA6F0BEAFD2329A60</comment>
   </data>
   <data name="Weapon_DarkMatterGauntlets">
     <value>Dark Matter Gauntlets</value>
+    <comment>loc:[]6DBD1F79454FADE52800A1AA1D82F6F3</comment>
   </data>
   <data name="Weapon_Genesis">
     <value>Genesis</value>
+    <comment>loc:[]B0D8CB2947E6FFF5DB6CFEB105E4C424</comment>
   </data>
   <data name="Weapon_HarvesterScythe">
     <value>Harvester Scythe</value>
+    <comment>loc:[]36195E934F6ABD8CAD1268A68D16999B</comment>
   </data>
   <data name="Weapon_Monorail">
     <value>Monorail</value>
+    <comment>loc:[]A3A941DA4AD58DC5A86E5287ABCDA7FE</comment>
   </data>
   <data name="Weapon_Redeemer">
     <value>Redeemer</value>
+    <comment>loc:[]967F5D204C6FDDFE929834B02949ED05</comment>
   </data>
   <data name="Weapon_RepairTool">
     <value>Repair Tool</value>
+    <comment>loc:[]614FE806427F145E21E21EB4BA7FFD5B</comment>
   </data>
 </root>

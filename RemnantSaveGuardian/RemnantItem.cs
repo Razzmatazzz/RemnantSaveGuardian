@@ -40,6 +40,11 @@ namespace RemnantSaveGuardian
         public string Name {
             get
             {
+                // Armor pieces have their own names in the game (e.g. "Leto Mark II Helmet").
+                if (_type == "Armor" && Loc.GameTHas(_name))
+                {
+                    return Loc.GameT(_name);
+                }
                 if (this._set != "" && this._part != "")
                 {
                     return $"{Loc.GameT($"Armor_{this._set}")} ({Loc.GameT($"Armor_{this._part}")})";

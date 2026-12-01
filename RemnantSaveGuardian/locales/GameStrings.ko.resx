@@ -432,6 +432,9 @@
   <data name="AncientCanopy" xml:space="preserve">
     <value>고대 캐노피</value>
   </data>
+  <data name="Archetypes" xml:space="preserve">
+    <value>아키타입</value>
+  </data>
   <data name="Archon" xml:space="preserve">
     <value>집정관</value>
   </data>
@@ -453,6 +456,69 @@
   <data name="Armor_Body" xml:space="preserve">
     <value>상체</value>
   </data>
+  <data name="Armor_Body_Alchemist" xml:space="preserve">
+    <value>학자 오버코트</value>
+  </data>
+  <data name="Armor_Body_Archon" xml:space="preserve">
+    <value>미궁 맨틀</value>
+  </data>
+  <data name="Armor_Body_Army" xml:space="preserve">
+    <value>전투 셔츠</value>
+  </data>
+  <data name="Armor_Body_Challenger" xml:space="preserve">
+    <value>브루저 바디플레이트</value>
+  </data>
+  <data name="Armor_Body_CrimsonGuard" xml:space="preserve">
+    <value>진홍색 경비병 판금</value>
+  </data>
+  <data name="Armor_Body_Engineer" xml:space="preserve">
+    <value>기술자 바디플레이트</value>
+  </data>
+  <data name="Armor_Body_Explorer" xml:space="preserve">
+    <value>세계횡단자 튜닉</value>
+  </data>
+  <data name="Armor_Body_FaeRoyalGuard" xml:space="preserve">
+    <value>파에 왕족 바디플레이트</value>
+  </data>
+  <data name="Armor_Body_Gunslinger" xml:space="preserve">
+    <value>하이눈 의류</value>
+  </data>
+  <data name="Armor_Body_Handler" xml:space="preserve">
+    <value>훈련사 의상</value>
+  </data>
+  <data name="Armor_Body_Hunter" xml:space="preserve">
+    <value>나이트스토커 의복</value>
+  </data>
+  <data name="Armor_Body_Invader" xml:space="preserve">
+    <value>수목형 흉갑</value>
+  </data>
+  <data name="Armor_Body_Invoker" xml:space="preserve">
+    <value>사도의 맨틀</value>
+  </data>
+  <data name="Armor_Body_Leto2" xml:space="preserve">
+    <value>레토 마크 II 갑옷</value>
+  </data>
+  <data name="Armor_Body_Medic" xml:space="preserve">
+    <value>현장 위생병 오버코트</value>
+  </data>
+  <data name="Armor_Body_NerudWarrior" xml:space="preserve">
+    <value>페티르 섀시</value>
+  </data>
+  <data name="Armor_Body_RedWidow" xml:space="preserve">
+    <value>붉은 미망인 의류</value>
+  </data>
+  <data name="Armor_Body_Ritualist" xml:space="preserve">
+    <value>광신도의 외투</value>
+  </data>
+  <data name="Armor_Body_SpaceWorker" xml:space="preserve">
+    <value>우주 노동자 몸</value>
+  </data>
+  <data name="Armor_Body_Summoner" xml:space="preserve">
+    <value>얽힌 장식 케이지</value>
+  </data>
+  <data name="Armor_Body_Warden" xml:space="preserve">
+    <value>나노 도금 제의</value>
+  </data>
   <data name="Armor_Challenger" xml:space="preserve">
     <value>거한</value>
   </data>
@@ -468,6 +534,69 @@
   <data name="Armor_Gloves" xml:space="preserve">
     <value>장갑</value>
   </data>
+  <data name="Armor_Gloves_Alchemist" xml:space="preserve">
+    <value>학자 장갑</value>
+  </data>
+  <data name="Armor_Gloves_Archon" xml:space="preserve">
+    <value>미궁 건틀릿</value>
+  </data>
+  <data name="Armor_Gloves_Army" xml:space="preserve">
+    <value>전투 장갑</value>
+  </data>
+  <data name="Armor_Gloves_Challenger" xml:space="preserve">
+    <value>브루저 장갑</value>
+  </data>
+  <data name="Armor_Gloves_CrimsonGuard" xml:space="preserve">
+    <value>진홍색 경비병 건틀릿</value>
+  </data>
+  <data name="Armor_Gloves_Engineer" xml:space="preserve">
+    <value>기술자 장갑</value>
+  </data>
+  <data name="Armor_Gloves_Explorer" xml:space="preserve">
+    <value>세계횡단자 장갑</value>
+  </data>
+  <data name="Armor_Gloves_FaeRoyalGuard" xml:space="preserve">
+    <value>파에 왕족 완갑</value>
+  </data>
+  <data name="Armor_Gloves_Gunslinger" xml:space="preserve">
+    <value>하이눈 팔 보호대</value>
+  </data>
+  <data name="Armor_Gloves_Handler" xml:space="preserve">
+    <value>훈련사 팔 보호구</value>
+  </data>
+  <data name="Armor_Gloves_Hunter" xml:space="preserve">
+    <value>나이트스토커 장갑</value>
+  </data>
+  <data name="Armor_Gloves_Invader" xml:space="preserve">
+    <value>수목형 그립</value>
+  </data>
+  <data name="Armor_Gloves_Invoker" xml:space="preserve">
+    <value>사도의 완갑</value>
+  </data>
+  <data name="Armor_Gloves_Leto2" xml:space="preserve">
+    <value>레토 마크 II 장갑</value>
+  </data>
+  <data name="Armor_Gloves_Medic" xml:space="preserve">
+    <value>현장 위생병 장갑</value>
+  </data>
+  <data name="Armor_Gloves_NerudWarrior" xml:space="preserve">
+    <value>페티르 파쇄자</value>
+  </data>
+  <data name="Armor_Gloves_RedWidow" xml:space="preserve">
+    <value>붉은 미망인 팔 보호구</value>
+  </data>
+  <data name="Armor_Gloves_Ritualist" xml:space="preserve">
+    <value>광신도의 팔싸개</value>
+  </data>
+  <data name="Armor_Gloves_SpaceWorker" xml:space="preserve">
+    <value>우주 노동자 장갑</value>
+  </data>
+  <data name="Armor_Gloves_Summoner" xml:space="preserve">
+    <value>얽힌 장식 글러브</value>
+  </data>
+  <data name="Armor_Gloves_Warden" xml:space="preserve">
+    <value>나노 도금 손</value>
+  </data>
   <data name="Armor_Gunslinger" xml:space="preserve">
     <value>하이눈</value>
   </data>
@@ -477,6 +606,93 @@
   <data name="Armor_Head" xml:space="preserve">
     <value>머리</value>
   </data>
+  <data name="Armor_Head_Alchemist" xml:space="preserve">
+    <value>학자 모자</value>
+  </data>
+  <data name="Armor_Head_Archon" xml:space="preserve">
+    <value>미궁 헤드플레이트</value>
+  </data>
+  <data name="Armor_Head_Army" xml:space="preserve">
+    <value>전투 헬멧</value>
+  </data>
+  <data name="Armor_Head_BloodlessCrown" xml:space="preserve">
+    <value>핏줄 없는 왕관</value>
+  </data>
+  <data name="Armor_Head_Challenger" xml:space="preserve">
+    <value>브루저 헬멧</value>
+  </data>
+  <data name="Armor_Head_CrimsonGuard" xml:space="preserve">
+    <value>진홍색 경비병 장막</value>
+  </data>
+  <data name="Armor_Head_Engineer" xml:space="preserve">
+    <value>기술자 헬멧</value>
+  </data>
+  <data name="Armor_Head_Explorer" xml:space="preserve">
+    <value>세계횡단자 베레모</value>
+  </data>
+  <data name="Armor_Head_FaeRoyalGuard" xml:space="preserve">
+    <value>파에 왕족 방호모</value>
+  </data>
+  <data name="Armor_Head_Gunslinger" xml:space="preserve">
+    <value>하이눈 모자</value>
+  </data>
+  <data name="Armor_Head_Handler" xml:space="preserve">
+    <value>훈련사 모자</value>
+  </data>
+  <data name="Armor_Head_Hunter" xml:space="preserve">
+    <value>나이트스토커 장막</value>
+  </data>
+  <data name="Armor_Head_Invader" xml:space="preserve">
+    <value>수목형 가면</value>
+  </data>
+  <data name="Armor_Head_Invoker" xml:space="preserve">
+    <value>사도의 머리장식</value>
+  </data>
+  <data name="Armor_Head_Leto2" xml:space="preserve">
+    <value>레토 마크 II 헬멧</value>
+  </data>
+  <data name="Armor_Head_LodestoneCrown" xml:space="preserve">
+    <value>자철석 왕관</value>
+  </data>
+  <data name="Armor_Head_Medic" xml:space="preserve">
+    <value>현장 위생병 마스크</value>
+  </data>
+  <data name="Armor_Head_MudtoothsHat" xml:space="preserve">
+    <value>머드투스의 모자</value>
+  </data>
+  <data name="Armor_Head_NerudWarrior" xml:space="preserve">
+    <value>페티르 센서</value>
+  </data>
+  <data name="Armor_Head_PilotsHelm" xml:space="preserve">
+    <value>탐험가의 투구</value>
+  </data>
+  <data name="Armor_Head_RedPrince" xml:space="preserve">
+    <value>붉은 왕자의 왕관</value>
+  </data>
+  <data name="Armor_Head_RedWidow" xml:space="preserve">
+    <value>붉은 미망인 머리 장식</value>
+  </data>
+  <data name="Armor_Head_Ritualist" xml:space="preserve">
+    <value>광신도의 모자</value>
+  </data>
+  <data name="Armor_Head_SpaceWorker" xml:space="preserve">
+    <value>우주 노동자 가면</value>
+  </data>
+  <data name="Armor_Head_Summoner" xml:space="preserve">
+    <value>얽힌 장식 헬름</value>
+  </data>
+  <data name="Armor_Head_TopHat" xml:space="preserve">
+    <value>멋진 토퍼 모자</value>
+  </data>
+  <data name="Armor_Head_TrueCrimsonCrown" xml:space="preserve">
+    <value>진정한 진홍색 왕관</value>
+  </data>
+  <data name="Armor_Head_Warden" xml:space="preserve">
+    <value>나노 도금 송신기</value>
+  </data>
+  <data name="Armor_Head_WeldingGoggles" xml:space="preserve">
+    <value>용접용 고글</value>
+  </data>
   <data name="Armor_Hunter" xml:space="preserve">
     <value>나이트스토커</value>
   </data>
@@ -485,6 +701,69 @@
   </data>
   <data name="Armor_Legs" xml:space="preserve">
     <value>하체</value>
+  </data>
+  <data name="Armor_Legs_Alchemist" xml:space="preserve">
+    <value>학자 바지</value>
+  </data>
+  <data name="Armor_Legs_Archon" xml:space="preserve">
+    <value>미궁 발걸음</value>
+  </data>
+  <data name="Armor_Legs_Army" xml:space="preserve">
+    <value>전투 바지</value>
+  </data>
+  <data name="Armor_Legs_Challenger" xml:space="preserve">
+    <value>브루저 부츠</value>
+  </data>
+  <data name="Armor_Legs_CrimsonGuard" xml:space="preserve">
+    <value>진홍색 경비병 사바톤</value>
+  </data>
+  <data name="Armor_Legs_Engineer" xml:space="preserve">
+    <value>기술자 경갑</value>
+  </data>
+  <data name="Armor_Legs_Explorer" xml:space="preserve">
+    <value>세계횡단자 판탈롱</value>
+  </data>
+  <data name="Armor_Legs_FaeRoyalGuard" xml:space="preserve">
+    <value>파에 왕족 경갑</value>
+  </data>
+  <data name="Armor_Legs_Gunslinger" xml:space="preserve">
+    <value>하이눈 신발</value>
+  </data>
+  <data name="Armor_Legs_Handler" xml:space="preserve">
+    <value>훈련사 작업화</value>
+  </data>
+  <data name="Armor_Legs_Hunter" xml:space="preserve">
+    <value>나이트스토커 팬츠</value>
+  </data>
+  <data name="Armor_Legs_Invader" xml:space="preserve">
+    <value>수목형 각반</value>
+  </data>
+  <data name="Armor_Legs_Invoker" xml:space="preserve">
+    <value>사도의 경갑</value>
+  </data>
+  <data name="Armor_Legs_Leto2" xml:space="preserve">
+    <value>레토 마크 II 각반</value>
+  </data>
+  <data name="Armor_Legs_Medic" xml:space="preserve">
+    <value>현장 위생병 바지</value>
+  </data>
+  <data name="Armor_Legs_NerudWarrior" xml:space="preserve">
+    <value>페티르 로코모터</value>
+  </data>
+  <data name="Armor_Legs_RedWidow" xml:space="preserve">
+    <value>붉은 미망인 각반</value>
+  </data>
+  <data name="Armor_Legs_Ritualist" xml:space="preserve">
+    <value>광신도의 바다 부츠</value>
+  </data>
+  <data name="Armor_Legs_SpaceWorker" xml:space="preserve">
+    <value>우주 노동자 다리</value>
+  </data>
+  <data name="Armor_Legs_Summoner" xml:space="preserve">
+    <value>마디진 경갑</value>
+  </data>
+  <data name="Armor_Legs_Warden" xml:space="preserve">
+    <value>나노 도금 허리</value>
   </data>
   <data name="Armor_Leto2" xml:space="preserve">
     <value>레토 마크 II 갑옷</value>
@@ -1027,7 +1306,7 @@
     <value>보스 던전</value>
   </data>
   <data name="Mods" xml:space="preserve">
-    <value>모드</value>
+    <value>개조체</value>
   </data>
   <data name="Mod_AbrasiveRounds" xml:space="preserve">
     <value>연마성 탄환</value>
