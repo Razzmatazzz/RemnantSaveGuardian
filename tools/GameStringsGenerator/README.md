@@ -29,6 +29,7 @@ dotnet run --project tools/GameStringsGenerator -- --aes-file aes.key --report g
 | `--skip-english` | Don't touch the neutral (English) `GameStrings.resx` |
 | `--dry-run` | Print the summary without writing files |
 | `--pin-locations <dir>` | Instead of translating, pin location entries to the game's keys from the saves in this folder (repeatable; see below) |
+| `--pin-assets` | Also pin entries matched by asset to the key they matched (see below) |
 
 Review the result with `git diff` before committing.
 
@@ -57,6 +58,16 @@ that are spelled differently from the save's (e.g. "Dark Conduit") are pinned wh
 text is exactly a zone's name. An entry whose English differs from the zone's name is reported and
 left unpinned, since its key may also name something else (e.g. `AlepsisTaura` is the boss too).
 Saves only contain the zones a world rolled, so pinning from more saves covers more locations.
+
+### Pinning asset matches
+
+An asset match (step 1 below) only works while the resx English is close to the game's, so if the
+game renames an item (e.g. "Shield Breaker" became "Shielded Strike"), the match fails and the entry
+keeps its old translations. `--pin-assets` pins each asset match to the key it found, so later runs
+follow the game's key even when its English changes. An asset often holds several keys with the same
+English (such as an item's name and its pickup text); one is pinned only if it gives the same
+translation as before in every language, so pinning never changes a translation. The run prints any
+entry it couldn't pin. Use it when new items have been added to `GameStrings.resx`.
 
 ## How it works
 
