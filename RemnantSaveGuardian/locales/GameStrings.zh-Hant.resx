@@ -2379,9 +2379,6 @@
 	<data name="DrzyrReplicator" xml:space="preserve">
 		<value>澤厄爾複製品</value>
 	</data>
-	<data name="Ring_RingOfAccord" xml:space="preserve">
-		<value>協調指環</value>
-	</data>
 	<data name="OverworldFog" xml:space="preserve">
 		<value>主世界迷霧</value>
 	</data>

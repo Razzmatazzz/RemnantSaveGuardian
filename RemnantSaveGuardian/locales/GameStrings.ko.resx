@@ -487,7 +487,7 @@
     <value>하체</value>
   </data>
   <data name="Armor_Leto2" xml:space="preserve">
-    <value>레토 마크 II</value>
+    <value>레토 마크 II 갑옷</value>
   </data>
   <data name="Armor_LodestoneCrown" xml:space="preserve">
     <value>자철석 왕관</value>
@@ -502,7 +502,7 @@
     <value>탐험가의 투구</value>
   </data>
   <data name="Armor_Radiant" xml:space="preserve">
-    <value>찬란한</value>
+    <value>찬란한 갑옷 세트</value>
   </data>
   <data name="Armor_RedPrince" xml:space="preserve">
     <value>붉은 왕자의 왕관</value>
@@ -523,7 +523,7 @@
     <value>진정한 진홍색 왕관</value>
   </data>
   <data name="Armor_Void" xml:space="preserve">
-    <value>공허</value>
+    <value>공허 갑옷 세트</value>
   </data>
   <data name="Armor_Warden" xml:space="preserve">
     <value>관리인</value>
@@ -541,7 +541,7 @@
     <value>아스트로패스의 유예</value>
   </data>
   <data name="Asylum" xml:space="preserve">
-    <value>머로우 요양원</value>
+    <value>정신병원</value>
   </data>
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>내릴톱</value>
@@ -563,6 +563,9 @@
   </data>
   <data name="BeatificPalace" xml:space="preserve">
     <value>지복의 궁전</value>
+  </data>
+  <data name="BicentennialMan" xml:space="preserve">
+    <value>프로토타입</value>
   </data>
   <data name="BlackAndWhite" xml:space="preserve">
     <value>불꽃</value>
@@ -633,6 +636,9 @@
   <data name="CoastAtoner" xml:space="preserve">
     <value>찢겨진 속죄자</value>
   </data>
+  <data name="CoastPig" xml:space="preserve">
+    <value>작은 협곡</value>
+  </data>
   <data name="ConsecratedThrone" xml:space="preserve">
     <value>축성된 왕좌</value>
   </data>
@@ -676,7 +682,7 @@
     <value>불타지 않는 그웬딜</value>
   </data>
   <data name="DranOracle" xml:space="preserve">
-    <value>드란 예언자</value>
+    <value>드란 신탁</value>
   </data>
   <data name="DransDream" xml:space="preserve">
     <value>드란의 꿈</value>
@@ -1386,6 +1392,9 @@
   <data name="StagnantManufactory" xml:space="preserve">
     <value>정체된 공장</value>
   </data>
+  <data name="Story" xml:space="preserve">
+    <value>스토리</value>
+  </data>
   <data name="SunkenHaunt" xml:space="preserve">
     <value>가라앉은 소굴</value>
   </data>
@@ -1802,9 +1811,6 @@
   </data>
   <data name="Ring_ReserveBoostingGem" xml:space="preserve">
     <value>예비 부스팅 보석</value>
-  </data>
-  <data name="Ring_RingOfAccord" xml:space="preserve">
-    <value>합심의 밴드</value>
   </data>
   <data name="Ring_RingOfCrisis" xml:space="preserve">
     <value>위기의 반지</value>
@@ -2650,7 +2656,7 @@
     <value>잘린 손</value>
   </data>
   <data name="MetaGem_BottomFeeder" xml:space="preserve">
-    <value>하단 공급기</value>
+    <value>영혼 공급기</value>
   </data>
   <data name="MetaGem_BottomHeavy" xml:space="preserve">
     <value>하부 무게 중심</value>
@@ -2924,9 +2930,6 @@
   </data>
   <data name="Quest_Item_DLC_DreamLevel" xml:space="preserve">
     <value>드란의 꿈</value>
-  </data>
-  <data name="Quest_Story_OTK" xml:space="preserve">
-    <value>로솜: 황량한 해안</value>
   </data>
   <data name="Item_Material_Engram_Ritualist" xml:space="preserve">
     <value>의식술사</value>

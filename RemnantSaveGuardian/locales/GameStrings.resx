@@ -137,7 +137,8 @@
     <value>Palace &amp; Jester</value>
   </data>
   <data name="Amulets" xml:space="preserve">
-    <value>Amulets</value>
+    <value>Amulet</value>
+    <comment>loc:[]094D137841CF6DF238204C8F7B1BD3DB</comment>
   </data>
   <data name="Amulet_01" xml:space="preserve">
     <value>{Amulet_KineticShieldExchanger}</value>
@@ -380,7 +381,8 @@
     <value>Legs</value>
   </data>
   <data name="Armor_Leto2" xml:space="preserve">
-    <value>Leto Mark II</value>
+    <value>Leto Mark II Armor</value>
+    <comment>loc:[]C0B746C14343C4C31AA6F7A617871A23</comment>
   </data>
   <data name="Armor_LodestoneCrown" xml:space="preserve">
     <value>Lodestone Crown</value>
@@ -392,7 +394,8 @@
     <value>Navigator's Helm</value>
   </data>
   <data name="Armor_Radiant" xml:space="preserve">
-    <value>Radiant</value>
+    <value>Radiant Armor Set</value>
+    <comment>loc:[]69ECF4A64BAB8B4CA9342A99496E1229</comment>
   </data>
   <data name="Armor_RedPrince" xml:space="preserve">
     <value>Crown of the Red Prince</value>
@@ -407,7 +410,8 @@
     <value>Summoner</value>
   </data>
   <data name="Armor_Void" xml:space="preserve">
-    <value>Void</value>
+    <value>Void Armor Set</value>
+    <comment>loc:[]003316B548056D645DCAE98F144610EA</comment>
   </data>
   <data name="AshenWasteland" xml:space="preserve">
     <value>Ashen Wasteland</value>
@@ -418,7 +422,8 @@
     <comment>loc:[]17BBCE414773D41F7FA4A190F6492D4D</comment>
   </data>
   <data name="Asylum" xml:space="preserve">
-    <value>Asylum</value>
+    <value>The Asylum</value>
+    <comment>loc:[]12BBF9B249711C37F06A299FA1ADBAD8</comment>
   </data>
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>Ripsaw</value>
@@ -553,7 +558,8 @@
     <value>Gwendil : The Unburnt</value>
   </data>
   <data name="DranOracle" xml:space="preserve">
-    <value>Oracle of the Dran</value>
+    <value>Dran Oracle</value>
+    <comment>loc:[]C1693BDD456C70C17BA60E8D6F49F7F1</comment>
   </data>
   <data name="DransDream" xml:space="preserve">
     <value>Dran's Dream</value>
@@ -988,7 +994,8 @@
     <value>Proving Grounds</value>
   </data>
   <data name="Quests" xml:space="preserve">
-    <value>Quests</value>
+    <value>Quest</value>
+    <comment>loc:[]07A612034A051547C94B7BB1DCF9935B</comment>
   </data>
   <data name="Quest_Global_TheHunterDream_Template01" xml:space="preserve">
     <value>Beatific Palace</value>
@@ -1085,7 +1092,8 @@
     <comment>loc:[]4437D22C4148C3908192BF8CAC63E6C1</comment>
   </data>
   <data name="Rings" xml:space="preserve">
-    <value>Rings</value>
+    <value>Ring</value>
+    <comment>loc:[]18C1D7154974E6678DDE78B70950B61A</comment>
   </data>
   <data name="Ring_AcidStone" xml:space="preserve">
     <value>Acid Stone</value>
@@ -1369,9 +1377,6 @@
   <data name="Ring_ReserveBoostingGem" xml:space="preserve">
     <value>Reserve Boosting Gem</value>
   </data>
-  <data name="Ring_RingOfAccord" xml:space="preserve">
-    <value>Ring of Accord</value>
-  </data>
   <data name="Ring_RingOfCrisis" xml:space="preserve">
     <value>Ring of Crisis</value>
   </data>
@@ -1514,7 +1519,8 @@
     <value>Flooding Sewer</value>
   </data>
   <data name="Root" xml:space="preserve">
-    <value>Root</value>
+    <value>The Root</value>
+    <comment>loc:[]41C789C94F451CE2EAB6398C636DE6A4</comment>
   </data>
   <data name="RootCultist" xml:space="preserve">
     <value>Legion</value>
@@ -1569,6 +1575,10 @@
   </data>
   <data name="StoreRoom" xml:space="preserve">
     <value>The Progeny</value>
+  </data>
+  <data name="Story" xml:space="preserve">
+    <value>Story</value>
+    <comment>loc:[]8962C3CD4CFC937651EF799E62AA6F5D</comment>
   </data>
   <data name="Summoner" xml:space="preserve">
     <value>Summoner</value>
@@ -2112,7 +2122,8 @@
     <value>Resentment</value>
   </data>
   <data name="MetaGem_ShieldBreaker" xml:space="preserve">
-    <value>Shield Breaker</value>
+    <value>Shielded Strike</value>
+    <comment>loc:[]3D827793462B09067CBB7A860797D7A3</comment>
   </data>
   <data name="MetaGem_Slayer" xml:space="preserve">
     <value>Slayer</value>
@@ -2283,7 +2294,7 @@
     <value>Enter the Dream</value>
   </data>
   <data name="Quest_Story_OTK" xml:space="preserve">
-    <value>Losomn: Forlorn Coast</value>
+    <value>{World_Fae}: {ForlornCoast}</value>
   </data>
   <data name="Relic_Consumable_BrokenHeart" xml:space="preserve">
     <value>Broken Heart</value>
@@ -2435,7 +2446,8 @@
     <value></value>
   </data>
   <data name="MetaGem_BottomFeeder" xml:space="preserve">
-    <value>Bottom Feeder</value>
+    <value>Spirit Feeder</value>
+    <comment>loc:[]9E9B519E45850AA5880AC4AC36B09B95</comment>
   </data>
   <data name="MetaGem_BottomHeavy" xml:space="preserve">
     <value>Bottom Heavy</value>
@@ -2576,10 +2588,10 @@
     <value>Rally Band</value>
   </data>
   <data name="LuminousValeStory" xml:space="preserve">
-    <value>Story: Luminous Vale</value>
+    <value>{Story}: {LuminousVale}</value>
   </data>
   <data name="AncientCanopyStory" xml:space="preserve">
-    <value>Story: Ancient Canopy</value>
+    <value>{Story}: {AncientCanopy}</value>
   </data>
   <data name="Ring_BurdenOfTheMason" xml:space="preserve">
     <value>Burden of the Mason</value>
@@ -2603,7 +2615,7 @@
     <value>Floodlit Diamond</value>
   </data>
   <data name="ForlornCoastStory" xml:space="preserve">
-    <value>Story: Forlorn Coast</value>
+    <value>{Story}: {ForlornCoast}</value>
   </data>
   <data name="Ring_BlackSpinel" xml:space="preserve">
     <value>Black Spinel</value>
@@ -2651,7 +2663,8 @@
     <value>True Crimson Crown</value>
   </data>
   <data name="CoastPig" xml:space="preserve">
-    <value>Little George</value>
+    <value>Little Gorge</value>
+    <comment>loc:[]5365942742A4A2FC8FBA728A9F24CB0B</comment>
   </data>
   <data name="CoastAtoner" xml:space="preserve">
     <value>Mangled Atoner</value>
@@ -2747,7 +2760,8 @@
     <value>Repair Lab</value>
   </data>
   <data name="BicentennialMan" xml:space="preserve">
-    <value>Prototype</value>
+    <value>The Prototype</value>
+    <comment>loc:[]A2E4DF664E0141120C3721A3F7E1E513</comment>
   </data>
   <data name="WitheredNecropolis" xml:space="preserve">
     <value>Withered Necropolis</value>

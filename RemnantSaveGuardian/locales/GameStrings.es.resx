@@ -76,6 +76,9 @@
   <data name="AlepsisTaura" xml:space="preserve">
     <value>Alepsis-Taura</value>
   </data>
+  <data name="Amulets" xml:space="preserve">
+    <value>Amuleto</value>
+  </data>
   <data name="Amulet_AbrasiveWhetstone" xml:space="preserve">
     <value>Piedra de afilar abrasiva</value>
   </data>
@@ -424,6 +427,9 @@
   <data name="Armor_Legs" xml:space="preserve">
     <value>Piernas</value>
   </data>
+  <data name="Armor_Leto2" xml:space="preserve">
+    <value>Armadura de Leto vers. II</value>
+  </data>
   <data name="Armor_LodestoneCrown" xml:space="preserve">
     <value>Corona de piedra imán</value>
   </data>
@@ -435,6 +441,9 @@
   </data>
   <data name="Armor_PilotsHelm" xml:space="preserve">
     <value>Casco de navegante</value>
+  </data>
+  <data name="Armor_Radiant" xml:space="preserve">
+    <value>Conjunto de armadura radiante</value>
   </data>
   <data name="Armor_RedPrince" xml:space="preserve">
     <value>Corona del Príncipe Rojo</value>
@@ -448,6 +457,9 @@
   <data name="Armor_TrueCrimsonCrown" xml:space="preserve">
     <value>Auténtica corona carmesí</value>
   </data>
+  <data name="Armor_Void" xml:space="preserve">
+    <value>Conjunto de armadura del vacío</value>
+  </data>
   <data name="Armor_Warden" xml:space="preserve">
     <value>Celador</value>
   </data>
@@ -459,6 +471,9 @@
   </data>
   <data name="AstropathsRespite" xml:space="preserve">
     <value>Respiro del astronavegante</value>
+  </data>
+  <data name="Asylum" xml:space="preserve">
+    <value>El manicomio</value>
   </data>
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>Sierra de hilo</value>
@@ -477,6 +492,9 @@
   </data>
   <data name="BeatificPalace" xml:space="preserve">
     <value>Palacio Beatífico</value>
+  </data>
+  <data name="BicentennialMan" xml:space="preserve">
+    <value>El prototipo</value>
   </data>
   <data name="BlackenedCitadel" xml:space="preserve">
     <value>Ciudadela Ennegrecida</value>
@@ -526,6 +544,9 @@
   <data name="CoastAtoner" xml:space="preserve">
     <value>Expiador mutilado</value>
   </data>
+  <data name="CoastPig" xml:space="preserve">
+    <value>Pequeño tragón</value>
+  </data>
   <data name="ConsecratedThrone" xml:space="preserve">
     <value>Trono consagrado</value>
   </data>
@@ -561,6 +582,9 @@
   </data>
   <data name="DranGrenadier" xml:space="preserve">
     <value>Gwendil, la Incombustible</value>
+  </data>
+  <data name="DranOracle" xml:space="preserve">
+    <value>Oráculo dran</value>
   </data>
   <data name="DransDream" xml:space="preserve">
     <value>Sueño de dran</value>
@@ -745,6 +769,9 @@
   <data name="MetaGem_BattleMage" xml:space="preserve">
     <value>Mago de batalla</value>
   </data>
+  <data name="MetaGem_BottomFeeder" xml:space="preserve">
+    <value>Alimentador de espíritu</value>
+  </data>
   <data name="MetaGem_BottomHeavy" xml:space="preserve">
     <value>Pesadez inferior</value>
   </data>
@@ -861,6 +888,9 @@
   </data>
   <data name="MetaGem_SequencedShot" xml:space="preserve">
     <value>Tiro secuenciado</value>
+  </data>
+  <data name="MetaGem_ShieldBreaker" xml:space="preserve">
+    <value>Golpe escudado</value>
   </data>
   <data name="MetaGem_Shocker" xml:space="preserve">
     <value>Electrificante</value>
@@ -1084,6 +1114,9 @@
   <data name="ProvingGrounds" xml:space="preserve">
     <value>Campos de pruebas</value>
   </data>
+  <data name="Quests" xml:space="preserve">
+    <value>Misión</value>
+  </data>
   <data name="Quest_Global_TheHunterDream_Template01" xml:space="preserve">
     <value>Palacio Beatífico</value>
   </data>
@@ -1194,6 +1227,9 @@
   </data>
   <data name="RetreatsHorizon" xml:space="preserve">
     <value>Horizonte del retiro</value>
+  </data>
+  <data name="Rings" xml:space="preserve">
+    <value>Anillo</value>
   </data>
   <data name="Ring_AcidStone" xml:space="preserve">
     <value>Piedra ácida</value>
@@ -1866,6 +1902,9 @@
   </data>
   <data name="Ritualist" xml:space="preserve">
     <value>Ritualista</value>
+  </data>
+  <data name="Root" xml:space="preserve">
+    <value>La Raíz</value>
   </data>
   <data name="RootCultist" xml:space="preserve">
     <value>Legión</value>

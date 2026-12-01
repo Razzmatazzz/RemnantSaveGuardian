@@ -73,6 +73,9 @@
   <data name="Alchemist" xml:space="preserve">
     <value>Alchimiste</value>
   </data>
+  <data name="Amulets" xml:space="preserve">
+    <value>Amulette</value>
+  </data>
   <data name="Amulet_AbrasiveWhetstone" xml:space="preserve">
     <value>Pierre à aiguiser</value>
   </data>
@@ -421,6 +424,9 @@
   <data name="Armor_Legs" xml:space="preserve">
     <value>Jambes</value>
   </data>
+  <data name="Armor_Leto2" xml:space="preserve">
+    <value>Armure de Leto Mk. 2</value>
+  </data>
   <data name="Armor_LodestoneCrown" xml:space="preserve">
     <value>Couronne de magnétite</value>
   </data>
@@ -432,6 +438,9 @@
   </data>
   <data name="Armor_PilotsHelm" xml:space="preserve">
     <value>Casque du navigateur</value>
+  </data>
+  <data name="Armor_Radiant" xml:space="preserve">
+    <value>Armure de Radiant</value>
   </data>
   <data name="Armor_RedPrince" xml:space="preserve">
     <value>Couronne du Prince rouge</value>
@@ -445,6 +454,9 @@
   <data name="Armor_TrueCrimsonCrown" xml:space="preserve">
     <value>Véritable couronne écarlate</value>
   </data>
+  <data name="Armor_Void" xml:space="preserve">
+    <value>Armure du néant</value>
+  </data>
   <data name="Armor_Warden" xml:space="preserve">
     <value>Garde</value>
   </data>
@@ -456,6 +468,9 @@
   </data>
   <data name="AstropathsRespite" xml:space="preserve">
     <value>Répit des astropathes</value>
+  </data>
+  <data name="Asylum" xml:space="preserve">
+    <value>L'asile</value>
   </data>
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>Dents-de-Scie</value>
@@ -477,6 +492,9 @@
   </data>
   <data name="BeatificPalace" xml:space="preserve">
     <value>Palais béatifique</value>
+  </data>
+  <data name="BicentennialMan" xml:space="preserve">
+    <value>Le prototype</value>
   </data>
   <data name="BlackenedCitadel" xml:space="preserve">
     <value>Citadelle obscurcie</value>
@@ -526,6 +544,9 @@
   <data name="CoastAtoner" xml:space="preserve">
     <value>Expiateur broyé</value>
   </data>
+  <data name="CoastPig" xml:space="preserve">
+    <value>Petit dévoreur</value>
+  </data>
   <data name="ConsecratedThrone" xml:space="preserve">
     <value>Trône consacré</value>
   </data>
@@ -561,6 +582,9 @@
   </data>
   <data name="DranGrenadier" xml:space="preserve">
     <value>Gwendil : l'Imbrûlée</value>
+  </data>
+  <data name="DranOracle" xml:space="preserve">
+    <value>Oracle des Drans</value>
   </data>
   <data name="DransDream" xml:space="preserve">
     <value>Rêve du dran</value>
@@ -757,6 +781,9 @@
   <data name="MetaGem_BattleMage" xml:space="preserve">
     <value>Mage de combat</value>
   </data>
+  <data name="MetaGem_BottomFeeder" xml:space="preserve">
+    <value>Générateur spirituel</value>
+  </data>
   <data name="MetaGem_BottomHeavy" xml:space="preserve">
     <value>Poids léger</value>
   </data>
@@ -870,6 +897,9 @@
   </data>
   <data name="MetaGem_SequencedShot" xml:space="preserve">
     <value>Tir séquencé</value>
+  </data>
+  <data name="MetaGem_ShieldBreaker" xml:space="preserve">
+    <value>Frappe protégée</value>
   </data>
   <data name="MetaGem_Shocker" xml:space="preserve">
     <value>Électrochoc</value>
@@ -1090,6 +1120,9 @@
   <data name="PostulantsParlor" xml:space="preserve">
     <value>Salon du Postulant</value>
   </data>
+  <data name="Quests" xml:space="preserve">
+    <value>Quête</value>
+  </data>
   <data name="Quest_Global_TheHunterDream_Template01" xml:space="preserve">
     <value>Palais béatifique</value>
   </data>
@@ -1200,6 +1233,9 @@
   </data>
   <data name="RetreatsHorizon" xml:space="preserve">
     <value>Horizon de la Retraite</value>
+  </data>
+  <data name="Rings" xml:space="preserve">
+    <value>Anneau</value>
   </data>
   <data name="Ring_AcidStone" xml:space="preserve">
     <value>Pierre acide</value>
@@ -1872,6 +1908,9 @@
   </data>
   <data name="Ritualist" xml:space="preserve">
     <value>Ritualiste</value>
+  </data>
+  <data name="Root" xml:space="preserve">
+    <value>La Racine</value>
   </data>
   <data name="RootCultist" xml:space="preserve">
     <value>Légion</value>

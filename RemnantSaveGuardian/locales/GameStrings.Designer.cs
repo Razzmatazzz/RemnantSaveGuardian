@@ -5065,15 +5065,6 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Ring of Accord.
-        /// </summary>
-        public static string Ring_RingOfAccord {
-            get {
-                return ResourceManager.GetString("Ring_RingOfAccord", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Ring of Crisis.
         /// </summary>
         public static string Ring_RingOfCrisis {
@@ -5880,6 +5871,15 @@ namespace RemnantSaveGuardian.locales {
         public static string StoreRoom {
             get {
                 return ResourceManager.GetString("StoreRoom", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Story.
+        /// </summary>
+        public static string Story {
+            get {
+                return ResourceManager.GetString("Story", resourceCulture);
             }
         }
         

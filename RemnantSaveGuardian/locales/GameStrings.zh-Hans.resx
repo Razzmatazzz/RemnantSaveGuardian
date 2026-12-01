@@ -475,7 +475,7 @@
     <value>{Armor_Head_Leto2_Notes}</value>
   </data>
 	<data name="Armor_Leto2" xml:space="preserve">
-    <value>莱托2型套装</value>
+    <value>莱托 2 型护甲</value>
   </data>
 	<data name="Armor_LodestoneCrown" xml:space="preserve">
     <value>磁石王冠</value>
@@ -487,7 +487,7 @@
     <value>领航员头盔</value>
   </data>
 	<data name="Armor_Radiant" xml:space="preserve">
-    <value>光耀</value>
+    <value>光耀护甲套装</value>
   </data>
 	<data name="Armor_RedPrince" xml:space="preserve">
     <value>红王子的王冠</value>
@@ -502,7 +502,7 @@
     <value>召唤师</value>
   </data>
 	<data name="Armor_Void" xml:space="preserve">
-    <value>虚空</value>
+    <value>虚空护甲套装</value>
   </data>
 	<data name="Ascension Spire" xml:space="preserve">
     <value>升天尖塔</value>
@@ -606,6 +606,9 @@
 	<data name="ClockTower" xml:space="preserve">
     <value>钟楼</value>
   </data>
+	<data name="CoastPig" xml:space="preserve">
+    <value>小峡谷</value>
+  </data>
 	<data name="ConsecratedThrone" xml:space="preserve">
     <value>祝圣王座</value>
   </data>
@@ -640,7 +643,7 @@
     <value>不燃者格温迪尔</value>
   </data>
 	<data name="DranOracle" xml:space="preserve">
-    <value>德兰先知</value>
+    <value>德兰神思者</value>
   </data>
 	<data name="DransDream" xml:space="preserve">
     <value>德兰人的梦</value>
@@ -985,7 +988,7 @@
     <value>怨恨</value>
   </data>
 	<data name="MetaGem_ShieldBreaker" xml:space="preserve">
-    <value>破盾者</value>
+    <value>护盾打击</value>
   </data>
 	<data name="MetaGem_Slayer" xml:space="preserve">
     <value>屠杀者</value>
@@ -1688,9 +1691,6 @@
   </data>
 	<data name="Ring_ReserveBoostingGem" xml:space="preserve">
     <value>绝处逢生指环</value>
-  </data>
-	<data name="Ring_RingOfAccord" xml:space="preserve">
-    <value>协调指环</value>
   </data>
 	<data name="Ring_RingOfCrisis" xml:space="preserve">
     <value>危机戒指</value>
@@ -2476,7 +2476,7 @@
     <value>约束之心</value>
   </data>
 	<data name="MetaGem_BottomFeeder" xml:space="preserve">
-    <value>底栖摄食者</value>
+    <value>灵魂摄食者</value>
   </data>
 	<data name="MetaGem_BottomHeavy" xml:space="preserve">
     <value>轻装上阵</value>
@@ -2859,9 +2859,6 @@
 	<data name="Drowned Wen" xml:space="preserve">
     <value>淹没之城</value>
   </data>
-	<data name="Quest_Story_OTK" xml:space="preserve">
-    <value>洛斯曼：凄凉海岸</value>
-  </data>
 	<data name="Mournful Promenade" xml:space="preserve">
     <value>哀悼长廊</value>
   </data>
@@ -3132,12 +3129,6 @@
 	<data name="Ring_RallyBand" xml:space="preserve">
 		<value>团结指环</value>
 	</data>
-	<data name="LuminousValeStory" xml:space="preserve">
-		<value>故事：辉光谷地</value>
-	</data>
-	<data name="AncientCanopyStory" xml:space="preserve">
-		<value>故事：古代穹顶</value>
-	</data>
 	<data name="Ring_BurdenOfTheMason" xml:space="preserve">
 		<value>石匠之负担</value>
 	</data>
@@ -3155,9 +3146,6 @@
 	</data>
 	<data name="Ring_FloodlitDiamond" xml:space="preserve">
 		<value>泛光钻戒</value>
-	</data>
-	<data name="ForlornCoastStory" xml:space="preserve">
-		<value>故事：凄凉海岸</value>
 	</data>
 	<data name="Ring_BlackSpinel" xml:space="preserve">
 		<value>黑色尖晶</value>

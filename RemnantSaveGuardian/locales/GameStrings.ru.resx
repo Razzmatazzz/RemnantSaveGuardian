@@ -424,6 +424,9 @@
   <data name="Armor_Legs" xml:space="preserve">
     <value>Ноги</value>
   </data>
+  <data name="Armor_Leto2" xml:space="preserve">
+    <value>Броня Лето (модель II)</value>
+  </data>
   <data name="Armor_LodestoneCrown" xml:space="preserve">
     <value>Магнитная корона</value>
   </data>
@@ -435,6 +438,9 @@
   </data>
   <data name="Armor_PilotsHelm" xml:space="preserve">
     <value>Шлем навигатора</value>
+  </data>
+  <data name="Armor_Radiant" xml:space="preserve">
+    <value>КОМПЛЕКТ БРОНИ ЛУЧЕЗАРНЫХ</value>
   </data>
   <data name="Armor_RedPrince" xml:space="preserve">
     <value>Корона Красного принца</value>
@@ -448,6 +454,9 @@
   <data name="Armor_TrueCrimsonCrown" xml:space="preserve">
     <value>Истинная багряная корона</value>
   </data>
+  <data name="Armor_Void" xml:space="preserve">
+    <value>КОМПЛЕКТ БРОНИ ПУСТОТЫ</value>
+  </data>
   <data name="Armor_Warden" xml:space="preserve">
     <value>Смотритель</value>
   </data>
@@ -459,6 +468,9 @@
   </data>
   <data name="AstropathsRespite" xml:space="preserve">
     <value>Убежище астропата</value>
+  </data>
+  <data name="Asylum" xml:space="preserve">
+    <value>Лечебница</value>
   </data>
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>Пила</value>
@@ -480,6 +492,9 @@
   </data>
   <data name="BeatificPalace" xml:space="preserve">
     <value>Дворец блаженства</value>
+  </data>
+  <data name="BicentennialMan" xml:space="preserve">
+    <value>Прототип</value>
   </data>
   <data name="BlackenedCitadel" xml:space="preserve">
     <value>Почерневшая цитадель</value>
@@ -535,6 +550,9 @@
   <data name="CoastAtoner" xml:space="preserve">
     <value>Искорёженный искупитель</value>
   </data>
+  <data name="CoastPig" xml:space="preserve">
+    <value>Маленький обжора</value>
+  </data>
   <data name="ConsecratedThrone" xml:space="preserve">
     <value>Освящённый трон</value>
   </data>
@@ -576,6 +594,9 @@
   </data>
   <data name="DranGrenadier" xml:space="preserve">
     <value>Гвендил Неопаленная</value>
+  </data>
+  <data name="DranOracle" xml:space="preserve">
+    <value>Вещунья</value>
   </data>
   <data name="DransDream" xml:space="preserve">
     <value>Сон драна</value>
@@ -778,6 +799,9 @@
   <data name="MetaGem_BattleMage" xml:space="preserve">
     <value>Боевой маг</value>
   </data>
+  <data name="MetaGem_BottomFeeder" xml:space="preserve">
+    <value>Кормилец духов</value>
+  </data>
   <data name="MetaGem_BottomHeavy" xml:space="preserve">
     <value>Последний залп</value>
   </data>
@@ -894,6 +918,9 @@
   </data>
   <data name="MetaGem_SequencedShot" xml:space="preserve">
     <value>Серия выстрелов</value>
+  </data>
+  <data name="MetaGem_ShieldBreaker" xml:space="preserve">
+    <value>Защитный выпад</value>
   </data>
   <data name="MetaGem_Shocker" xml:space="preserve">
     <value>Электрошок</value>
@@ -1119,6 +1146,9 @@
   </data>
   <data name="ProvingGrounds" xml:space="preserve">
     <value>Истинный талант</value>
+  </data>
+  <data name="Quests" xml:space="preserve">
+    <value>Задание</value>
   </data>
   <data name="Quest_Global_TheHunterDream_Template01" xml:space="preserve">
     <value>Дворец блаженства</value>
@@ -1906,6 +1936,9 @@
   <data name="Ritualist" xml:space="preserve">
     <value>Мастер обрядов</value>
   </data>
+  <data name="Root" xml:space="preserve">
+    <value>Корень</value>
+  </data>
   <data name="RootCultist" xml:space="preserve">
     <value>Легион</value>
   </data>
@@ -1950,6 +1983,9 @@
   </data>
   <data name="StoreRoom" xml:space="preserve">
     <value>Потомство</value>
+  </data>
+  <data name="Story" xml:space="preserve">
+    <value>История</value>
   </data>
   <data name="Summoner" xml:space="preserve">
     <value>Призыватель</value>
@@ -2573,7 +2609,7 @@
     <value>{Amulet_KuriKuriCharm}</value>
   </data>
   <data name="Amulets" xml:space="preserve">
-    <value>Амулеты</value>
+    <value>Амулет</value>
   </data>
   <data name="Ring_BloodStamp" xml:space="preserve">
     <value>{Ring_WaxSealedRing}</value>
@@ -2582,7 +2618,7 @@
     <value>{Ring_LithicSignet}</value>
   </data>
   <data name="Rings" xml:space="preserve">
-    <value>Кольца</value>
+    <value>Кольцо</value>
   </data>
   <data name="WorldBoss" xml:space="preserve">
     <value>Мировой босс</value>
