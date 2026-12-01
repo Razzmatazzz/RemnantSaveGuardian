@@ -123,7 +123,7 @@
   <data name="AboveBelow" xml:space="preserve">
     <value>집행자</value>
   </data>
-  <data name="Abyssal Rift" xml:space="preserve">
+  <data name="AbyssalRift" xml:space="preserve">
     <value>심해의 균열</value>
   </data>
   <data name="AgronomySector" xml:space="preserve">
@@ -131,9 +131,6 @@
   </data>
   <data name="Alchemist" xml:space="preserve">
     <value>연금술사</value>
-  </data>
-  <data name="Alepsis-Taura" xml:space="preserve">
-    <value>알렙시스-타우라</value>
   </data>
   <data name="AlepsisTaura" xml:space="preserve">
     <value>알렙시스-타우라</value>
@@ -432,6 +429,9 @@
   <data name="Amulet_ZeroHour" xml:space="preserve">
     <value>제로 아워</value>
   </data>
+  <data name="AncientCanopy" xml:space="preserve">
+    <value>고대 캐노피</value>
+  </data>
   <data name="Archon" xml:space="preserve">
     <value>집정관</value>
   </data>
@@ -487,7 +487,7 @@
     <value>하체</value>
   </data>
   <data name="Armor_Leto2" xml:space="preserve">
-    <value>레토 마크 II</value>
+    <value>레토 마크 II 갑옷</value>
   </data>
   <data name="Armor_LodestoneCrown" xml:space="preserve">
     <value>자철석 왕관</value>
@@ -502,7 +502,7 @@
     <value>탐험가의 투구</value>
   </data>
   <data name="Armor_Radiant" xml:space="preserve">
-    <value>찬란한</value>
+    <value>찬란한 갑옷 세트</value>
   </data>
   <data name="Armor_RedPrince" xml:space="preserve">
     <value>붉은 왕자의 왕관</value>
@@ -523,7 +523,7 @@
     <value>진정한 진홍색 왕관</value>
   </data>
   <data name="Armor_Void" xml:space="preserve">
-    <value>공허</value>
+    <value>공허 갑옷 세트</value>
   </data>
   <data name="Armor_Warden" xml:space="preserve">
     <value>관리인</value>
@@ -537,11 +537,11 @@
   <data name="AshenWasteland" xml:space="preserve">
     <value>잿빛 황무지</value>
   </data>
-  <data name="Astropath's Respite" xml:space="preserve">
+  <data name="AstropathsRespite" xml:space="preserve">
     <value>아스트로패스의 유예</value>
   </data>
   <data name="Asylum" xml:space="preserve">
-    <value>머로우 요양원</value>
+    <value>정신병원</value>
   </data>
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>내릴톱</value>
@@ -549,25 +549,28 @@
   <data name="AsylumStory" xml:space="preserve">
     <value>정신병원</value>
   </data>
+  <data name="AthenaeumWek" xml:space="preserve">
+    <value>아테나움 웨크</value>
+  </data>
   <data name="BairnsCrossing" xml:space="preserve">
     <value>베이른의 교차점</value>
   </data>
   <data name="Base" xml:space="preserve">
     <value>지구</value>
   </data>
-  <data name="Beatific Gallery" xml:space="preserve">
+  <data name="BeatificGallery" xml:space="preserve">
     <value>지복의 화랑</value>
   </data>
   <data name="BeatificPalace" xml:space="preserve">
     <value>지복의 궁전</value>
   </data>
-  <data name="Beatific Palace" xml:space="preserve">
-    <value>지복의 궁전</value>
+  <data name="BicentennialMan" xml:space="preserve">
+    <value>프로토타입</value>
   </data>
   <data name="BlackAndWhite" xml:space="preserve">
     <value>불꽃</value>
   </data>
-  <data name="Blackened Citadel" xml:space="preserve">
+  <data name="BlackenedCitadel" xml:space="preserve">
     <value>그을린 요새</value>
   </data>
   <data name="BlackHole" xml:space="preserve">
@@ -579,6 +582,9 @@
   <data name="BloodMoon" xml:space="preserve">
     <value>혈월 제단</value>
   </data>
+  <data name="BloodmoonAltar" xml:space="preserve">
+    <value>혈월 제단</value>
+  </data>
   <data name="BoneHarvesterLair" xml:space="preserve">
     <value>Monster in the Drain</value>
   </data>
@@ -588,16 +594,13 @@
   <data name="Brabus" xml:space="preserve">
     <value>브라버스</value>
   </data>
-  <data name="Briella's Reverie" xml:space="preserve">
-    <value>브리엘라의 몽상</value>
-  </data>
-  <data name="Briella's Garden" xml:space="preserve">
-    <value>브리엘라의 정원</value>
-  </data>
   <data name="BriellasGarden" xml:space="preserve">
     <value>브리엘라의 정원</value>
   </data>
-  <data name="Brocwithe Quarter" xml:space="preserve">
+  <data name="BriellasReverie" xml:space="preserve">
+    <value>브리엘라의 몽상</value>
+  </data>
+  <data name="BrocwitheQuarter" xml:space="preserve">
     <value>브록위트 쿼터</value>
   </data>
   <data name="BrokenTomb" xml:space="preserve">
@@ -606,16 +609,13 @@
   <data name="BurningCity" xml:space="preserve">
     <value>천상의 저택</value>
   </data>
-  <data name="Butcher's Quarter" xml:space="preserve">
-    <value>도살업자 구역</value>
-  </data>
   <data name="ButchersQuarter" xml:space="preserve">
     <value>도살업자 구역</value>
   </data>
   <data name="Cass" xml:space="preserve">
     <value>캐스</value>
   </data>
-  <data name="Cathedral of Omens" xml:space="preserve">
+  <data name="CathedralOfOmens" xml:space="preserve">
     <value>전조의 대성당</value>
   </data>
   <data name="CathedralOfSeasons" xml:space="preserve">
@@ -623,6 +623,9 @@
   </data>
   <data name="Challenger" xml:space="preserve">
     <value>도전자</value>
+  </data>
+  <data name="ChamberOfTheFaithless" xml:space="preserve">
+    <value>불신자의 방</value>
   </data>
   <data name="CharnelHouse" xml:space="preserve">
     <value>바게스트 더 바일</value>
@@ -633,20 +636,23 @@
   <data name="CoastAtoner" xml:space="preserve">
     <value>찢겨진 속죄자</value>
   </data>
+  <data name="CoastPig" xml:space="preserve">
+    <value>작은 협곡</value>
+  </data>
+  <data name="ConsecratedThrone" xml:space="preserve">
+    <value>축성된 왕좌</value>
+  </data>
   <data name="CorruptedHarbor" xml:space="preserve">
     <value>타락한 항구</value>
   </data>
   <data name="CottonsKiln" xml:space="preserve">
     <value>Cotton's Kiln</value>
   </data>
-  <data name="Council Chamber" xml:space="preserve">
-    <value>의회실</value>
-  </data>
-  <data name="Council Tribunal" xml:space="preserve">
-    <value>의회실</value>
-  </data>
   <data name="CouncilChamber" xml:space="preserve">
     <value>의회실</value>
+  </data>
+  <data name="CouncilTribunal" xml:space="preserve">
+    <value>의회 재판소</value>
   </data>
   <data name="CrimsonHarvest" xml:space="preserve">
     <value>화형</value>
@@ -657,11 +663,17 @@
   <data name="DarkConduit" xml:space="preserve">
     <value>어두운 통로</value>
   </data>
+  <data name="DerelictLighthouse" xml:space="preserve">
+    <value>버려진 등대</value>
+  </data>
+  <data name="DesertedAtelier" xml:space="preserve">
+    <value>버려진 아틀리에</value>
+  </data>
+  <data name="DetritusFoundry" xml:space="preserve">
+    <value>폐기물 주조 공장</value>
+  </data>
   <data name="DLC3Story" xml:space="preserve">
     <value>어둠의 지평선</value>
-  </data>
-  <data name="Dormant N'Erudian Facility" xml:space="preserve">
-    <value>휴면 네루디언 시설</value>
   </data>
   <data name="DormantNErudianFacility" xml:space="preserve">
     <value>휴면 네루디언 시설</value>
@@ -670,13 +682,19 @@
     <value>불타지 않는 그웬딜</value>
   </data>
   <data name="DranOracle" xml:space="preserve">
-    <value>드란 예언자</value>
+    <value>드란 신탁</value>
+  </data>
+  <data name="DransDream" xml:space="preserve">
+    <value>드란의 꿈</value>
   </data>
   <data name="DranStarter" xml:space="preserve">
     <value>Dran City</value>
   </data>
   <data name="DrzyrReplicator" xml:space="preserve">
     <value>드르지르 복제자</value>
+  </data>
+  <data name="EarthenColiseum" xml:space="preserve">
+    <value>지구 대경기장</value>
   </data>
   <data name="EmpressStory" xml:space="preserve">
     <value>영원의 여제</value>
@@ -689,6 +707,9 @@
   </data>
   <data name="Engrams" xml:space="preserve">
     <value>기억 흔적</value>
+  </data>
+  <data name="EtherealManor" xml:space="preserve">
+    <value>천상의 저택</value>
   </data>
   <data name="Event" xml:space="preserve">
     <value>이벤트</value>
@@ -729,32 +750,38 @@
   <data name="FaeWarriorRing" xml:space="preserve">
     <value>파에 전사 반지</value>
   </data>
-  <data name="Faithless Thicket" xml:space="preserve">
+  <data name="FaithlessThicket" xml:space="preserve">
     <value>불신의 수풀</value>
   </data>
   <data name="Foesaken Quarter" xml:space="preserve">
     <value>버림받은 구역</value>
   </data>
-  <data name="Forgotten Prison" xml:space="preserve">
-    <value>잊힌 감옥</value>
-  </data>
     <data name="ForgottenField" xml:space="preserve">
     <value>잊힌 들판</value>
   </data>
-  <data name="Forgotten Field" xml:space="preserve">
-    <value>잊힌 들판</value>
+  <data name="ForgottenNull" xml:space="preserve">
+    <value>잊힌 허무</value>
   </data>
   <data name="ForgottenPrison" xml:space="preserve">
     <value>잊힌 감옥</value>
   </data>
+  <data name="ForlornCoast" xml:space="preserve">
+    <value>황량한 해안</value>
+  </data>
+  <data name="ForsakenQuarter" xml:space="preserve">
+    <value>버림받은 구역</value>
+  </data>
   <data name="Gems" xml:space="preserve">
     <value>뮤테이터</value>
   </data>
-  <data name="Gilded Chambers" xml:space="preserve">
-    <value>금빛 방</value>
-  </data>
   <data name="GildedChambers" xml:space="preserve">
     <value>금빛 방</value>
+  </data>
+  <data name="GlisteringCloister" xml:space="preserve">
+    <value>반짝이는 수도원</value>
+  </data>
+  <data name="GoddesssRest" xml:space="preserve">
+    <value>여신의 휴식</value>
   </data>
   <data name="GoldenHall_Nimue" xml:space="preserve">
     <value>니므에의 은신처</value>
@@ -764,9 +791,6 @@
   </data>
   <data name="Handler" xml:space="preserve">
     <value>핸들러</value>
-  </data>
-  <data name="Harvester's Reach" xml:space="preserve">
-    <value>수확자의 구역</value>
   </data>
   <data name="HarvestersReach" xml:space="preserve">
     <value>수확자의 구역</value>
@@ -786,11 +810,11 @@
   <data name="ImperialGardens" xml:space="preserve">
     <value>제국 정원</value>
   </data>
-  <data name="Imperial Gardens" xml:space="preserve">
-    <value>제국 정원</value>
-  </data>
   <data name="IndignantFetish" xml:space="preserve">
     <value>분개하는 광신</value>
+  </data>
+  <data name="InfestedAbyss" xml:space="preserve">
+    <value>감염된 심연</value>
   </data>
   <data name="Injectable" xml:space="preserve">
     <value>추가 이벤트</value>
@@ -843,13 +867,7 @@
   <data name="KaeulasRest" xml:space="preserve">
     <value>카에울라의 휴식처</value>
   </data>
-  <data name="Kaeula's Rest" xml:space="preserve">
-    <value>카에울라의 휴식처</value>
-  </data>
   <data name="KoaraKuriNest" xml:space="preserve">
-    <value>코아라 쿠리 둥지</value>
-  </data>
-  <data name="Koara Kuri Nest" xml:space="preserve">
     <value>코아라 쿠리 둥지</value>
   </data>
   <data name="Labyrinth" xml:space="preserve">
@@ -861,14 +879,17 @@
   <data name="LemarkDistrict" xml:space="preserve">
     <value>레마크 구역</value>
   </data>
-  <data name="Lemark District" xml:space="preserve">
-    <value>레마크 구역</value>
-  </data>
   <data name="Library" xml:space="preserve">
     <value>위축</value>
   </data>
   <data name="LivingStone" xml:space="preserve">
     <value>WeepingAngels</value>
+  </data>
+  <data name="LogisticsBridge" xml:space="preserve">
+    <value>물류용 다리</value>
+  </data>
+  <data name="LuminousVale" xml:space="preserve">
+    <value>발광의 계곡</value>
   </data>
   <data name="LurkerVents" xml:space="preserve">
     <value>W.D. 109</value>
@@ -876,14 +897,11 @@
   <data name="Main" xml:space="preserve">
     <value>지구</value>
   </data>
-  <data name="Malefic Palace" xml:space="preserve">
-    <value>사악한 궁전</value>
-  </data>
   <data name="MaleficGallery" xml:space="preserve">
     <value>사악한 화랑</value>
   </data>
-  <data name="Malefic Gallery" xml:space="preserve">
-    <value>사악한 화랑</value>
+  <data name="MaleficPalace" xml:space="preserve">
+    <value>사악한 궁전</value>
   </data>
   <data name="ManyFaces" xml:space="preserve">
     <value>타락자</value>
@@ -1110,14 +1128,17 @@
   <data name="Mod_Witchfire" xml:space="preserve">
     <value>마녀불</value>
   </data>
-  <data name="Morrow Parish" xml:space="preserve">
-    <value>머로우 교구</value>
-  </data>
   <data name="Morrow Sanatorium" xml:space="preserve">
     <value>머로우 요양원</value>
   </data>
+  <data name="MorrowParish" xml:space="preserve">
+    <value>머로우 교구</value>
+  </data>
   <data name="MotherMind" xml:space="preserve">
     <value>마더 마인드</value>
+  </data>
+  <data name="MucidTerrarium" xml:space="preserve">
+    <value>점액성 테라리엄</value>
   </data>
   <data name="Mudtooth" xml:space="preserve">
     <value>머드투스</value>
@@ -1143,9 +1164,6 @@
   <data name="OraclesRefuge" xml:space="preserve">
     <value>계시의 피난처</value>
   </data>
-  <data name="Oracle's Refuge" xml:space="preserve">
-    <value>계시의 피난처</value>
-  </data>
   <data name="OverworldFog" xml:space="preserve">
     <value>외곽 안개</value>
   </data>
@@ -1155,8 +1173,20 @@
   <data name="Palace Courtyard" xml:space="preserve">
     <value>궁전 안뜰</value>
   </data>
+  <data name="PalaceOfTheOneTrueKing" xml:space="preserve">
+    <value>유일하며 진정한 왕의 궁전</value>
+  </data>
+  <data name="PathwayOfTheFallen" xml:space="preserve">
+    <value>망자의 길</value>
+  </data>
   <data name="Phantom" xml:space="preserve">
     <value>아스트로패스</value>
+  </data>
+  <data name="PhantomWasteland" xml:space="preserve">
+    <value>혼령 황무지</value>
+  </data>
+  <data name="ProvingGrounds" xml:space="preserve">
+    <value>특성 시험장</value>
   </data>
   <data name="Relic_Consumable_BloodlessHeart" xml:space="preserve">
     <value>피도 눈물도 없는 심장</value>
@@ -1172,6 +1202,9 @@
   </data>
   <data name="RepairLab" xml:space="preserve">
     <value>수리 연구실</value>
+  </data>
+  <data name="RetreatsHorizon" xml:space="preserve">
+    <value>도피의 수평선</value>
   </data>
   <data name="Ring_BlackSpinel" xml:space="preserve">
     <value>검은 첨정석</value>
@@ -1350,8 +1383,26 @@
   <data name="RootMadness" xml:space="preserve">
     <value>감염된 심연</value>
   </data>
+  <data name="SeekersRest" xml:space="preserve">
+    <value>탐구자의 안식처</value>
+  </data>
   <data name="ShiftingSoldier" xml:space="preserve">
     <value>스톤워든</value>
+  </data>
+  <data name="StagnantManufactory" xml:space="preserve">
+    <value>정체된 공장</value>
+  </data>
+  <data name="Story" xml:space="preserve">
+    <value>스토리</value>
+  </data>
+  <data name="SunkenHaunt" xml:space="preserve">
+    <value>가라앉은 소굴</value>
+  </data>
+  <data name="TheBackrooms" xml:space="preserve">
+    <value>밀실</value>
+  </data>
+  <data name="TheBloodlessThrone" xml:space="preserve">
+    <value>핏줄 없는 왕좌</value>
   </data>
   <data name="TheConvergence" xml:space="preserve">
     <value>융합</value>
@@ -1359,16 +1410,25 @@
   <data name="TheCustodianDLC3" xml:space="preserve">
     <value>관리인</value>
   </data>
+  <data name="TheDarkConduit" xml:space="preserve">
+    <value>어두운 통로</value>
+  </data>
+  <data name="TheEonVault" xml:space="preserve">
+    <value>영겁의 금고</value>
+  </data>
+  <data name="TheForbiddenGrove" xml:space="preserve">
+    <value>금단의 숲</value>
+  </data>
+  <data name="TheForgottenCommune" xml:space="preserve">
+    <value>잊힌 공동체</value>
+  </data>
+  <data name="TheLabyrinth" xml:space="preserve">
+    <value>미궁</value>
+  </data>
   <data name="ThePhantomWasteland" xml:space="preserve">
     <value>혼령 황무지</value>
   </data>
-  <data name="Phantom Wasteland" xml:space="preserve">
-    <value>혼령 황무지</value>
-  </data>
   <data name="PostulantsParlor" xml:space="preserve">
-    <value>성직 청원자의 객실</value>
-  </data>
-  <data name="Postulant's Parlor" xml:space="preserve">
     <value>성직 청원자의 객실</value>
   </data>
   <data name="Quests" xml:space="preserve">
@@ -1393,9 +1453,6 @@
     <value>붉은 왕좌</value>
   </data>
   <data name="RavagersLair" xml:space="preserve">
-    <value>약탈자의 굴</value>
-  </data>
-  <data name="Ravager's Lair" xml:space="preserve">
     <value>약탈자의 굴</value>
   </data>
   <data name="RavagerStory" xml:space="preserve">
@@ -1469,9 +1526,6 @@
   </data>
   <data name="RemainsBelow" xml:space="preserve">
     <value>초조한 영혼</value>
-  </data>
-  <data name="Retreat's Horizon" xml:space="preserve">
-    <value>니므에의 은신처</value>
   </data>
   <data name="Rings" xml:space="preserve">
     <value>반지</value>
@@ -1758,9 +1812,6 @@
   <data name="Ring_ReserveBoostingGem" xml:space="preserve">
     <value>예비 부스팅 보석</value>
   </data>
-  <data name="Ring_RingOfAccord" xml:space="preserve">
-    <value>합심의 밴드</value>
-  </data>
   <data name="Ring_RingOfCrisis" xml:space="preserve">
     <value>위기의 반지</value>
   </data>
@@ -1929,9 +1980,6 @@
   <data name="Sarcophagus" xml:space="preserve">
     <value>부패</value>
   </data>
-  <data name="Seeker's Rest" xml:space="preserve">
-    <value>탐구자의 안식처</value>
-  </data>
   <data name="SentinelsKeep" xml:space="preserve">
     <value>센티넬의 요새</value>
   </data>
@@ -1952,9 +2000,6 @@
   </data>
   <data name="SilverGold" xml:space="preserve">
     <value>조각상</value>
-  </data>
-  <data name="Spectrum Nexus" xml:space="preserve">
-    <value>스펙트럼 넥서스</value>
   </data>
   <data name="SpectrumNexus" xml:space="preserve">
     <value>스펙트럼 넥서스</value>
@@ -1977,74 +2022,20 @@
   <data name="TerminusStation" xml:space="preserve">
     <value>종착역</value>
   </data>
-  <data name="Terminus Station" xml:space="preserve">
-    <value>종착역</value>
-  </data>
-  <data name="The Chimney" xml:space="preserve">
-    <value>굴뚝</value>
-  </data>
   <data name="TheChimney" xml:space="preserve">
     <value>굴뚝</value>
-  </data>
-  <data name="The Dark Conduit" xml:space="preserve">
-    <value>암흑 전달자</value>
-  </data>
-  <data name="The Eon Vault" xml:space="preserve">
-    <value>영겁의 금고</value>
   </data>
   <data name="TheFarWoods" xml:space="preserve">
     <value>머나먼 숲</value>
   </data>
-  <data name="The Far Woods" xml:space="preserve">
-    <value>머나먼 숲</value>
-  </data>
-  <data name="The Forbidden Grove" xml:space="preserve">
-    <value>금단의 숲</value>
-  </data>
-  <data name="The Great Bole" xml:space="preserve">
-    <value>위대한 줄기</value>
-  </data>
-  <data name="The Great Hall" xml:space="preserve">
-    <value>대회당</value>
-  </data>
-  <data name="The Great Sewers" xml:space="preserve">
-    <value>거대한 하수도</value>
-  </data>
-  <data name="The Hatchery" xml:space="preserve">
-    <value>부화장</value>
-  </data>
-  <data name="The Lament" xml:space="preserve">
-    <value>애도의 장소</value>
-  </data>
   <data name="The Lost Temple" xml:space="preserve">
     <value>잃어버린 사원</value>
-  </data>
-  <data name="The Nameless Nest" xml:space="preserve">
-    <value>이름 없는 둥지</value>
-  </data>
-  <data name="The Putrid Domain" xml:space="preserve">
-    <value>타락의 영역</value>
-  </data>
-  <data name="The Red Throne" xml:space="preserve">
-    <value>붉은 왕좌</value>
-  </data>
-  <data name="The Tormented Asylum" xml:space="preserve">
-    <value>고통스러운 정신병원</value>
-  </data>
-  <data name="The Twisted Chantry" xml:space="preserve">
-    <value>일그러진 예배당</value>
-  </data>
-  <data name="The Withering Weald" xml:space="preserve">
-    <value>시들어가는 삼림지대</value>
   </data>
   <data name="TheAstroPathsRespite" xml:space="preserve">
     <value>아스트로패스의 유예</value>
   </data>
   <data name="TheCustodian" xml:space="preserve">
     <value>관리인</value>
-  </data>
-  <data name="The Dappled Glade" xml:space="preserve">
-    <value>얼룩진 빈터</value>
   </data>
   <data name="TheDappledGlade" xml:space="preserve">
     <value>얼룩진 빈터</value>
@@ -2053,9 +2044,6 @@
     <value>Statis Pod</value>
   </data>
   <data name="TheExpandingGlade" xml:space="preserve">
-    <value>팽창하는 빈터</value>
-  </data>
-  <data name="The Expanding Glade" xml:space="preserve">
     <value>팽창하는 빈터</value>
   </data>
   <data name="TheGreatBole" xml:space="preserve">
@@ -2079,9 +2067,6 @@
   <data name="TheNamelessNest" xml:space="preserve">
     <value>이름 없는 둥지</value>
   </data>
-  <data name="The Phantom Wasteland" xml:space="preserve">
-    <value>혼령 황무지</value>
-  </data>
   <data name="ThePutridDomain" xml:space="preserve">
     <value>타락의 영역</value>
   </data>
@@ -2094,25 +2079,28 @@
   <data name="TheTangle" xml:space="preserve">
     <value>{ImperialGardens}</value>
   </data>
+  <data name="TheTormentedAsylum" xml:space="preserve">
+    <value>고통스러운 정신병원</value>
+  </data>
   <data name="TheTwistedChantry" xml:space="preserve">
     <value>일그러진 예배당</value>
+  </data>
+  <data name="TheWidowsCourt" xml:space="preserve">
+    <value>과부의 궐</value>
+  </data>
+  <data name="TheWitheringWeald" xml:space="preserve">
+    <value>시들어가는 삼림지대</value>
   </data>
   <data name="ThreeMenMorris" xml:space="preserve">
     <value>성직 청원자</value>
   </data>
-  <data name="Threshold of the Unknown" xml:space="preserve">
-    <value>미지의 문턱</value>
-  </data>
   <data name="ThresholdOfTheUnknown" xml:space="preserve">
     <value>미지의 문턱</value>
-  </data>
-  <data name="Tiller's Rest" xml:space="preserve">
-    <value>틸러의 휴식</value>
   </data>
   <data name="TillersRest" xml:space="preserve">
     <value>틸러의 휴식</value>
   </data>
-  <data name="Timeless Horizon" xml:space="preserve">
+  <data name="TimelessHorizon" xml:space="preserve">
     <value>영원한 지평선</value>
   </data>
   <data name="Titan's Reach" xml:space="preserve">
@@ -2126,9 +2114,6 @@
   </data>
   <data name="Tower" xml:space="preserve">
     <value>The Elevator</value>
-  </data>
-  <data name="Tower of the Unseen" xml:space="preserve">
-    <value>보이지 않는 것의 타워</value>
   </data>
   <data name="TowerHeist" xml:space="preserve">
     <value>E.D. 알파</value>
@@ -2271,23 +2256,23 @@
   <data name="Trait_Wayfarer" xml:space="preserve">
     <value>나그네</value>
   </data>
+  <data name="TwilightVale" xml:space="preserve">
+    <value>황혼 계곡</value>
+  </data>
   <data name="Underworld_TheClaw" xml:space="preserve">
     <value>The Claw</value>
   </data>
-  <data name="Vault of the Formless" xml:space="preserve">
-    <value>무형의 금고</value>
-  </data>
   <data name="VaultOfTheFormless" xml:space="preserve">
     <value>무형의 금고</value>
-  </data>
-  <data name="Void Vessel Facility" xml:space="preserve">
-    <value>공허 함선 시설</value>
   </data>
   <data name="VoidVesselFacility" xml:space="preserve">
     <value>공허 함선 시설</value>
   </data>
   <data name="WailingField" xml:space="preserve">
     <value>레미르</value>
+  </data>
+  <data name="WalkOfRemembrance" xml:space="preserve">
+    <value>기억의 오솔길</value>
   </data>
   <data name="Ward13" xml:space="preserve">
     <value>13구역</value>
@@ -2529,9 +2514,6 @@
   <data name="Weapon_WorldsEdge" xml:space="preserve">
     <value>세상의 끝</value>
   </data>
-  <data name="Widow's Court" xml:space="preserve">
-    <value>과부의 궐</value>
-  </data>
   <data name="WindHollow" xml:space="preserve">
     <value>바람 탑</value>
   </data>
@@ -2674,7 +2656,7 @@
     <value>잘린 손</value>
   </data>
   <data name="MetaGem_BottomFeeder" xml:space="preserve">
-    <value>하단 공급기</value>
+    <value>영혼 공급기</value>
   </data>
   <data name="MetaGem_BottomHeavy" xml:space="preserve">
     <value>하부 무게 중심</value>
@@ -2724,38 +2706,11 @@
   <data name="Weapon_CorruptedRunePistol" xml:space="preserve">
     <value>타락한 룬 권총</value>
   </data>
-  <data name="Forlorn Coast" xml:space="preserve">
-    <value>황량한 해안</value>
-  </data>
   <data name="Drowned Wen" xml:space="preserve">
     <value>물에 빠진 웬</value>
   </data>
   <data name="Mournful Promenade" xml:space="preserve">
     <value>비통의 산책로</value>
-  </data>
-  <data name="Palace of the One True King" xml:space="preserve">
-    <value>유일하며 진정한 왕의 궁전</value>
-  </data>
-  <data name="Chamber of the Faithless" xml:space="preserve">
-    <value>불신자의 방</value>
-  </data>
-  <data name="Glistering Cloister" xml:space="preserve">
-    <value>반짝이는 수도원</value>
-  </data>
-  <data name="The Forgotten Commune" xml:space="preserve">
-    <value>잊힌 공동체</value>
-  </data>
-  <data name="Sunken Haunt" xml:space="preserve">
-    <value>가라앉은 소굴</value>
-  </data>
-  <data name="Pathway of the Fallen" xml:space="preserve">
-    <value>망자의 길</value>
-  </data>
-  <data name="Walk of Remembrance" xml:space="preserve">
-    <value>망자의 길</value>
-  </data>
-  <data name="Derelict Lighthouse" xml:space="preserve">
-    <value>버려진 등대</value>
   </data>
   <data name="OneTrueKing" xml:space="preserve">
     <value>유일하며 진정한 왕</value>
@@ -2943,12 +2898,6 @@
   <data name="RedPrince" xml:space="preserve">
     <value>붉은 왕자</value>
   </data>
-  <data name="Consecrated Throne" xml:space="preserve">
-    <value>축성된 왕좌</value>
-  </data>
-  <data name="Forgotten Null" xml:space="preserve">
-    <value>잊힌 허무</value>
-  </data>
   <data name="HiddenChamber" xml:space="preserve">
     <value>Hidden Chamber</value>
   </data>
@@ -2981,9 +2930,6 @@
   </data>
   <data name="Quest_Item_DLC_DreamLevel" xml:space="preserve">
     <value>드란의 꿈</value>
-  </data>
-  <data name="Quest_Story_OTK" xml:space="preserve">
-    <value>로솜: 황량한 해안</value>
   </data>
   <data name="Item_Material_Engram_Ritualist" xml:space="preserve">
     <value>의식술사</value>

@@ -64,6 +64,9 @@
   <data name="AboveBelow" xml:space="preserve">
     <value>執行人</value>
   </data>
+  <data name="AbyssalRift" xml:space="preserve">
+    <value>深層の割れ目</value>
+  </data>
   <data name="AgronomySector" xml:space="preserve">
     <value>作物学セクター</value>
   </data>
@@ -72,6 +75,9 @@
   </data>
   <data name="AlepsisTaura" xml:space="preserve">
     <value>アレプシス-タウラ</value>
+  </data>
+  <data name="Amulets" xml:space="preserve">
+    <value>アミュレット</value>
   </data>
   <data name="Amulet_AbrasiveWhetstone" xml:space="preserve">
     <value>砥石</value>
@@ -382,6 +388,9 @@
   <data name="Amulet_ZeroHour" xml:space="preserve">
     <value>ゼロアワー</value>
   </data>
+  <data name="AncientCanopy" xml:space="preserve">
+    <value>古代の天蓋</value>
+  </data>
   <data name="Archon" xml:space="preserve">
     <value>アルコーン</value>
   </data>
@@ -424,6 +433,9 @@
   <data name="Armor_Legs" xml:space="preserve">
     <value>脚部</value>
   </data>
+  <data name="Armor_Leto2" xml:space="preserve">
+    <value>レト・マークIIアーマー</value>
+  </data>
   <data name="Armor_LodestoneCrown" xml:space="preserve">
     <value>天然磁石の王冠</value>
   </data>
@@ -435,6 +447,9 @@
   </data>
   <data name="Armor_PilotsHelm" xml:space="preserve">
     <value>航海長の兜</value>
+  </data>
+  <data name="Armor_Radiant" xml:space="preserve">
+    <value>煌めくアーマーセット</value>
   </data>
   <data name="Armor_RedPrince" xml:space="preserve">
     <value>赤の王子の王冠</value>
@@ -448,6 +463,9 @@
   <data name="Armor_TrueCrimsonCrown" xml:space="preserve">
     <value>真紅の王冠</value>
   </data>
+  <data name="Armor_Void" xml:space="preserve">
+    <value>虚無のアーマーセット</value>
+  </data>
   <data name="Armor_Warden" xml:space="preserve">
     <value>看守</value>
   </data>
@@ -457,11 +475,20 @@
   <data name="AshenWasteland" xml:space="preserve">
     <value>灰の荒れ地</value>
   </data>
+  <data name="AstropathsRespite" xml:space="preserve">
+    <value>アストロパスの休息</value>
+  </data>
+  <data name="Asylum" xml:space="preserve">
+    <value>保護施設</value>
+  </data>
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>縦びきのこ</value>
   </data>
   <data name="AsylumStory" xml:space="preserve">
     <value>保護施設</value>
+  </data>
+  <data name="AthenaeumWek" xml:space="preserve">
+    <value>アテナエウム・ウェック</value>
   </data>
   <data name="BairnsCrossing" xml:space="preserve">
     <value>バイルンの十字路</value>
@@ -469,8 +496,17 @@
   <data name="Base" xml:space="preserve">
     <value>地球</value>
   </data>
+  <data name="BeatificGallery" xml:space="preserve">
+    <value>至福のギャラリー</value>
+  </data>
   <data name="BeatificPalace" xml:space="preserve">
     <value>至福の宮殿</value>
+  </data>
+  <data name="BicentennialMan" xml:space="preserve">
+    <value>プロトタイプ</value>
+  </data>
+  <data name="BlackenedCitadel" xml:space="preserve">
+    <value>黒ずんだ城塞</value>
   </data>
   <data name="BloatKing" xml:space="preserve">
     <value>ブロートキング</value>
@@ -478,11 +514,20 @@
   <data name="BloodMoon" xml:space="preserve">
     <value>ブラッドムーンの祭壇</value>
   </data>
+  <data name="BloodmoonAltar" xml:space="preserve">
+    <value>ブラッドムーンの祭壇</value>
+  </data>
   <data name="Brabus" xml:space="preserve">
     <value>ブラバス</value>
   </data>
   <data name="BriellasGarden" xml:space="preserve">
     <value>ブリエラの庭</value>
+  </data>
+  <data name="BriellasReverie" xml:space="preserve">
+    <value>ブリエラの回想録</value>
+  </data>
+  <data name="BrocwitheQuarter" xml:space="preserve">
+    <value>ブロクウィッチの住居</value>
   </data>
   <data name="BurningCity" xml:space="preserve">
     <value>幽体の荘園</value>
@@ -496,17 +541,29 @@
   <data name="Cass" xml:space="preserve">
     <value>キャス</value>
   </data>
+  <data name="CathedralOfOmens" xml:space="preserve">
+    <value>予兆の大聖堂</value>
+  </data>
   <data name="CathedralOfSeasons" xml:space="preserve">
     <value>予兆の大聖堂</value>
   </data>
   <data name="Challenger" xml:space="preserve">
     <value>チャレンジャー</value>
   </data>
+  <data name="ChamberOfTheFaithless" xml:space="preserve">
+    <value>不実の部屋</value>
+  </data>
   <data name="CharnelHouse" xml:space="preserve">
     <value>俗悪のバーゲスト</value>
   </data>
   <data name="CoastAtoner" xml:space="preserve">
     <value>切り刻まれた贖罪人</value>
+  </data>
+  <data name="CoastPig" xml:space="preserve">
+    <value>小さな峡谷</value>
+  </data>
+  <data name="ConsecratedThrone" xml:space="preserve">
+    <value>清められた玉座</value>
   </data>
   <data name="CorruptedHarbor" xml:space="preserve">
     <value>腐敗した港</value>
@@ -517,11 +574,23 @@
   <data name="CouncilChamber" xml:space="preserve">
     <value>評議会室</value>
   </data>
+  <data name="CouncilTribunal" xml:space="preserve">
+    <value>評議会の法廷</value>
+  </data>
   <data name="CustodianEye" xml:space="preserve">
     <value>カストディアンの眼</value>
   </data>
   <data name="DarkConduit" xml:space="preserve">
     <value>闇の導管</value>
+  </data>
+  <data name="DerelictLighthouse" xml:space="preserve">
+    <value>放棄された灯台</value>
+  </data>
+  <data name="DesertedAtelier" xml:space="preserve">
+    <value>荒廃したアトリエ</value>
+  </data>
+  <data name="DetritusFoundry" xml:space="preserve">
+    <value>デトリタス鋳造所</value>
   </data>
   <data name="DLC2Story" xml:space="preserve">
     <value>忘れ去られた王国</value>
@@ -535,11 +604,20 @@
   <data name="DranGrenadier" xml:space="preserve">
     <value>グウェンディル : 燃えぬ者</value>
   </data>
+  <data name="DranOracle" xml:space="preserve">
+    <value>ドランの予言者</value>
+  </data>
+  <data name="DransDream" xml:space="preserve">
+    <value>ドランの夢</value>
+  </data>
   <data name="DrzyrReplicator" xml:space="preserve">
     <value>ドラジールのレプリケーター</value>
   </data>
   <data name="Dwell" xml:space="preserve">
     <value>ドゥエル</value>
+  </data>
+  <data name="EarthenColiseum" xml:space="preserve">
+    <value>土のコロシアム</value>
   </data>
   <data name="EndairasEnd" xml:space="preserve">
     <value>エンダイラの果て</value>
@@ -549,6 +627,9 @@
   </data>
   <data name="Engrams" xml:space="preserve">
     <value>エングラム</value>
+  </data>
+  <data name="EtherealManor" xml:space="preserve">
+    <value>幽体の荘園</value>
   </data>
   <data name="Explorer" xml:space="preserve">
     <value>探検家</value>
@@ -571,20 +652,38 @@
   <data name="FaeWarriorRing" xml:space="preserve">
     <value>フェー・ウォリアーの指輪</value>
   </data>
+  <data name="FaithlessThicket" xml:space="preserve">
+    <value>不実なやぶ</value>
+  </data>
   <data name="Flautist" xml:space="preserve">
     <value>ルートの中核</value>
   </data>
   <data name="ForgottenField" xml:space="preserve">
     <value>忘れ去られた原野</value>
   </data>
+  <data name="ForgottenNull" xml:space="preserve">
+    <value>忘れ去られた無</value>
+  </data>
   <data name="ForgottenPrison" xml:space="preserve">
     <value>忘れられた監獄</value>
+  </data>
+  <data name="ForlornCoast" xml:space="preserve">
+    <value>さびれた海岸</value>
+  </data>
+  <data name="ForsakenQuarter" xml:space="preserve">
+    <value>見捨てられた領域</value>
   </data>
   <data name="Gems" xml:space="preserve">
     <value>変異誘発物</value>
   </data>
   <data name="GildedChambers" xml:space="preserve">
     <value>金色の部屋</value>
+  </data>
+  <data name="GlisteringCloister" xml:space="preserve">
+    <value>煌めく回廊</value>
+  </data>
+  <data name="GoddesssRest" xml:space="preserve">
+    <value>女神の休息</value>
   </data>
   <data name="GoldenHall_Nimue" xml:space="preserve">
     <value>ニムエの隠れ家</value>
@@ -613,8 +712,14 @@
   <data name="IndignantFetish" xml:space="preserve">
     <value>憤慨の呪物</value>
   </data>
+  <data name="InfestedAbyss" xml:space="preserve">
+    <value>群棲する深淵</value>
+  </data>
   <data name="Invader" xml:space="preserve">
     <value>侵入者</value>
+  </data>
+  <data name="Ironborough" xml:space="preserve">
+    <value>鉄の自治</value>
   </data>
   <data name="Item_HiddenContainer_Material_Engram_Alchemist" xml:space="preserve">
     <value>錬金術師</value>
@@ -667,11 +772,20 @@
   <data name="Lighthouse" xml:space="preserve">
     <value>放棄された灯台</value>
   </data>
+  <data name="LogisticsBridge" xml:space="preserve">
+    <value>輸送用の橋</value>
+  </data>
+  <data name="LuminousVale" xml:space="preserve">
+    <value>発光する谷</value>
+  </data>
   <data name="Main" xml:space="preserve">
     <value>地球</value>
   </data>
   <data name="MaleficGallery" xml:space="preserve">
     <value>不吉なギャラリー</value>
+  </data>
+  <data name="MaleficPalace" xml:space="preserve">
+    <value>不吉な宮殿</value>
   </data>
   <data name="ManyFaces" xml:space="preserve">
     <value>破壊者</value>
@@ -693,6 +807,9 @@
   </data>
   <data name="MetaGem_BattleMage" xml:space="preserve">
     <value>戦闘魔導士</value>
+  </data>
+  <data name="MetaGem_BottomFeeder" xml:space="preserve">
+    <value>魂の与え手</value>
   </data>
   <data name="MetaGem_BottomHeavy" xml:space="preserve">
     <value>ボトムヘビー</value>
@@ -810,6 +927,9 @@
   </data>
   <data name="MetaGem_SequencedShot" xml:space="preserve">
     <value>シーケンスショット</value>
+  </data>
+  <data name="MetaGem_ShieldBreaker" xml:space="preserve">
+    <value>シールドストライク</value>
   </data>
   <data name="MetaGem_Shocker" xml:space="preserve">
     <value>ショッカー</value>
@@ -988,8 +1108,14 @@
   <data name="Mod_Witchfire" xml:space="preserve">
     <value>篝火</value>
   </data>
+  <data name="MorrowParish" xml:space="preserve">
+    <value>モロー・パリッシュ</value>
+  </data>
   <data name="MotherMind" xml:space="preserve">
     <value>マザーマインド</value>
+  </data>
+  <data name="MucidTerrarium" xml:space="preserve">
+    <value>菌類テラリウム</value>
   </data>
   <data name="Mudtooth" xml:space="preserve">
     <value>マッドトゥース</value>
@@ -1012,11 +1138,26 @@
   <data name="OraclesRefuge" xml:space="preserve">
     <value>オラクルの避難</value>
   </data>
+  <data name="PalaceOfTheOneTrueKing" xml:space="preserve">
+    <value>真なる唯一の王の宮殿</value>
+  </data>
+  <data name="PathwayOfTheFallen" xml:space="preserve">
+    <value>堕ちた者の道</value>
+  </data>
   <data name="Phantom" xml:space="preserve">
     <value>アストロパス</value>
   </data>
+  <data name="PhantomWasteland" xml:space="preserve">
+    <value>幻像の荒れ地</value>
+  </data>
   <data name="PostulantsParlor" xml:space="preserve">
     <value>聖職志願者の間</value>
+  </data>
+  <data name="ProvingGrounds" xml:space="preserve">
+    <value>性能試験場</value>
+  </data>
+  <data name="Quests" xml:space="preserve">
+    <value>クエスト</value>
   </data>
   <data name="Quest_Global_TheHunterDream_Template01" xml:space="preserve">
     <value>至福の宮殿</value>
@@ -1128,6 +1269,12 @@
   </data>
   <data name="RepairLab" xml:space="preserve">
     <value>修理ラボ</value>
+  </data>
+  <data name="RetreatsHorizon" xml:space="preserve">
+    <value>隠れ家の地平線</value>
+  </data>
+  <data name="Rings" xml:space="preserve">
+    <value>指輪</value>
   </data>
   <data name="Ring_AcidStone" xml:space="preserve">
     <value>酸の石</value>
@@ -1804,6 +1951,9 @@
   <data name="Ritualist" xml:space="preserve">
     <value>儀式師</value>
   </data>
+  <data name="Root" xml:space="preserve">
+    <value>ルート</value>
+  </data>
   <data name="RootCultist" xml:space="preserve">
     <value>レギオン</value>
   </data>
@@ -1825,6 +1975,9 @@
   <data name="Sarcophagus" xml:space="preserve">
     <value>腐食</value>
   </data>
+  <data name="SeekersRest" xml:space="preserve">
+    <value>シーカーの休息</value>
+  </data>
   <data name="SentinelsKeep" xml:space="preserve">
     <value>歩哨の陣営</value>
   </data>
@@ -1840,11 +1993,20 @@
   <data name="SpectrumNexus" xml:space="preserve">
     <value>残像の中核</value>
   </data>
+  <data name="StagnantManufactory" xml:space="preserve">
+    <value>停滞した工場</value>
+  </data>
   <data name="StoreRoom" xml:space="preserve">
     <value>ザ・プロジェニー</value>
   </data>
+  <data name="Story" xml:space="preserve">
+    <value>ストーリー</value>
+  </data>
   <data name="Summoner" xml:space="preserve">
     <value>召喚士</value>
+  </data>
+  <data name="SunkenHaunt" xml:space="preserve">
+    <value>沈んだ幽霊</value>
   </data>
   <data name="TalRatha" xml:space="preserve">
     <value>タルラータ</value>
@@ -1854,6 +2016,12 @@
   </data>
   <data name="TheAstroPathsRespite" xml:space="preserve">
     <value>アストロパスの休息</value>
+  </data>
+  <data name="TheBackrooms" xml:space="preserve">
+    <value>バックルーム</value>
+  </data>
+  <data name="TheBloodlessThrone" xml:space="preserve">
+    <value>無血の玉座</value>
   </data>
   <data name="TheChimney" xml:space="preserve">
     <value>煙突</value>
@@ -1870,11 +2038,23 @@
   <data name="TheDappledGlade" xml:space="preserve">
     <value>まだらな空き地</value>
   </data>
+  <data name="TheDarkConduit" xml:space="preserve">
+    <value>闇の導管</value>
+  </data>
+  <data name="TheEonVault" xml:space="preserve">
+    <value>永遠の金庫</value>
+  </data>
   <data name="TheExpandingGlade" xml:space="preserve">
     <value>拡大する空き地</value>
   </data>
   <data name="TheFarWoods" xml:space="preserve">
     <value>はるかな森</value>
+  </data>
+  <data name="TheForbiddenGrove" xml:space="preserve">
+    <value>禁断の木立</value>
+  </data>
+  <data name="TheForgottenCommune" xml:space="preserve">
+    <value>忘れ去られた集団</value>
   </data>
   <data name="TheGreatBole" xml:space="preserve">
     <value>偉大なる幹</value>
@@ -1890,6 +2070,9 @@
   </data>
   <data name="TheHunter" xml:space="preserve">
     <value>ハントレス</value>
+  </data>
+  <data name="TheLabyrinth" xml:space="preserve">
+    <value>ラビリンス</value>
   </data>
   <data name="TheLament" xml:space="preserve">
     <value>哀悼</value>
@@ -1909,14 +2092,26 @@
   <data name="TheRedThrone" xml:space="preserve">
     <value>赤い玉座</value>
   </data>
+  <data name="TheTormentedAsylum" xml:space="preserve">
+    <value>苦難に満ちた保護施設</value>
+  </data>
   <data name="TheTwistedChantry" xml:space="preserve">
     <value>ねじれた礼拝堂</value>
+  </data>
+  <data name="TheWidowsCourt" xml:space="preserve">
+    <value>ウィドーの宮廷</value>
+  </data>
+  <data name="TheWitheringWeald" xml:space="preserve">
+    <value>唸る森林地帯</value>
   </data>
   <data name="ThresholdOfTheUnknown" xml:space="preserve">
     <value>未知なる世界の閾値</value>
   </data>
   <data name="TillersRest" xml:space="preserve">
     <value>ティラーの休息</value>
+  </data>
+  <data name="TimelessHorizon" xml:space="preserve">
+    <value>永久の地平線</value>
   </data>
   <data name="TombRaid" xml:space="preserve">
     <value>ガントレット</value>
@@ -2065,11 +2260,17 @@
   <data name="Trait_Wayfarer" xml:space="preserve">
     <value>徒歩旅行者</value>
   </data>
+  <data name="TwilightVale" xml:space="preserve">
+    <value>薄明の谷</value>
+  </data>
   <data name="VaultOfTheFormless" xml:space="preserve">
     <value>無形の金庫</value>
   </data>
   <data name="VoidVesselFacility" xml:space="preserve">
     <value>虚無の器の施設</value>
+  </data>
+  <data name="WalkOfRemembrance" xml:space="preserve">
+    <value>想い出の散歩</value>
   </data>
   <data name="Ward13" xml:space="preserve">
     <value>セクター13</value>

@@ -50,6 +50,8 @@ namespace RemnantSaveGuardian.Saves
         /// <summary>Quest that generated this zone.</summary>
         public int QuestId { get; init; }
         public string? Label { get; init; }
+        /// <summary>The label as saved, with the game's localization key for it.</summary>
+        public TextValue? LabelText { get; init; }
         public string? NameId { get; init; }
         /// <summary>Tileset and tile info assets used to build the zone.</summary>
         public List<string> TilePaths { get; } = new();
@@ -228,6 +230,7 @@ namespace RemnantSaveGuardian.Saves
                 Id = props.GetInt("ID") ?? -1,
                 QuestId = props.GetInt("QuestID") ?? -1,
                 Label = props.GetString("Label"),
+                LabelText = props.GetText("Label"),
                 NameId = props.GetString("NameID"),
             };
             // Tile assets are the loaded package objects referenced by the zone (tileset + tile infos).

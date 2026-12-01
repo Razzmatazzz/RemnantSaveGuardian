@@ -181,7 +181,7 @@ namespace RemnantSaveGuardian
             {
                 foreach (var kvp in worldkvp.Value.AsObject().AsEnumerable())
                 {
-                    subLocations.Add(kvp.Key, kvp.Value.ToString());
+                    subLocations.Add(kvp.Key, LocationKeys.FromName(kvp.Value.ToString()));
                 }
             }
             var injects = json["injectables"].AsObject();
