@@ -848,7 +848,7 @@ namespace RemnantSaveGuardian
                         }
                         else if (worldEvent.RawName == "FaelinFaerlin")
                         {
-                            RemnantWorldEvent faerlin = new RemnantWorldEvent("Faerin", "Faerin", new() { "World_Fae", "Malefic Gallery" }, "Boss");
+                            RemnantWorldEvent faerlin = new RemnantWorldEvent("Faerin", "Faerin", new() { "World_Fae", "MaleficGallery" }, "Boss");
                             faerlin.setMissingItems(character);
                             //zoneEvents["World_Fae"].Add(faerlin);
                             addEventToZones(zoneEvents, faerlin);
@@ -1028,9 +1028,9 @@ namespace RemnantSaveGuardian
                             currentSublocation = GameInfo.SubLocations[eventMatch.EventName];
                         } else if (currentMainLocation == null)
                         {
-                            currentSublocation = area.LocationName;
+                            currentSublocation = GameInfo.LocationKey(area.LocationName);
                         }
-                        if (currentSublocation == "Consecrated Throne"|| currentSublocation == "Forgotten Null")
+                        if (currentSublocation == "ConsecratedThrone"|| currentSublocation == "ForgottenNull")
                         {
                             continue;
                         }
@@ -1058,9 +1058,9 @@ namespace RemnantSaveGuardian
                             if (prevWorld != null)
                                 currentWorld = prevWorld;
 
-                            if (currentSublocation == "Ancient Canopy" || currentSublocation == "Luminous Vale")
+                            if (currentSublocation == "AncientCanopy" || currentSublocation == "LuminousVale")
                                 currentWorld = "World_Jungle";
-                            if (currentSublocation == "Forlorn Coast")
+                            if (currentSublocation == "ForlornCoast")
                                 currentWorld = "World_Fae";
                         }
 
@@ -1169,7 +1169,7 @@ namespace RemnantSaveGuardian
                         }
                         else if (worldEvent.RawName == "FaelinFaerlin")
                         {
-                            RemnantWorldEvent faerlin = new RemnantWorldEvent("Faerin", "Faerin", new() { "World_Fae", "Malefic Gallery" }, "Boss");
+                            RemnantWorldEvent faerlin = new RemnantWorldEvent("Faerin", "Faerin", new() { "World_Fae", "MaleficGallery" }, "Boss");
                             faerlin.setMissingItems(character);
                             if (areaEvents.FindIndex(e => e.RawName == "Faerin") == -1)
                                 areaEvents.Add(faerlin);
@@ -1207,37 +1207,37 @@ namespace RemnantSaveGuardian
                         else if (worldEvent.RawName == "OneTrueKingStory")
                         {
                             // Story-Map
-                            var coast = new RemnantWorldEvent("ForlornCoast", "ForlornCoast", new() { "World_Fae", "Forlorn Coast"}, worldEvent.RawType);
+                            var coast = new RemnantWorldEvent("ForlornCoast", "ForlornCoast", new() { "World_Fae", "ForlornCoast"}, worldEvent.RawType);
                             coast.setMissingItems(character);
                             if (areaEvents.FindIndex(e => e.RawName == "ForlornCoast") == -1)
                                 areaEvents.Add(coast);
                             // Aberrations
                             RemnantWorldEvent abberationGeorge = new RemnantWorldEvent("CoastPig", "World_Fae", "Abberation");
-                            abberationGeorge.Locations.Add("Forlorn Coast");
+                            abberationGeorge.Locations.Add("ForlornCoast");
                             abberationGeorge.setMissingItems(character);
                             if (areaEvents.FindIndex(e => e.RawName == "CoastPig") == -1)
                                 areaEvents.Add(abberationGeorge);
 
                             RemnantWorldEvent preacher = new RemnantWorldEvent("Preacher", "World_Fae", "Event");
-                            preacher.Locations.Add("Forlorn Coast");
+                            preacher.Locations.Add("ForlornCoast");
                             preacher.setMissingItems(character);
                             if (areaEvents.FindIndex(e => e.RawName == "Preacher") == -1)
                                 areaEvents.Add(preacher);
 
                             RemnantWorldEvent abberationAtoner = new RemnantWorldEvent("CoastAtoner", "World_Fae", "Abberation");
-                            abberationAtoner.Locations.Add("Forlorn Coast");
+                            abberationAtoner.Locations.Add("ForlornCoast");
                             abberationAtoner.setMissingItems(character);
                             if (areaEvents.FindIndex(e => e.RawName == "CoastAtoner") == -1)
                                 areaEvents.Add(abberationAtoner);
                             //Merchant
-                            var leywise = new RemnantWorldEvent("Leywise", "Leywise", new() { "World_Fae", "Forlorn Coast" }, "Merchant");
+                            var leywise = new RemnantWorldEvent("Leywise", "Leywise", new() { "World_Fae", "ForlornCoast" }, "Merchant");
                             leywise.setMissingItems(character);
                             if (areaEvents.FindIndex(e => e.RawName == "ForlornCoast") == -1)
                                 areaEvents.Add(leywise);
                         }
                         else if (worldEvent.RawName == "DLC2Story")
                         {
-                            if (currentSublocation == "Ancient Canopy")
+                            if (currentSublocation == "AncientCanopy")
                             {
                                 var upper = new RemnantWorldEvent("AncientCanopy", worldEvent.Locations, worldEvent.RawType);
                                 upper.setMissingItems(character);
@@ -1249,7 +1249,7 @@ namespace RemnantSaveGuardian
                                 if (areaEvents.FindIndex(e => e.RawName == "Rothinderahenwalt") == -1)
                                     areaEvents.Add(walt);
                             }
-                            else if (currentSublocation == "Luminous Vale")
+                            else if (currentSublocation == "LuminousVale")
                             {
                                 var lower = new RemnantWorldEvent("LuminousVale", worldEvent.Locations, worldEvent.RawType);
                                 lower.setMissingItems(character);
@@ -1340,12 +1340,12 @@ namespace RemnantSaveGuardian
                 }
                 if (areaEvents.Any(e => e._name == "EmpressStory"))
                 {
-                    var lastRedThrone = areaEvents.FindLastIndex(e => e.Locations.Contains("The Red Throne"));
-                    RemnantWorldEvent widowsCourt = new RemnantWorldEvent("RedDoeStatue", new List<string>() { currentWorld, "Widow's Court" }, "OverworldPOI");
+                    var lastRedThrone = areaEvents.FindLastIndex(e => e.Locations.Contains("TheRedThrone"));
+                    RemnantWorldEvent widowsCourt = new RemnantWorldEvent("RedDoeStatue", new List<string>() { currentWorld, "WidowsCourt" }, "OverworldPOI");
                     widowsCourt.setMissingItems(character);
                     areaEvents.Insert(lastRedThrone+1, widowsCourt);
 
-                    var matriarch = new RemnantWorldEvent("Amulet_MatriarchsInsignia", new List<string>() { currentWorld, "Widow's Court" }, "Item");
+                    var matriarch = new RemnantWorldEvent("Amulet_MatriarchsInsignia", new List<string>() { currentWorld, "WidowsCourt" }, "Item");
                     matriarch.setMissingItems(character);
                     areaEvents.Insert(lastRedThrone+2, matriarch);
                 }

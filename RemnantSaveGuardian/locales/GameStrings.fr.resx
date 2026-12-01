@@ -448,6 +448,9 @@
   <data name="AshenWasteland" xml:space="preserve">
     <value>Désert cendreux</value>
   </data>
+  <data name="AstropathsRespite" xml:space="preserve">
+    <value>Répit des astropathes</value>
+  </data>
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>Dents-de-Scie</value>
   </data>
@@ -469,8 +472,14 @@
   <data name="BloodMoon" xml:space="preserve">
     <value>Autel de la lune de sang</value>
   </data>
+  <data name="BloodmoonAltar" xml:space="preserve">
+    <value>Autel de la lune de sang</value>
+  </data>
   <data name="BriellasGarden" xml:space="preserve">
     <value>Jardin de Briella</value>
+  </data>
+  <data name="BrocwitheQuarter" xml:space="preserve">
+    <value>Quartier de Brocwithe</value>
   </data>
   <data name="BurningCity" xml:space="preserve">
     <value>Manoir éthéré</value>
@@ -480,6 +489,9 @@
   </data>
   <data name="ButchersQuarter" xml:space="preserve">
     <value>Quartier du boucher</value>
+  </data>
+  <data name="CathedralOfOmens" xml:space="preserve">
+    <value>Cathédrale des présages</value>
   </data>
   <data name="CathedralOfSeasons" xml:space="preserve">
     <value>Cathédrale des présages</value>
@@ -508,6 +520,9 @@
   <data name="DarkConduit" xml:space="preserve">
     <value>Conduit ténébreux</value>
   </data>
+  <data name="DerelictLighthouse" xml:space="preserve">
+    <value>Phare délabré</value>
+  </data>
   <data name="DormantNErudianFacility" xml:space="preserve">
     <value>Usine n'erudienne désactivée</value>
   </data>
@@ -525,6 +540,9 @@
   </data>
   <data name="Engrams" xml:space="preserve">
     <value>Engrammes</value>
+  </data>
+  <data name="EtherealManor" xml:space="preserve">
+    <value>Manoir éthéré</value>
   </data>
   <data name="Explorer" xml:space="preserve">
     <value>Explorateur</value>
@@ -583,8 +601,14 @@
   <data name="IndignantFetish" xml:space="preserve">
     <value>Fétiche indigné</value>
   </data>
+  <data name="InfestedAbyss" xml:space="preserve">
+    <value>Abîme infesté</value>
+  </data>
   <data name="Invader" xml:space="preserve">
     <value>Envahisseur</value>
+  </data>
+  <data name="Ironborough" xml:space="preserve">
+    <value>Ferbourg</value>
   </data>
   <data name="Item_HiddenContainer_Material_Engram_Alchemist" xml:space="preserve">
     <value>Alchimiste</value>
@@ -981,6 +1005,9 @@
   </data>
   <data name="Phantom" xml:space="preserve">
     <value>L'Astropathe</value>
+  </data>
+  <data name="PhantomWasteland" xml:space="preserve">
+    <value>Désert fantomatique</value>
   </data>
   <data name="PostulantsParlor" xml:space="preserve">
     <value>Salon du Postulant</value>
@@ -1828,6 +1855,9 @@
   <data name="TheDappledGlade" xml:space="preserve">
     <value>Clairière tachetée</value>
   </data>
+  <data name="TheDarkConduit" xml:space="preserve">
+    <value>Conduit ténébreux</value>
+  </data>
   <data name="TheExpandingGlade" xml:space="preserve">
     <value>Clairière étendue</value>
   </data>
@@ -1867,8 +1897,14 @@
   <data name="TheRedThrone" xml:space="preserve">
     <value>Trône rouge</value>
   </data>
+  <data name="TheTormentedAsylum" xml:space="preserve">
+    <value>Asile tourmenté</value>
+  </data>
   <data name="TheTwistedChantry" xml:space="preserve">
     <value>Chapelle noueuse</value>
+  </data>
+  <data name="TheWidowsCourt" xml:space="preserve">
+    <value>Cour de la Veuve</value>
   </data>
   <data name="ThresholdOfTheUnknown" xml:space="preserve">
     <value>Seuil de l'inconnu</value>

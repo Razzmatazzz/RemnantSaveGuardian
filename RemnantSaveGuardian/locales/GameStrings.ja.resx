@@ -457,6 +457,9 @@
   <data name="AshenWasteland" xml:space="preserve">
     <value>灰の荒れ地</value>
   </data>
+  <data name="AstropathsRespite" xml:space="preserve">
+    <value>アストロパスの休息</value>
+  </data>
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>縦びきのこ</value>
   </data>
@@ -478,11 +481,17 @@
   <data name="BloodMoon" xml:space="preserve">
     <value>ブラッドムーンの祭壇</value>
   </data>
+  <data name="BloodmoonAltar" xml:space="preserve">
+    <value>ブラッドムーンの祭壇</value>
+  </data>
   <data name="Brabus" xml:space="preserve">
     <value>ブラバス</value>
   </data>
   <data name="BriellasGarden" xml:space="preserve">
     <value>ブリエラの庭</value>
+  </data>
+  <data name="BrocwitheQuarter" xml:space="preserve">
+    <value>ブロクウィッチの住居</value>
   </data>
   <data name="BurningCity" xml:space="preserve">
     <value>幽体の荘園</value>
@@ -495,6 +504,9 @@
   </data>
   <data name="Cass" xml:space="preserve">
     <value>キャス</value>
+  </data>
+  <data name="CathedralOfOmens" xml:space="preserve">
+    <value>予兆の大聖堂</value>
   </data>
   <data name="CathedralOfSeasons" xml:space="preserve">
     <value>予兆の大聖堂</value>
@@ -523,6 +535,9 @@
   <data name="DarkConduit" xml:space="preserve">
     <value>闇の導管</value>
   </data>
+  <data name="DerelictLighthouse" xml:space="preserve">
+    <value>放棄された灯台</value>
+  </data>
   <data name="DLC2Story" xml:space="preserve">
     <value>忘れ去られた王国</value>
   </data>
@@ -549,6 +564,9 @@
   </data>
   <data name="Engrams" xml:space="preserve">
     <value>エングラム</value>
+  </data>
+  <data name="EtherealManor" xml:space="preserve">
+    <value>幽体の荘園</value>
   </data>
   <data name="Explorer" xml:space="preserve">
     <value>探検家</value>
@@ -613,8 +631,14 @@
   <data name="IndignantFetish" xml:space="preserve">
     <value>憤慨の呪物</value>
   </data>
+  <data name="InfestedAbyss" xml:space="preserve">
+    <value>群棲する深淵</value>
+  </data>
   <data name="Invader" xml:space="preserve">
     <value>侵入者</value>
+  </data>
+  <data name="Ironborough" xml:space="preserve">
+    <value>鉄の自治</value>
   </data>
   <data name="Item_HiddenContainer_Material_Engram_Alchemist" xml:space="preserve">
     <value>錬金術師</value>
@@ -1014,6 +1038,9 @@
   </data>
   <data name="Phantom" xml:space="preserve">
     <value>アストロパス</value>
+  </data>
+  <data name="PhantomWasteland" xml:space="preserve">
+    <value>幻像の荒れ地</value>
   </data>
   <data name="PostulantsParlor" xml:space="preserve">
     <value>聖職志願者の間</value>
@@ -1870,6 +1897,9 @@
   <data name="TheDappledGlade" xml:space="preserve">
     <value>まだらな空き地</value>
   </data>
+  <data name="TheDarkConduit" xml:space="preserve">
+    <value>闇の導管</value>
+  </data>
   <data name="TheExpandingGlade" xml:space="preserve">
     <value>拡大する空き地</value>
   </data>
@@ -1909,8 +1939,14 @@
   <data name="TheRedThrone" xml:space="preserve">
     <value>赤い玉座</value>
   </data>
+  <data name="TheTormentedAsylum" xml:space="preserve">
+    <value>苦難に満ちた保護施設</value>
+  </data>
   <data name="TheTwistedChantry" xml:space="preserve">
     <value>ねじれた礼拝堂</value>
+  </data>
+  <data name="TheWidowsCourt" xml:space="preserve">
+    <value>ウィドーの宮廷</value>
   </data>
   <data name="ThresholdOfTheUnknown" xml:space="preserve">
     <value>未知なる世界の閾値</value>

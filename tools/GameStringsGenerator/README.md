@@ -59,9 +59,12 @@ Each run also tidies the files:
   are collapsed into one, keeping a non-empty value. A single translation whose name differs from
   the English key only in case is renamed to match, since it would otherwise never be found.
 
-Keys that aren't in the English file can't be checked this way. Location names, for example, are
-looked up by their English display name (`game.json` `subLocations` values, or names read from the
-save file), so those keys must use the game's own capitalization, e.g. "Tower of the Unseen".
+Keys that aren't in the English file can't be checked this way, so every key a translation uses
+should also be in `GameStrings.resx`. Location names (`game.json` `subLocations` values, or names read
+from the save file) are looked up by a key made from the English name: each word capitalized, with
+spaces and punctuation removed (`GameInfo.LocationKey`), e.g. "Tower of the Unseen" →
+`TowerOfTheUnseen`. When a new location appears, add that key to `GameStrings.resx` with its English
+name and this tool can fill in the translations.
 
 Entries whose English value contains `{placeholders}` are skipped. Entries the game has no text for,
 or that can't be matched (mostly location and event names the app made up), keep their

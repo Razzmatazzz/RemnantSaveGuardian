@@ -436,6 +436,9 @@
   <data name="AshenWasteland" xml:space="preserve">
     <value>Unland der Asche</value>
   </data>
+  <data name="AstropathsRespite" xml:space="preserve">
+    <value>Ruhepause des Astropathen</value>
+  </data>
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>Sägemeister</value>
   </data>
@@ -457,8 +460,14 @@
   <data name="BloodMoon" xml:space="preserve">
     <value>Blutmondaltar</value>
   </data>
+  <data name="BloodmoonAltar" xml:space="preserve">
+    <value>Blutmondaltar</value>
+  </data>
   <data name="BriellasGarden" xml:space="preserve">
     <value>Briellas Garten</value>
+  </data>
+  <data name="BrocwitheQuarter" xml:space="preserve">
+    <value>Armenviertel</value>
   </data>
   <data name="BurningCity" xml:space="preserve">
     <value>Ätherisches Herrenhaus</value>
@@ -468,6 +477,9 @@
   </data>
   <data name="ButchersQuarter" xml:space="preserve">
     <value>Schlächterviertel</value>
+  </data>
+  <data name="CathedralOfOmens" xml:space="preserve">
+    <value>Kathedrale der Omen</value>
   </data>
   <data name="CathedralOfSeasons" xml:space="preserve">
     <value>Kathedrale der Omen</value>
@@ -496,6 +508,9 @@
   <data name="DarkConduit" xml:space="preserve">
     <value>Der Dunkle Kanal</value>
   </data>
+  <data name="DerelictLighthouse" xml:space="preserve">
+    <value>Verfallener Leuchtturm</value>
+  </data>
   <data name="DLC2Story" xml:space="preserve">
     <value>Das vergessene Königreich</value>
   </data>
@@ -519,6 +534,9 @@
   </data>
   <data name="Engrams" xml:space="preserve">
     <value>Engramme</value>
+  </data>
+  <data name="EtherealManor" xml:space="preserve">
+    <value>Ätherisches Herrenhaus</value>
   </data>
   <data name="Explorer" xml:space="preserve">
     <value>Entdecker</value>
@@ -574,8 +592,14 @@
   <data name="IndignantFetish" xml:space="preserve">
     <value>Talisman des Zorns</value>
   </data>
+  <data name="InfestedAbyss" xml:space="preserve">
+    <value>Verseuchter Abgrund</value>
+  </data>
   <data name="Invader" xml:space="preserve">
     <value>Pirscher</value>
+  </data>
+  <data name="Ironborough" xml:space="preserve">
+    <value>Eisenbezirk</value>
   </data>
   <data name="Item_HiddenContainer_Material_Engram_Challenger" xml:space="preserve">
     <value>Draufgänger</value>
@@ -942,6 +966,9 @@
   </data>
   <data name="Phantom" xml:space="preserve">
     <value>Der Astropath</value>
+  </data>
+  <data name="PhantomWasteland" xml:space="preserve">
+    <value>Phantom des Ödlands</value>
   </data>
   <data name="PostulantsParlor" xml:space="preserve">
     <value>Salon des Postulanten</value>
@@ -1783,6 +1810,9 @@
   <data name="TheDappledGlade" xml:space="preserve">
     <value>Fleckige Lichtung</value>
   </data>
+  <data name="TheDarkConduit" xml:space="preserve">
+    <value>Der Dunkle Kanal</value>
+  </data>
   <data name="TheExpandingGlade" xml:space="preserve">
     <value>Die expandierende Lichtung</value>
   </data>
@@ -1822,8 +1852,14 @@
   <data name="TheRedThrone" xml:space="preserve">
     <value>Der rote Thron</value>
   </data>
+  <data name="TheTormentedAsylum" xml:space="preserve">
+    <value>Die Gepeinigte Irrenanstalt</value>
+  </data>
   <data name="TheTwistedChantry" xml:space="preserve">
     <value>Die verdrehte Kantonei</value>
+  </data>
+  <data name="TheWidowsCourt" xml:space="preserve">
+    <value>Der Witwenhof</value>
   </data>
   <data name="ThresholdOfTheUnknown" xml:space="preserve">
     <value>Grenzbereich des Unbekannten</value>

@@ -451,6 +451,9 @@
   <data name="AshenWasteland" xml:space="preserve">
     <value>Пепельные пустоши</value>
   </data>
+  <data name="AstropathsRespite" xml:space="preserve">
+    <value>Убежище астропата</value>
+  </data>
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>Пила</value>
   </data>
@@ -472,11 +475,17 @@
   <data name="BloodMoon" xml:space="preserve">
     <value>Алтарь Кровавой Луны</value>
   </data>
+  <data name="BloodmoonAltar" xml:space="preserve">
+    <value>Алтарь Кровавой Луны</value>
+  </data>
   <data name="Brabus" xml:space="preserve">
     <value>Брабус</value>
   </data>
   <data name="BriellasGarden" xml:space="preserve">
     <value>Сад Бриэллы</value>
+  </data>
+  <data name="BrocwitheQuarter" xml:space="preserve">
+    <value>Квартал Броквит</value>
   </data>
   <data name="BurningCity" xml:space="preserve">
     <value>Потусторонний особняк</value>
@@ -489,6 +498,9 @@
   </data>
   <data name="Cass" xml:space="preserve">
     <value>Кэсс</value>
+  </data>
+  <data name="CathedralOfOmens" xml:space="preserve">
+    <value>Собор предзнаменований</value>
   </data>
   <data name="CathedralOfSeasons" xml:space="preserve">
     <value>Собор предзнаменований</value>
@@ -517,6 +529,9 @@
   <data name="DarkConduit" xml:space="preserve">
     <value>Тёмный проводник</value>
   </data>
+  <data name="DerelictLighthouse" xml:space="preserve">
+    <value>Старинный маяк</value>
+  </data>
   <data name="DLC2Story" xml:space="preserve">
     <value>Забытое Королевство</value>
   </data>
@@ -543,6 +558,9 @@
   </data>
   <data name="Engrams" xml:space="preserve">
     <value>Энграммы</value>
+  </data>
+  <data name="EtherealManor" xml:space="preserve">
+    <value>Потусторонний особняк</value>
   </data>
   <data name="Explorer" xml:space="preserve">
     <value>Исследователь</value>
@@ -607,8 +625,14 @@
   <data name="IndignantFetish" xml:space="preserve">
     <value>Возмутительный идол</value>
   </data>
+  <data name="InfestedAbyss" xml:space="preserve">
+    <value>Заражённая бездна</value>
+  </data>
   <data name="Invader" xml:space="preserve">
     <value>Захватчик</value>
+  </data>
+  <data name="Ironborough" xml:space="preserve">
+    <value>Айронборо</value>
   </data>
   <data name="Item_HiddenContainer_Material_Engram_Alchemist" xml:space="preserve">
     <value>Алхимик</value>
@@ -1008,6 +1032,9 @@
   </data>
   <data name="Phantom" xml:space="preserve">
     <value>Астропат</value>
+  </data>
+  <data name="PhantomWasteland" xml:space="preserve">
+    <value>Фантомная пустошь</value>
   </data>
   <data name="PostulantsParlor" xml:space="preserve">
     <value>Зал Послушника</value>
@@ -1861,6 +1888,9 @@
   <data name="TheDappledGlade" xml:space="preserve">
     <value>Пестрая поляна</value>
   </data>
+  <data name="TheDarkConduit" xml:space="preserve">
+    <value>Тёмный проводник</value>
+  </data>
   <data name="TheExpandingGlade" xml:space="preserve">
     <value>Просторная просека</value>
   </data>
@@ -1900,8 +1930,14 @@
   <data name="TheRedThrone" xml:space="preserve">
     <value>Красный трон</value>
   </data>
+  <data name="TheTormentedAsylum" xml:space="preserve">
+    <value>Лечебница терзаний</value>
+  </data>
   <data name="TheTwistedChantry" xml:space="preserve">
     <value>Искаженная часовня</value>
+  </data>
+  <data name="TheWidowsCourt" xml:space="preserve">
+    <value>Вдовий двор</value>
   </data>
   <data name="ThresholdOfTheUnknown" xml:space="preserve">
     <value>Порог неизвестного</value>

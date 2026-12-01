@@ -448,6 +448,9 @@
   <data name="AshenWasteland" xml:space="preserve">
     <value>Deserto de Cinzas</value>
   </data>
+  <data name="AstropathsRespite" xml:space="preserve">
+    <value>Descanso do Astropata</value>
+  </data>
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>Motosserra</value>
   </data>
@@ -469,8 +472,14 @@
   <data name="BloodMoon" xml:space="preserve">
     <value>Altar da Lua Sangrenta</value>
   </data>
+  <data name="BloodmoonAltar" xml:space="preserve">
+    <value>Altar da Lua Sangrenta</value>
+  </data>
   <data name="BriellasGarden" xml:space="preserve">
     <value>Jardim de Briella</value>
+  </data>
+  <data name="BrocwitheQuarter" xml:space="preserve">
+    <value>Distrito Brocwithe</value>
   </data>
   <data name="BurningCity" xml:space="preserve">
     <value>Mansão Etérea</value>
@@ -480,6 +489,9 @@
   </data>
   <data name="ButchersQuarter" xml:space="preserve">
     <value>Distrito do Açougueiro</value>
+  </data>
+  <data name="CathedralOfOmens" xml:space="preserve">
+    <value>Catedral dos Presságios</value>
   </data>
   <data name="CathedralOfSeasons" xml:space="preserve">
     <value>Catedral dos Presságios</value>
@@ -508,6 +520,9 @@
   <data name="DarkConduit" xml:space="preserve">
     <value>O Canal das Trevas</value>
   </data>
+  <data name="DerelictLighthouse" xml:space="preserve">
+    <value>Farol Abandonado</value>
+  </data>
   <data name="DormantNErudianFacility" xml:space="preserve">
     <value>Instalação N'erudiana Adormecida</value>
   </data>
@@ -525,6 +540,9 @@
   </data>
   <data name="Engrams" xml:space="preserve">
     <value>Engramas</value>
+  </data>
+  <data name="EtherealManor" xml:space="preserve">
+    <value>Mansão Etérea</value>
   </data>
   <data name="Explorer" xml:space="preserve">
     <value>Explorador</value>
@@ -582,6 +600,9 @@
   </data>
   <data name="IndignantFetish" xml:space="preserve">
     <value>Fetiche Indignado</value>
+  </data>
+  <data name="InfestedAbyss" xml:space="preserve">
+    <value>Abismo Infestado</value>
   </data>
   <data name="Invader" xml:space="preserve">
     <value>Errante</value>
@@ -972,6 +993,9 @@
   </data>
   <data name="Phantom" xml:space="preserve">
     <value>O Astropata</value>
+  </data>
+  <data name="PhantomWasteland" xml:space="preserve">
+    <value>Deserto Fantasma</value>
   </data>
   <data name="PostulantsParlor" xml:space="preserve">
     <value>Sala do Postulante</value>
@@ -1816,6 +1840,9 @@
   <data name="TheDappledGlade" xml:space="preserve">
     <value>A Clareira Rajada</value>
   </data>
+  <data name="TheDarkConduit" xml:space="preserve">
+    <value>O Canal das Trevas</value>
+  </data>
   <data name="TheExpandingGlade" xml:space="preserve">
     <value>A Clareira em Expansão</value>
   </data>
@@ -1855,8 +1882,14 @@
   <data name="TheRedThrone" xml:space="preserve">
     <value>O Trono Vermelho</value>
   </data>
+  <data name="TheTormentedAsylum" xml:space="preserve">
+    <value>O Hospício Atormentado</value>
+  </data>
   <data name="TheTwistedChantry" xml:space="preserve">
     <value>A Capela Corrompida</value>
+  </data>
+  <data name="TheWidowsCourt" xml:space="preserve">
+    <value>A Corte da Viúva</value>
   </data>
   <data name="ThresholdOfTheUnknown" xml:space="preserve">
     <value>Limiar do Desconhecido</value>

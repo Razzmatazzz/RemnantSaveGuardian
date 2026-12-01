@@ -125,9 +125,15 @@
     <value>行刑者</value>
     <comment />
   </data>
+	<data name="AbyssalRift" xml:space="preserve">
+    <value>深淵裂隙</value>
+  </data>
 	<data name="Alchemist" xml:space="preserve">
     <value>煉金術師</value>
     <comment />
+  </data>
+	<data name="AlepsisTaura" xml:space="preserve">
+    <value>阿萊普西斯-陶拉</value>
   </data>
 	<data name="AllFatherStory" xml:space="preserve">
     <value>小丑與王宮</value>
@@ -472,6 +478,9 @@
     <value>虛空</value>
     <comment />
   </data>
+	<data name="AstropathsRespite" xml:space="preserve">
+    <value>星語者的嘆息</value>
+  </data>
 	<data name="Asylum" xml:space="preserve">
     <value>精神病院</value>
     <comment />
@@ -488,6 +497,9 @@
     <value>地球</value>
     <comment />
   </data>
+	<data name="BeatificGallery" xml:space="preserve">
+    <value>幸福畫廊</value>
+  </data>
 	<data name="BlackAndWhite" xml:space="preserve">
     <value>火把</value>
     <comment />
@@ -499,6 +511,12 @@
 	<data name="BloodMoon" xml:space="preserve">
     <value>血月祭壇</value>
     <comment />
+  </data>
+	<data name="BloodmoonAltar" xml:space="preserve">
+    <value>血月祭壇</value>
+  </data>
+	<data name="BrocwitheQuarter" xml:space="preserve">
+    <value>布羅克葦瑟區</value>
   </data>
 	<data name="BrokenTomb" xml:space="preserve">
     <value>曠野潛行者/枝節弓箭手</value>
@@ -616,6 +634,9 @@
     <value>入侵者</value>
     <comment />
   </data>
+	<data name="Ironborough" xml:space="preserve">
+    <value>鐵區</value>
+  </data>
 	<data name="Item_HiddenContainer_Material_Engram_Alchemist" xml:space="preserve">
     <value>煉金術師</value>
     <comment />
@@ -683,6 +704,9 @@
 	<data name="Main" xml:space="preserve">
     <value>地球</value>
     <comment />
+  </data>
+	<data name="MaleficPalace" xml:space="preserve">
+    <value>邪惡宮殿</value>
   </data>
 	<data name="ManyFaces" xml:space="preserve">
     <value>四手傀儡/腐化者</value>
@@ -878,6 +902,9 @@
 	<data name="Phantom" xml:space="preserve">
     <value>星語者</value>
     <comment />
+  </data>
+	<data name="PhantomWasteland" xml:space="preserve">
+    <value>幽影荒原</value>
   </data>
 	<data name="Quest_Item_Extermination_AICore" xml:space="preserve">
     <value>記憶核心Ⅱ</value>
@@ -1550,6 +1577,9 @@
     <value>腐壞</value>
     <comment />
   </data>
+	<data name="SentinelsKeep" xml:space="preserve">
+    <value>哨兵要塞</value>
+  </data>
 	<data name="SewageFacility" xml:space="preserve">
     <value>被水淹沒的房間</value>
     <comment />
@@ -1574,10 +1604,6 @@
     <value>達拉裟</value>
     <comment />
   </data>
-	<data name="The Twisted Chantry" xml:space="preserve">
-    <value>扭曲教堂</value>
-    <comment />
-  </data>
 	<data name="TheCustodian" xml:space="preserve">
     <value>保管人</value>
     <comment />
@@ -1585,6 +1611,9 @@
 	<data name="TheDappledGlade" xml:space="preserve">
     <value>斑駁林地</value>
     <comment />
+  </data>
+	<data name="TheDarkConduit" xml:space="preserve">
+    <value>黑暗之渠</value>
   </data>
 	<data name="TheExpandingGlade" xml:space="preserve">
     <value>擴張的林地</value>
@@ -1602,9 +1631,15 @@
     <value>無名巢穴</value>
     <comment />
   </data>
+	<data name="TheTormentedAsylum" xml:space="preserve">
+    <value>苦痛精神病院</value>
+  </data>
 	<data name="ThreeMenMorris" xml:space="preserve">
     <value>發願者</value>
     <comment />
+  </data>
+	<data name="TimelessHorizon" xml:space="preserve">
+    <value>永恆地平線</value>
   </data>
 	<data name="TormentedAsylum" xml:space="preserve">
     <value>苦痛精神病院</value>
@@ -1967,6 +2002,9 @@
     <value>世界之刃</value>
     <comment />
   </data>
+	<data name="WidowsCourt" xml:space="preserve">
+    <value>紅寡婦王庭</value>
+  </data>
 	<data name="WindHollow" xml:space="preserve">
     <value>風笛塔</value>
     <comment />
@@ -2140,32 +2178,11 @@
 	<data name="Nimue" xml:space="preserve">
 		<value>尼姆埃</value>
 	</data>
-	<data name="Beatific Palace" xml:space="preserve">
-		<value>喜樂宮</value>
-	</data>
-	<data name="The Great Sewers" xml:space="preserve">
-		<value>巨型下水道</value>
-	</data>
-	<data name="Beatific Gallery" xml:space="preserve">
-		<value>幸福畫廊</value>
-	</data>
-	<data name="Malefic Gallery" xml:space="preserve">
-		<value>邪惡畫廊</value>
-	</data>
 	<data name="BloatKing" xml:space="preserve">
 		<value>腐脹之王</value>
 	</data>
-	<data name="Malefic Palace" xml:space="preserve">
-		<value>邪惡宮殿</value>
-	</data>
-	<data name="Shattered Gallery" xml:space="preserve">
-		<value>破碎畫廊</value>
-	</data>
 	<data name="TheDreamlessSleep" xml:space="preserve">
 		<value>變異體膠囊艙</value>
-	</data>
-	<data name="Void Vessel Facility" xml:space="preserve">
-		<value>虛空軀殼建築</value>
 	</data>
 	<data name="KoaraKuri" xml:space="preserve">
 		<value>科亞拉庫里</value>
@@ -2175,18 +2192,6 @@
 	</data>
 	<data name="MotherMind" xml:space="preserve">
 		<value>靈智之母</value>
-	</data>
-	<data name="Harvester's Reach" xml:space="preserve">
-		<value>收穫者領域</value>
-	</data>
-	<data name="Butcher's Quarter" xml:space="preserve">
-		<value>屠夫區</value>
-	</data>
-	<data name="Postulant's Parlor" xml:space="preserve">
-		<value>發願者的客廳</value>
-	</data>
-	<data name="Astropath's Respite" xml:space="preserve">
-		<value>星語者的嘆息</value>
 	</data>
 	<data name="Armor_Arcanist" xml:space="preserve">
 		<value>迷宮</value>
@@ -2362,9 +2367,6 @@
 	<data name="Weapon_ServicePistol" xml:space="preserve">
 		<value>服役手槍</value>
 	</data>
-	<data name="Seeker's Rest" xml:space="preserve">
-		<value>追尋者的休憩</value>
-	</data>
 	<data name="SeekersRest" xml:space="preserve">
 		<value>追尋者的休憩</value>
 	</data>
@@ -2374,17 +2376,11 @@
 	<data name="DrzyrReplicator" xml:space="preserve">
 		<value>澤厄爾複製品</value>
 	</data>
-	<data name="Sentinel's Keep" xml:space="preserve">
-		<value>哨兵要塞</value>
-	</data>
 	<data name="Ring_RingOfAccord" xml:space="preserve">
 		<value>協調指環</value>
 	</data>
 	<data name="OverworldFog" xml:space="preserve">
 		<value>主世界迷霧</value>
-	</data>
-	<data name="Terminus Station" xml:space="preserve">
-		<value>終點站</value>
 	</data>
 	<data name="NightWeaver" xml:space="preserve">
 		<value>織夜者</value>
@@ -2395,9 +2391,6 @@
 	<data name="Event" xml:space="preserve">
 		<value>事件</value>
 	</data>
-	<data name="Abyssal Rift" xml:space="preserve">
-		<value>深淵裂隙</value>
-	</data>
 	<data name="LabyrinthBackrooms" xml:space="preserve">
 		<value>迷宫後室</value>
 	</data>
@@ -2406,12 +2399,6 @@
 	</data>
 	<data name="RedPrince" xml:space="preserve">
 		<value>紅王子</value>
-	</data>
-	<data name="Spectrum Nexus" xml:space="preserve">
-		<value>光譜中樞</value>
-	</data>
-	<data name="Alepsis-Taura" xml:space="preserve">
-		<value>阿萊普西斯-陶拉</value>
 	</data>
 	<data name="Alepsis" xml:space="preserve">
 		<value>阿萊普西斯</value>
@@ -2476,20 +2463,11 @@
 	<data name="Underground_Stasis" xml:space="preserve">
 		<value>無形者的地下室</value>
 	</data>
-	<data name="Timeless Horizon" xml:space="preserve">
-		<value>永恆地平線</value>
-	</data>
-	<data name="Vault of the Formless" xml:space="preserve">
-		<value>無形者的地下室</value>
-	</data>
 	<data name="Titan's Reach" xml:space="preserve">
 		<value>泰坦領域</value>
 	</data>
 	<data name="Train" xml:space="preserve">
 		<value>火車</value>
-	</data>
-	<data name="Widow's Court" xml:space="preserve">
-		<value>紅寡婦王庭</value>
 	</data>
 	<data name="Wither" xml:space="preserve">
 		<value>凋零</value>

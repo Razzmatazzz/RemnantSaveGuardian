@@ -451,6 +451,9 @@
   <data name="AshenWasteland" xml:space="preserve">
     <value>Desolazione cinerea</value>
   </data>
+  <data name="AstropathsRespite" xml:space="preserve">
+    <value>Riposo dell'Astropatico</value>
+  </data>
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>Segaccio</value>
   </data>
@@ -472,8 +475,14 @@
   <data name="BloodMoon" xml:space="preserve">
     <value>Altare della Luna di Sangue</value>
   </data>
+  <data name="BloodmoonAltar" xml:space="preserve">
+    <value>Altare della Luna di Sangue</value>
+  </data>
   <data name="BriellasGarden" xml:space="preserve">
     <value>Giardino di Briella</value>
+  </data>
+  <data name="BrocwitheQuarter" xml:space="preserve">
+    <value>Distretto Brocwithe</value>
   </data>
   <data name="BurningCity" xml:space="preserve">
     <value>Maniero etereo</value>
@@ -483,6 +492,9 @@
   </data>
   <data name="ButchersQuarter" xml:space="preserve">
     <value>Distretto del macellaio</value>
+  </data>
+  <data name="CathedralOfOmens" xml:space="preserve">
+    <value>Cattedrale dei presagi</value>
   </data>
   <data name="CathedralOfSeasons" xml:space="preserve">
     <value>Cattedrale dei presagi</value>
@@ -511,6 +523,9 @@
   <data name="DarkConduit" xml:space="preserve">
     <value>Il conduttore oscuro</value>
   </data>
+  <data name="DerelictLighthouse" xml:space="preserve">
+    <value>Faro abbandonato</value>
+  </data>
   <data name="DormantNErudianFacility" xml:space="preserve">
     <value>Struttura N'erudiana inattiva</value>
   </data>
@@ -528,6 +543,9 @@
   </data>
   <data name="Engrams" xml:space="preserve">
     <value>Engrammi</value>
+  </data>
+  <data name="EtherealManor" xml:space="preserve">
+    <value>Maniero etereo</value>
   </data>
   <data name="Explorer" xml:space="preserve">
     <value>Esploratore</value>
@@ -586,8 +604,14 @@
   <data name="IndignantFetish" xml:space="preserve">
     <value>Feticcio indignato</value>
   </data>
+  <data name="InfestedAbyss" xml:space="preserve">
+    <value>Abisso infestato</value>
+  </data>
   <data name="Invader" xml:space="preserve">
     <value>Invasore</value>
+  </data>
+  <data name="Ironborough" xml:space="preserve">
+    <value>Distretto del ferro</value>
   </data>
   <data name="Item_HiddenContainer_Material_Engram_Alchemist" xml:space="preserve">
     <value>Alchimista</value>
@@ -978,6 +1002,9 @@
   </data>
   <data name="Phantom" xml:space="preserve">
     <value>L'Astropatico</value>
+  </data>
+  <data name="PhantomWasteland" xml:space="preserve">
+    <value>Desolazione fantasma</value>
   </data>
   <data name="PostulantsParlor" xml:space="preserve">
     <value>Salotto del Postulante</value>
@@ -1822,6 +1849,9 @@
   <data name="TheDappledGlade" xml:space="preserve">
     <value>La Radura screziata</value>
   </data>
+  <data name="TheDarkConduit" xml:space="preserve">
+    <value>Il conduttore oscuro</value>
+  </data>
   <data name="TheExpandingGlade" xml:space="preserve">
     <value>La radura crescente</value>
   </data>
@@ -1861,8 +1891,14 @@
   <data name="TheRedThrone" xml:space="preserve">
     <value>Il Trono rosso</value>
   </data>
+  <data name="TheTormentedAsylum" xml:space="preserve">
+    <value>Il manicomio tormentato</value>
+  </data>
   <data name="TheTwistedChantry" xml:space="preserve">
     <value>La cappella contorta</value>
+  </data>
+  <data name="TheWidowsCourt" xml:space="preserve">
+    <value>La Corte della Vedova</value>
   </data>
   <data name="ThresholdOfTheUnknown" xml:space="preserve">
     <value>Soglia dell'ignoto</value>
