@@ -402,6 +402,9 @@
 	<data name="AncientCanopy" xml:space="preserve">
     <value>古代穹顶</value>
   </data>
+	<data name="Archetypes" xml:space="preserve">
+    <value>职业</value>
+  </data>
 	<data name="Archon" xml:space="preserve">
     <value>执政官</value>
   </data>
@@ -423,8 +426,71 @@
 	<data name="Armor_Body" xml:space="preserve">
     <value>躯干</value>
   </data>
+	<data name="Armor_Body_Alchemist" xml:space="preserve">
+    <value>学者大衣</value>
+  </data>
+	<data name="Armor_Body_Archon" xml:space="preserve">
+    <value>迷宫斗篷</value>
+  </data>
+	<data name="Armor_Body_Army" xml:space="preserve">
+    <value>战斗上装</value>
+  </data>
+	<data name="Armor_Body_Challenger" xml:space="preserve">
+    <value>斗士胸甲</value>
+  </data>
+	<data name="Armor_Body_CrimsonGuard" xml:space="preserve">
+    <value>绯红守卫板甲</value>
+  </data>
+	<data name="Armor_Body_Engineer" xml:space="preserve">
+    <value>技师胸甲</value>
+  </data>
+	<data name="Armor_Body_Explorer" xml:space="preserve">
+    <value>空间行者上衣</value>
+  </data>
+	<data name="Armor_Body_FaeRoyalGuard" xml:space="preserve">
+    <value>翡族皇家胸甲</value>
+  </data>
+	<data name="Armor_Body_Gunslinger" xml:space="preserve">
+    <value>正午上衣</value>
+  </data>
+	<data name="Armor_Body_Handler" xml:space="preserve">
+    <value>驯兽员上衣</value>
+  </data>
+	<data name="Armor_Body_Hunter" xml:space="preserve">
+    <value>夜行者上衣</value>
+  </data>
+	<data name="Armor_Body_Invader" xml:space="preserve">
+    <value>枯木胸甲</value>
+  </data>
+	<data name="Armor_Body_Invoker" xml:space="preserve">
+    <value>门徒斗篷</value>
+  </data>
+	<data name="Armor_Body_Leto2" xml:space="preserve">
+    <value>莱托 2 型护甲</value>
+  </data>
 	<data name="Armor_Body_Leto2_Notes" xml:space="preserve">
     <value>{Armor_Head_Leto2_Notes}</value>
+  </data>
+	<data name="Armor_Body_Medic" xml:space="preserve">
+    <value>战地医务兵大衣</value>
+  </data>
+	<data name="Armor_Body_NerudWarrior" xml:space="preserve">
+    <value>菲特尔护甲</value>
+  </data>
+	<data name="Armor_Body_RedWidow" xml:space="preserve">
+    <value>红寡妇法衣</value>
+  </data>
+	<data name="Armor_Body_Ritualist" xml:space="preserve">
+    <value>狂热者外套</value>
+  </data>
+	<data name="Armor_Body_SpaceWorker" xml:space="preserve">
+    <value>空间工作者护甲</value>
+  </data>
+	<data name="Armor_Body_Summoner" xml:space="preserve">
+    <value>扭结笼甲</value>
+  </data>
+	<data name="Armor_Body_Warden" xml:space="preserve">
+    <value>纳米镀层法衣</value>
   </data>
 	<data name="Armor_Challenger" xml:space="preserve">
     <value>斗士</value>
@@ -441,8 +507,71 @@
 	<data name="Armor_Gloves" xml:space="preserve">
     <value>手套</value>
   </data>
+	<data name="Armor_Gloves_Alchemist" xml:space="preserve">
+    <value>学者手套</value>
+  </data>
+	<data name="Armor_Gloves_Archon" xml:space="preserve">
+    <value>迷宫护手</value>
+  </data>
+	<data name="Armor_Gloves_Army" xml:space="preserve">
+    <value>战斗护手</value>
+  </data>
+	<data name="Armor_Gloves_Challenger" xml:space="preserve">
+    <value>斗士手套</value>
+  </data>
+	<data name="Armor_Gloves_CrimsonGuard" xml:space="preserve">
+    <value>绯红守卫护手</value>
+  </data>
+	<data name="Armor_Gloves_Engineer" xml:space="preserve">
+    <value>技师手套</value>
+  </data>
+	<data name="Armor_Gloves_Explorer" xml:space="preserve">
+    <value>空间行者手套</value>
+  </data>
+	<data name="Armor_Gloves_FaeRoyalGuard" xml:space="preserve">
+    <value>翡族皇家护手</value>
+  </data>
+	<data name="Armor_Gloves_Gunslinger" xml:space="preserve">
+    <value>正午护臂</value>
+  </data>
+	<data name="Armor_Gloves_Handler" xml:space="preserve">
+    <value>驯兽员护腕</value>
+  </data>
+	<data name="Armor_Gloves_Hunter" xml:space="preserve">
+    <value>夜行者手套</value>
+  </data>
+	<data name="Armor_Gloves_Invader" xml:space="preserve">
+    <value>枯木护手</value>
+  </data>
+	<data name="Armor_Gloves_Invoker" xml:space="preserve">
+    <value>门徒护手</value>
+  </data>
+	<data name="Armor_Gloves_Leto2" xml:space="preserve">
+    <value>莱托 2 型手套</value>
+  </data>
 	<data name="Armor_Gloves_Leto2_Notes" xml:space="preserve">
     <value>{Armor_Head_Leto2_Notes}</value>
+  </data>
+	<data name="Armor_Gloves_Medic" xml:space="preserve">
+    <value>战地医务兵手套</value>
+  </data>
+	<data name="Armor_Gloves_NerudWarrior" xml:space="preserve">
+    <value>菲特尔碾压者</value>
+  </data>
+	<data name="Armor_Gloves_RedWidow" xml:space="preserve">
+    <value>红寡妇护腕</value>
+  </data>
+	<data name="Armor_Gloves_Ritualist" xml:space="preserve">
+    <value>狂热者护手</value>
+  </data>
+	<data name="Armor_Gloves_SpaceWorker" xml:space="preserve">
+    <value>空间工作者手套</value>
+  </data>
+	<data name="Armor_Gloves_Summoner" xml:space="preserve">
+    <value>扭结手套</value>
+  </data>
+	<data name="Armor_Gloves_Warden" xml:space="preserve">
+    <value>纳米镀层手甲</value>
   </data>
 	<data name="Armor_Gunslinger" xml:space="preserve">
     <value>正午套装</value>
@@ -453,14 +582,101 @@
 	<data name="Armor_Head" xml:space="preserve">
     <value>头部</value>
   </data>
+	<data name="Armor_Head_Alchemist" xml:space="preserve">
+    <value>学者帽子</value>
+  </data>
+	<data name="Armor_Head_Archon" xml:space="preserve">
+    <value>迷宫头甲</value>
+  </data>
+	<data name="Armor_Head_Army" xml:space="preserve">
+    <value>战斗头盔</value>
+  </data>
+	<data name="Armor_Head_BloodlessCrown" xml:space="preserve">
+    <value>断血王冠</value>
+  </data>
+	<data name="Armor_Head_Challenger" xml:space="preserve">
+    <value>斗士头盔</value>
+  </data>
+	<data name="Armor_Head_CrimsonGuard" xml:space="preserve">
+    <value>绯红守卫兜帽</value>
+  </data>
+	<data name="Armor_Head_Engineer" xml:space="preserve">
+    <value>技师头盔</value>
+  </data>
+	<data name="Armor_Head_Explorer" xml:space="preserve">
+    <value>空间行者贝雷帽</value>
+  </data>
+	<data name="Armor_Head_FaeRoyalGuard" xml:space="preserve">
+    <value>翡族皇家头罩</value>
+  </data>
+	<data name="Armor_Head_Gunslinger" xml:space="preserve">
+    <value>正午帽子</value>
+  </data>
+	<data name="Armor_Head_Handler" xml:space="preserve">
+    <value>驯兽员帽子</value>
+  </data>
+	<data name="Armor_Head_Hunter" xml:space="preserve">
+    <value>夜行者兜帽</value>
+  </data>
+	<data name="Armor_Head_Invader" xml:space="preserve">
+    <value>枯木面具</value>
+  </data>
+	<data name="Armor_Head_Invoker" xml:space="preserve">
+    <value>门徒头饰</value>
+  </data>
+	<data name="Armor_Head_Leto2" xml:space="preserve">
+    <value>莱托 2 型头盔</value>
+  </data>
 	<data name="Armor_Head_Leto2_Notes" xml:space="preserve">
     <value>货船传送门</value>
+  </data>
+	<data name="Armor_Head_LodestoneCrown" xml:space="preserve">
+    <value>磁石王冠</value>
   </data>
 	<data name="Armor_Head_LodestoneCrown_Notes" xml:space="preserve">
     <value>在科尔凯特上锁房间头顶的船上</value>
   </data>
+	<data name="Armor_Head_Medic" xml:space="preserve">
+    <value>战地医务兵面具</value>
+  </data>
+	<data name="Armor_Head_MudtoothsHat" xml:space="preserve">
+    <value>泥牙的帽子</value>
+  </data>
+	<data name="Armor_Head_NerudWarrior" xml:space="preserve">
+    <value>菲特尔感应器</value>
+  </data>
+	<data name="Armor_Head_PilotsHelm" xml:space="preserve">
+    <value>领航员头盔</value>
+  </data>
+	<data name="Armor_Head_RedPrince" xml:space="preserve">
+    <value>红王子的王冠</value>
+  </data>
 	<data name="Armor_Head_RedPrince_Notes" xml:space="preserve">
     <value>用近战武器刺客匕首给红王子最后一击</value>
+  </data>
+	<data name="Armor_Head_RedWidow" xml:space="preserve">
+    <value>红寡妇头饰</value>
+  </data>
+	<data name="Armor_Head_Ritualist" xml:space="preserve">
+    <value>狂热者帽子</value>
+  </data>
+	<data name="Armor_Head_SpaceWorker" xml:space="preserve">
+    <value>空间工作者面具</value>
+  </data>
+	<data name="Armor_Head_Summoner" xml:space="preserve">
+    <value>扭结头盔</value>
+  </data>
+	<data name="Armor_Head_TopHat" xml:space="preserve">
+    <value>华丽礼帽</value>
+  </data>
+	<data name="Armor_Head_TrueCrimsonCrown" xml:space="preserve">
+    <value>真正的绯红皇冠</value>
+  </data>
+	<data name="Armor_Head_Warden" xml:space="preserve">
+    <value>纳米镀层传送器</value>
+  </data>
+	<data name="Armor_Head_WeldingGoggles" xml:space="preserve">
+    <value>焊接护目镜</value>
   </data>
 	<data name="Armor_Hunter" xml:space="preserve">
     <value>夜行者套装</value>
@@ -471,8 +687,71 @@
 	<data name="Armor_Legs" xml:space="preserve">
     <value>腿部</value>
   </data>
+	<data name="Armor_Legs_Alchemist" xml:space="preserve">
+    <value>学者裤子</value>
+  </data>
+	<data name="Armor_Legs_Archon" xml:space="preserve">
+    <value>迷宫护腿</value>
+  </data>
+	<data name="Armor_Legs_Army" xml:space="preserve">
+    <value>战斗裤装</value>
+  </data>
+	<data name="Armor_Legs_Challenger" xml:space="preserve">
+    <value>斗士靴子</value>
+  </data>
+	<data name="Armor_Legs_CrimsonGuard" xml:space="preserve">
+    <value>绯红守卫腿铠</value>
+  </data>
+	<data name="Armor_Legs_Engineer" xml:space="preserve">
+    <value>技师腿甲</value>
+  </data>
+	<data name="Armor_Legs_Explorer" xml:space="preserve">
+    <value>空间行者裤子</value>
+  </data>
+	<data name="Armor_Legs_FaeRoyalGuard" xml:space="preserve">
+    <value>翡族皇家腿甲</value>
+  </data>
+	<data name="Armor_Legs_Gunslinger" xml:space="preserve">
+    <value>正午皮裤</value>
+  </data>
+	<data name="Armor_Legs_Handler" xml:space="preserve">
+    <value>驯兽员工作靴</value>
+  </data>
+	<data name="Armor_Legs_Hunter" xml:space="preserve">
+    <value>夜行者裤子</value>
+  </data>
+	<data name="Armor_Legs_Invader" xml:space="preserve">
+    <value>枯木护腿</value>
+  </data>
+	<data name="Armor_Legs_Invoker" xml:space="preserve">
+    <value>门徒腿甲</value>
+  </data>
+	<data name="Armor_Legs_Leto2" xml:space="preserve">
+    <value>莱托 2 型护腿</value>
+  </data>
 	<data name="Armor_Legs_Leto2_Notes" xml:space="preserve">
     <value>{Armor_Head_Leto2_Notes}</value>
+  </data>
+	<data name="Armor_Legs_Medic" xml:space="preserve">
+    <value>战地医务兵裤子</value>
+  </data>
+	<data name="Armor_Legs_NerudWarrior" xml:space="preserve">
+    <value>菲特尔动能腿甲</value>
+  </data>
+	<data name="Armor_Legs_RedWidow" xml:space="preserve">
+    <value>红寡妇护腿</value>
+  </data>
+	<data name="Armor_Legs_Ritualist" xml:space="preserve">
+    <value>狂热者海靴</value>
+  </data>
+	<data name="Armor_Legs_SpaceWorker" xml:space="preserve">
+    <value>空间工作者护腿</value>
+  </data>
+	<data name="Armor_Legs_Summoner" xml:space="preserve">
+    <value>扭结腿甲</value>
+  </data>
+	<data name="Armor_Legs_Warden" xml:space="preserve">
+    <value>纳米镀层腰带</value>
   </data>
 	<data name="Armor_Leto2" xml:space="preserve">
     <value>莱托 2 型护甲</value>

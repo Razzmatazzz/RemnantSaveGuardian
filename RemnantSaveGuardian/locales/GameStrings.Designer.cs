@@ -952,6 +952,15 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Archetype.
+        /// </summary>
+        public static string Archetypes {
+            get {
+                return ResourceManager.GetString("Archetypes", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Archon.
         /// </summary>
         public static string Archon {
@@ -1033,6 +1042,195 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Academic&apos;s Overcoat.
+        /// </summary>
+        public static string Armor_Body_Alchemist {
+            get {
+                return ResourceManager.GetString("Armor_Body_Alchemist", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Labyrinth Mantle.
+        /// </summary>
+        public static string Armor_Body_Archon {
+            get {
+                return ResourceManager.GetString("Armor_Body_Archon", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Battle Shirt.
+        /// </summary>
+        public static string Armor_Body_Army {
+            get {
+                return ResourceManager.GetString("Armor_Body_Army", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bruiser Bodyplate.
+        /// </summary>
+        public static string Armor_Body_Challenger {
+            get {
+                return ResourceManager.GetString("Armor_Body_Challenger", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Crimson Guard Plate.
+        /// </summary>
+        public static string Armor_Body_CrimsonGuard {
+            get {
+                return ResourceManager.GetString("Armor_Body_CrimsonGuard", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Technician Bodyplate.
+        /// </summary>
+        public static string Armor_Body_Engineer {
+            get {
+                return ResourceManager.GetString("Armor_Body_Engineer", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Realmwalker Tunic.
+        /// </summary>
+        public static string Armor_Body_Explorer {
+            get {
+                return ResourceManager.GetString("Armor_Body_Explorer", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Fae Royal Bodyplate.
+        /// </summary>
+        public static string Armor_Body_FaeRoyalGuard {
+            get {
+                return ResourceManager.GetString("Armor_Body_FaeRoyalGuard", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to High Noon Duds.
+        /// </summary>
+        public static string Armor_Body_Gunslinger {
+            get {
+                return ResourceManager.GetString("Armor_Body_Gunslinger", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Trainer Clothes.
+        /// </summary>
+        public static string Armor_Body_Handler {
+            get {
+                return ResourceManager.GetString("Armor_Body_Handler", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Nightstalker Garb.
+        /// </summary>
+        public static string Armor_Body_Hunter {
+            get {
+                return ResourceManager.GetString("Armor_Body_Hunter", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Dendroid Chest.
+        /// </summary>
+        public static string Armor_Body_Invader {
+            get {
+                return ResourceManager.GetString("Armor_Body_Invader", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Disciple Mantle.
+        /// </summary>
+        public static string Armor_Body_Invoker {
+            get {
+                return ResourceManager.GetString("Armor_Body_Invoker", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Leto Mark II Armor.
+        /// </summary>
+        public static string Armor_Body_Leto2 {
+            get {
+                return ResourceManager.GetString("Armor_Body_Leto2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Field Medic Overcoat.
+        /// </summary>
+        public static string Armor_Body_Medic {
+            get {
+                return ResourceManager.GetString("Armor_Body_Medic", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Phetyr Chassis.
+        /// </summary>
+        public static string Armor_Body_NerudWarrior {
+            get {
+                return ResourceManager.GetString("Armor_Body_NerudWarrior", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Red Widow Raiment.
+        /// </summary>
+        public static string Armor_Body_RedWidow {
+            get {
+                return ResourceManager.GetString("Armor_Body_RedWidow", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Zealot&apos;s Overcoat.
+        /// </summary>
+        public static string Armor_Body_Ritualist {
+            get {
+                return ResourceManager.GetString("Armor_Body_Ritualist", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Space Worker Body.
+        /// </summary>
+        public static string Armor_Body_SpaceWorker {
+            get {
+                return ResourceManager.GetString("Armor_Body_SpaceWorker", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Knotted Cage.
+        /// </summary>
+        public static string Armor_Body_Summoner {
+            get {
+                return ResourceManager.GetString("Armor_Body_Summoner", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Nanoplated Vestments.
+        /// </summary>
+        public static string Armor_Body_Warden {
+            get {
+                return ResourceManager.GetString("Armor_Body_Warden", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Bruiser.
         /// </summary>
         public static string Armor_Challenger {
@@ -1087,6 +1285,195 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Academic&apos;s Gloves.
+        /// </summary>
+        public static string Armor_Gloves_Alchemist {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Alchemist", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Labyrinth Gauntlets.
+        /// </summary>
+        public static string Armor_Gloves_Archon {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Archon", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Battle Gloves.
+        /// </summary>
+        public static string Armor_Gloves_Army {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Army", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bruiser Gloves.
+        /// </summary>
+        public static string Armor_Gloves_Challenger {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Challenger", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Crimson Guard Gauntlets.
+        /// </summary>
+        public static string Armor_Gloves_CrimsonGuard {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_CrimsonGuard", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Technician Gloves.
+        /// </summary>
+        public static string Armor_Gloves_Engineer {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Engineer", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Realmwalker Gloves.
+        /// </summary>
+        public static string Armor_Gloves_Explorer {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Explorer", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Fae Royal Vambraces.
+        /// </summary>
+        public static string Armor_Gloves_FaeRoyalGuard {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_FaeRoyalGuard", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to High Noon Armguards.
+        /// </summary>
+        public static string Armor_Gloves_Gunslinger {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Gunslinger", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Trainer Bracer.
+        /// </summary>
+        public static string Armor_Gloves_Handler {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Handler", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Nightstalker Gloves.
+        /// </summary>
+        public static string Armor_Gloves_Hunter {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Hunter", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Dendroid Grips.
+        /// </summary>
+        public static string Armor_Gloves_Invader {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Invader", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Disciple Vambraces.
+        /// </summary>
+        public static string Armor_Gloves_Invoker {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Invoker", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Leto Mark II Gloves.
+        /// </summary>
+        public static string Armor_Gloves_Leto2 {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Leto2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Field Medic Gloves.
+        /// </summary>
+        public static string Armor_Gloves_Medic {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Medic", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Phetyr Crushers.
+        /// </summary>
+        public static string Armor_Gloves_NerudWarrior {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_NerudWarrior", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Red Widow Bracers.
+        /// </summary>
+        public static string Armor_Gloves_RedWidow {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_RedWidow", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Zealot&apos;s Wraps.
+        /// </summary>
+        public static string Armor_Gloves_Ritualist {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Ritualist", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Space Worker Gloves.
+        /// </summary>
+        public static string Armor_Gloves_SpaceWorker {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_SpaceWorker", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Knotted Gloves.
+        /// </summary>
+        public static string Armor_Gloves_Summoner {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Summoner", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Nanoplated Hands.
+        /// </summary>
+        public static string Armor_Gloves_Warden {
+            get {
+                return ResourceManager.GetString("Armor_Gloves_Warden", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to High Noon.
         /// </summary>
         public static string Armor_Gunslinger {
@@ -1110,6 +1497,267 @@ namespace RemnantSaveGuardian.locales {
         public static string Armor_Head {
             get {
                 return ResourceManager.GetString("Armor_Head", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Academic&apos;s Hat.
+        /// </summary>
+        public static string Armor_Head_Alchemist {
+            get {
+                return ResourceManager.GetString("Armor_Head_Alchemist", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Labyrinth Headplate.
+        /// </summary>
+        public static string Armor_Head_Archon {
+            get {
+                return ResourceManager.GetString("Armor_Head_Archon", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Battle Helmet.
+        /// </summary>
+        public static string Armor_Head_Army {
+            get {
+                return ResourceManager.GetString("Armor_Head_Army", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bloodless Crown.
+        /// </summary>
+        public static string Armor_Head_BloodlessCrown {
+            get {
+                return ResourceManager.GetString("Armor_Head_BloodlessCrown", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bruiser Helmet.
+        /// </summary>
+        public static string Armor_Head_Challenger {
+            get {
+                return ResourceManager.GetString("Armor_Head_Challenger", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Crimson Guard Shroud.
+        /// </summary>
+        public static string Armor_Head_CrimsonGuard {
+            get {
+                return ResourceManager.GetString("Armor_Head_CrimsonGuard", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Technician Helmet.
+        /// </summary>
+        public static string Armor_Head_Engineer {
+            get {
+                return ResourceManager.GetString("Armor_Head_Engineer", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Realmwalker Beret.
+        /// </summary>
+        public static string Armor_Head_Explorer {
+            get {
+                return ResourceManager.GetString("Armor_Head_Explorer", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Fae Royal Headcover.
+        /// </summary>
+        public static string Armor_Head_FaeRoyalGuard {
+            get {
+                return ResourceManager.GetString("Armor_Head_FaeRoyalGuard", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to High Noon Hat.
+        /// </summary>
+        public static string Armor_Head_Gunslinger {
+            get {
+                return ResourceManager.GetString("Armor_Head_Gunslinger", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Trainer Cap.
+        /// </summary>
+        public static string Armor_Head_Handler {
+            get {
+                return ResourceManager.GetString("Armor_Head_Handler", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Nightstalker Shroud.
+        /// </summary>
+        public static string Armor_Head_Hunter {
+            get {
+                return ResourceManager.GetString("Armor_Head_Hunter", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Dendroid Mask.
+        /// </summary>
+        public static string Armor_Head_Invader {
+            get {
+                return ResourceManager.GetString("Armor_Head_Invader", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Disciple Headpiece.
+        /// </summary>
+        public static string Armor_Head_Invoker {
+            get {
+                return ResourceManager.GetString("Armor_Head_Invoker", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Leto Mark II Helmet.
+        /// </summary>
+        public static string Armor_Head_Leto2 {
+            get {
+                return ResourceManager.GetString("Armor_Head_Leto2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Lodestone Crown.
+        /// </summary>
+        public static string Armor_Head_LodestoneCrown {
+            get {
+                return ResourceManager.GetString("Armor_Head_LodestoneCrown", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Field Medic Mask.
+        /// </summary>
+        public static string Armor_Head_Medic {
+            get {
+                return ResourceManager.GetString("Armor_Head_Medic", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Mudtooth&apos;s Hat.
+        /// </summary>
+        public static string Armor_Head_MudtoothsHat {
+            get {
+                return ResourceManager.GetString("Armor_Head_MudtoothsHat", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Phetyr Sensor.
+        /// </summary>
+        public static string Armor_Head_NerudWarrior {
+            get {
+                return ResourceManager.GetString("Armor_Head_NerudWarrior", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Navigator&apos;s Helm.
+        /// </summary>
+        public static string Armor_Head_PilotsHelm {
+            get {
+                return ResourceManager.GetString("Armor_Head_PilotsHelm", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Crown of the Red Prince.
+        /// </summary>
+        public static string Armor_Head_RedPrince {
+            get {
+                return ResourceManager.GetString("Armor_Head_RedPrince", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Red Widow Headdress.
+        /// </summary>
+        public static string Armor_Head_RedWidow {
+            get {
+                return ResourceManager.GetString("Armor_Head_RedWidow", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Zealot&apos;s Hat.
+        /// </summary>
+        public static string Armor_Head_Ritualist {
+            get {
+                return ResourceManager.GetString("Armor_Head_Ritualist", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Space Worker Mask.
+        /// </summary>
+        public static string Armor_Head_SpaceWorker {
+            get {
+                return ResourceManager.GetString("Armor_Head_SpaceWorker", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Knotted Helm.
+        /// </summary>
+        public static string Armor_Head_Summoner {
+            get {
+                return ResourceManager.GetString("Armor_Head_Summoner", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Dandy Topper.
+        /// </summary>
+        public static string Armor_Head_TopHat {
+            get {
+                return ResourceManager.GetString("Armor_Head_TopHat", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to True Crimson Crown.
+        /// </summary>
+        public static string Armor_Head_TrueCrimsonCrown {
+            get {
+                return ResourceManager.GetString("Armor_Head_TrueCrimsonCrown", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Nanoplated Transmitter.
+        /// </summary>
+        public static string Armor_Head_Warden {
+            get {
+                return ResourceManager.GetString("Armor_Head_Warden", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Welding Goggles.
+        /// </summary>
+        public static string Armor_Head_WeldingGoggles {
+            get {
+                return ResourceManager.GetString("Armor_Head_WeldingGoggles", resourceCulture);
             }
         }
         
@@ -1146,6 +1794,195 @@ namespace RemnantSaveGuardian.locales {
         public static string Armor_Legs {
             get {
                 return ResourceManager.GetString("Armor_Legs", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Academic&apos;s Trousers.
+        /// </summary>
+        public static string Armor_Legs_Alchemist {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Alchemist", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Labyrinth Treads.
+        /// </summary>
+        public static string Armor_Legs_Archon {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Archon", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Battle Slacks.
+        /// </summary>
+        public static string Armor_Legs_Army {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Army", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bruiser Boots.
+        /// </summary>
+        public static string Armor_Legs_Challenger {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Challenger", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Crimson Guard Sabatons.
+        /// </summary>
+        public static string Armor_Legs_CrimsonGuard {
+            get {
+                return ResourceManager.GetString("Armor_Legs_CrimsonGuard", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Technician Greaves.
+        /// </summary>
+        public static string Armor_Legs_Engineer {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Engineer", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Realmwalker Pantaloons.
+        /// </summary>
+        public static string Armor_Legs_Explorer {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Explorer", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Fae Royal Greaves.
+        /// </summary>
+        public static string Armor_Legs_FaeRoyalGuard {
+            get {
+                return ResourceManager.GetString("Armor_Legs_FaeRoyalGuard", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to High Noon Soles.
+        /// </summary>
+        public static string Armor_Legs_Gunslinger {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Gunslinger", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Trainer Workboots.
+        /// </summary>
+        public static string Armor_Legs_Handler {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Handler", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Nightstalker Pants.
+        /// </summary>
+        public static string Armor_Legs_Hunter {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Hunter", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Dendroid Leggings.
+        /// </summary>
+        public static string Armor_Legs_Invader {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Invader", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Disciple Greaves.
+        /// </summary>
+        public static string Armor_Legs_Invoker {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Invoker", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Leto Mark II Leggings.
+        /// </summary>
+        public static string Armor_Legs_Leto2 {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Leto2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Field Medic Trousers.
+        /// </summary>
+        public static string Armor_Legs_Medic {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Medic", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Phetyr Locomotor.
+        /// </summary>
+        public static string Armor_Legs_NerudWarrior {
+            get {
+                return ResourceManager.GetString("Armor_Legs_NerudWarrior", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Red Widow Leggings.
+        /// </summary>
+        public static string Armor_Legs_RedWidow {
+            get {
+                return ResourceManager.GetString("Armor_Legs_RedWidow", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Zealot&apos;s Seaboots.
+        /// </summary>
+        public static string Armor_Legs_Ritualist {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Ritualist", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Space Worker Legs.
+        /// </summary>
+        public static string Armor_Legs_SpaceWorker {
+            get {
+                return ResourceManager.GetString("Armor_Legs_SpaceWorker", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Knotted Greaves.
+        /// </summary>
+        public static string Armor_Legs_Summoner {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Summoner", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Nanoplated Waist.
+        /// </summary>
+        public static string Armor_Legs_Warden {
+            get {
+                return ResourceManager.GetString("Armor_Legs_Warden", resourceCulture);
             }
         }
         
@@ -1807,7 +2644,7 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Engrams.
+        ///   Looks up a localized string similar to Engram.
         /// </summary>
         public static string Engrams {
             get {
@@ -1996,7 +2833,7 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Mutators.
+        ///   Looks up a localized string similar to Mutator.
         /// </summary>
         public static string Gems {
             get {
@@ -2464,7 +3301,7 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Materials.
+        ///   Looks up a localized string similar to Material.
         /// </summary>
         public static string Materials {
             get {
@@ -3319,7 +4156,7 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Mods.
+        ///   Looks up a localized string similar to Mod.
         /// </summary>
         public static string Mods {
             get {
@@ -6658,7 +7495,7 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Traits.
+        ///   Looks up a localized string similar to Trait.
         /// </summary>
         public static string Traits {
             get {
@@ -7621,7 +8458,7 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Weapons.
+        ///   Looks up a localized string similar to Weapon.
         /// </summary>
         public static string Weapons {
             get {

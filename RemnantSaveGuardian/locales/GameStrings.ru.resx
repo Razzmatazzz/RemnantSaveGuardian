@@ -388,6 +388,9 @@
   <data name="AncientCanopy" xml:space="preserve">
     <value>Древний навес</value>
   </data>
+  <data name="Archetypes" xml:space="preserve">
+    <value>Класс</value>
+  </data>
   <data name="Archon" xml:space="preserve">
     <value>Архонт</value>
   </data>
@@ -406,6 +409,69 @@
   <data name="Armor_Body" xml:space="preserve">
     <value>Тело</value>
   </data>
+  <data name="Armor_Body_Alchemist" xml:space="preserve">
+    <value>Пальто академика</value>
+  </data>
+  <data name="Armor_Body_Archon" xml:space="preserve">
+    <value>Накидка из Лабиринта</value>
+  </data>
+  <data name="Armor_Body_Army" xml:space="preserve">
+    <value>Боевая рубаха</value>
+  </data>
+  <data name="Armor_Body_Challenger" xml:space="preserve">
+    <value>Нагрудник громилы</value>
+  </data>
+  <data name="Armor_Body_CrimsonGuard" xml:space="preserve">
+    <value>Нагрудник багровой стражи</value>
+  </data>
+  <data name="Armor_Body_Engineer" xml:space="preserve">
+    <value>Нагрудник инженера</value>
+  </data>
+  <data name="Armor_Body_Explorer" xml:space="preserve">
+    <value>Куртка исследователя миров</value>
+  </data>
+  <data name="Armor_Body_FaeRoyalGuard" xml:space="preserve">
+    <value>Королевский нагрудник сильфов</value>
+  </data>
+  <data name="Armor_Body_Gunslinger" xml:space="preserve">
+    <value>Полуденная куртка</value>
+  </data>
+  <data name="Armor_Body_Handler" xml:space="preserve">
+    <value>Куртка дрессировщика</value>
+  </data>
+  <data name="Armor_Body_Hunter" xml:space="preserve">
+    <value>Плащ ловчего</value>
+  </data>
+  <data name="Armor_Body_Invader" xml:space="preserve">
+    <value>Нагрудник дендроида</value>
+  </data>
+  <data name="Armor_Body_Invoker" xml:space="preserve">
+    <value>Мантия ученика</value>
+  </data>
+  <data name="Armor_Body_Leto2" xml:space="preserve">
+    <value>Броня Лето (модель II)</value>
+  </data>
+  <data name="Armor_Body_Medic" xml:space="preserve">
+    <value>Пальто полевого медика</value>
+  </data>
+  <data name="Armor_Body_NerudWarrior" xml:space="preserve">
+    <value>Фетирский корпус</value>
+  </data>
+  <data name="Armor_Body_RedWidow" xml:space="preserve">
+    <value>Одеяния Красной вдовы</value>
+  </data>
+  <data name="Armor_Body_Ritualist" xml:space="preserve">
+    <value>Пальто фанатика</value>
+  </data>
+  <data name="Armor_Body_SpaceWorker" xml:space="preserve">
+    <value>Костюм космического работника</value>
+  </data>
+  <data name="Armor_Body_Summoner" xml:space="preserve">
+    <value>Узловатый нагрудник</value>
+  </data>
+  <data name="Armor_Body_Warden" xml:space="preserve">
+    <value>Ризы с нанопокрытием</value>
+  </data>
   <data name="Armor_Challenger" xml:space="preserve">
     <value>Громила</value>
   </data>
@@ -418,11 +484,224 @@
   <data name="Armor_Gloves" xml:space="preserve">
     <value>Перчатки</value>
   </data>
+  <data name="Armor_Gloves_Alchemist" xml:space="preserve">
+    <value>Перчатки академика</value>
+  </data>
+  <data name="Armor_Gloves_Archon" xml:space="preserve">
+    <value>Перчатки Лабиринта</value>
+  </data>
+  <data name="Armor_Gloves_Army" xml:space="preserve">
+    <value>Боевые перчатки</value>
+  </data>
+  <data name="Armor_Gloves_Challenger" xml:space="preserve">
+    <value>Перчатки громилы</value>
+  </data>
+  <data name="Armor_Gloves_CrimsonGuard" xml:space="preserve">
+    <value>Перчатки багровой стражи</value>
+  </data>
+  <data name="Armor_Gloves_Engineer" xml:space="preserve">
+    <value>Перчатки инженера</value>
+  </data>
+  <data name="Armor_Gloves_Explorer" xml:space="preserve">
+    <value>Перчатки исследователя миров</value>
+  </data>
+  <data name="Armor_Gloves_FaeRoyalGuard" xml:space="preserve">
+    <value>Королевские наручи сильфов</value>
+  </data>
+  <data name="Armor_Gloves_Gunslinger" xml:space="preserve">
+    <value>Полуденные наручи</value>
+  </data>
+  <data name="Armor_Gloves_Handler" xml:space="preserve">
+    <value>Наручи дрессировщика</value>
+  </data>
+  <data name="Armor_Gloves_Hunter" xml:space="preserve">
+    <value>Перчатки ловчего</value>
+  </data>
+  <data name="Armor_Gloves_Invader" xml:space="preserve">
+    <value>Перчатки дендроида</value>
+  </data>
+  <data name="Armor_Gloves_Invoker" xml:space="preserve">
+    <value>Наручи ученика</value>
+  </data>
+  <data name="Armor_Gloves_Leto2" xml:space="preserve">
+    <value>Перчатки Лето (модель II)</value>
+  </data>
+  <data name="Armor_Gloves_Medic" xml:space="preserve">
+    <value>Перчатки полевого медика</value>
+  </data>
+  <data name="Armor_Gloves_NerudWarrior" xml:space="preserve">
+    <value>Фетирские тиски</value>
+  </data>
+  <data name="Armor_Gloves_RedWidow" xml:space="preserve">
+    <value>Наручи Красной вдовы</value>
+  </data>
+  <data name="Armor_Gloves_Ritualist" xml:space="preserve">
+    <value>Обмотки фанатика</value>
+  </data>
+  <data name="Armor_Gloves_SpaceWorker" xml:space="preserve">
+    <value>Перчатки космического работника</value>
+  </data>
+  <data name="Armor_Gloves_Summoner" xml:space="preserve">
+    <value>Узловатые перчатки</value>
+  </data>
+  <data name="Armor_Gloves_Warden" xml:space="preserve">
+    <value>Перчатки с нанопокрытием</value>
+  </data>
   <data name="Armor_Head" xml:space="preserve">
     <value>Голова</value>
   </data>
+  <data name="Armor_Head_Alchemist" xml:space="preserve">
+    <value>Шляпа академика</value>
+  </data>
+  <data name="Armor_Head_Archon" xml:space="preserve">
+    <value>Шлем Лабиринта</value>
+  </data>
+  <data name="Armor_Head_Army" xml:space="preserve">
+    <value>Боевой шлем</value>
+  </data>
+  <data name="Armor_Head_BloodlessCrown" xml:space="preserve">
+    <value>Бескровная корона</value>
+  </data>
+  <data name="Armor_Head_Challenger" xml:space="preserve">
+    <value>Шлем громилы</value>
+  </data>
+  <data name="Armor_Head_CrimsonGuard" xml:space="preserve">
+    <value>Покров багровой стражи</value>
+  </data>
+  <data name="Armor_Head_Engineer" xml:space="preserve">
+    <value>Шлем инженера</value>
+  </data>
+  <data name="Armor_Head_Explorer" xml:space="preserve">
+    <value>Берет исследователя миров</value>
+  </data>
+  <data name="Armor_Head_FaeRoyalGuard" xml:space="preserve">
+    <value>Королевский головной убор сильфов</value>
+  </data>
+  <data name="Armor_Head_Gunslinger" xml:space="preserve">
+    <value>Полуденная шляпа</value>
+  </data>
+  <data name="Armor_Head_Handler" xml:space="preserve">
+    <value>Кепка дрессировщика</value>
+  </data>
+  <data name="Armor_Head_Hunter" xml:space="preserve">
+    <value>Покров ловчего</value>
+  </data>
+  <data name="Armor_Head_Invader" xml:space="preserve">
+    <value>Маска дендроида</value>
+  </data>
+  <data name="Armor_Head_Invoker" xml:space="preserve">
+    <value>Головной убор ученика</value>
+  </data>
+  <data name="Armor_Head_Leto2" xml:space="preserve">
+    <value>Шлем Лето (модель II)</value>
+  </data>
+  <data name="Armor_Head_LodestoneCrown" xml:space="preserve">
+    <value>Магнитная корона</value>
+  </data>
+  <data name="Armor_Head_Medic" xml:space="preserve">
+    <value>Маска полевого медика</value>
+  </data>
+  <data name="Armor_Head_MudtoothsHat" xml:space="preserve">
+    <value>Шляпа Мусорного Зуба</value>
+  </data>
+  <data name="Armor_Head_NerudWarrior" xml:space="preserve">
+    <value>Фетирский сенсор</value>
+  </data>
+  <data name="Armor_Head_PilotsHelm" xml:space="preserve">
+    <value>Шлем навигатора</value>
+  </data>
+  <data name="Armor_Head_RedPrince" xml:space="preserve">
+    <value>Корона Красного принца</value>
+  </data>
+  <data name="Armor_Head_RedWidow" xml:space="preserve">
+    <value>Головной убор Красной вдовы</value>
+  </data>
+  <data name="Armor_Head_Ritualist" xml:space="preserve">
+    <value>Шляпа фанатика</value>
+  </data>
+  <data name="Armor_Head_SpaceWorker" xml:space="preserve">
+    <value>Маска космического работника</value>
+  </data>
+  <data name="Armor_Head_Summoner" xml:space="preserve">
+    <value>Узловатый шлем</value>
+  </data>
+  <data name="Armor_Head_TopHat" xml:space="preserve">
+    <value>Шикарный цилиндр</value>
+  </data>
+  <data name="Armor_Head_TrueCrimsonCrown" xml:space="preserve">
+    <value>Истинная багряная корона</value>
+  </data>
+  <data name="Armor_Head_Warden" xml:space="preserve">
+    <value>Передатчик с нанопокрытием</value>
+  </data>
+  <data name="Armor_Head_WeldingGoggles" xml:space="preserve">
+    <value>Сварочные очки</value>
+  </data>
   <data name="Armor_Legs" xml:space="preserve">
     <value>Ноги</value>
+  </data>
+  <data name="Armor_Legs_Alchemist" xml:space="preserve">
+    <value>Штаны академика</value>
+  </data>
+  <data name="Armor_Legs_Archon" xml:space="preserve">
+    <value>Поножи Лабиринта</value>
+  </data>
+  <data name="Armor_Legs_Army" xml:space="preserve">
+    <value>Боевые штаны</value>
+  </data>
+  <data name="Armor_Legs_Challenger" xml:space="preserve">
+    <value>Ботинки громилы</value>
+  </data>
+  <data name="Armor_Legs_CrimsonGuard" xml:space="preserve">
+    <value>Сабатоны багровой стражи</value>
+  </data>
+  <data name="Armor_Legs_Engineer" xml:space="preserve">
+    <value>Поножи инженера</value>
+  </data>
+  <data name="Armor_Legs_Explorer" xml:space="preserve">
+    <value>Штаны исследователя миров</value>
+  </data>
+  <data name="Armor_Legs_FaeRoyalGuard" xml:space="preserve">
+    <value>Королевские наголенники сильфов</value>
+  </data>
+  <data name="Armor_Legs_Gunslinger" xml:space="preserve">
+    <value>Полуденные башмаки</value>
+  </data>
+  <data name="Armor_Legs_Handler" xml:space="preserve">
+    <value>Ботинки дрессировщика</value>
+  </data>
+  <data name="Armor_Legs_Hunter" xml:space="preserve">
+    <value>Брюки ловчего</value>
+  </data>
+  <data name="Armor_Legs_Invader" xml:space="preserve">
+    <value>Поножи дендроида</value>
+  </data>
+  <data name="Armor_Legs_Invoker" xml:space="preserve">
+    <value>Поножи ученика</value>
+  </data>
+  <data name="Armor_Legs_Leto2" xml:space="preserve">
+    <value>Поножи Лето (модель II)</value>
+  </data>
+  <data name="Armor_Legs_Medic" xml:space="preserve">
+    <value>Штаны полевого медика</value>
+  </data>
+  <data name="Armor_Legs_NerudWarrior" xml:space="preserve">
+    <value>Фетирский локомотор</value>
+  </data>
+  <data name="Armor_Legs_RedWidow" xml:space="preserve">
+    <value>Поножи Красной вдовы</value>
+  </data>
+  <data name="Armor_Legs_Ritualist" xml:space="preserve">
+    <value>Морские сапоги фанатика</value>
+  </data>
+  <data name="Armor_Legs_SpaceWorker" xml:space="preserve">
+    <value>Поножи космического работника</value>
+  </data>
+  <data name="Armor_Legs_Summoner" xml:space="preserve">
+    <value>Узловатые поножи</value>
+  </data>
+  <data name="Armor_Legs_Warden" xml:space="preserve">
+    <value>Пояс с нанопокрытием</value>
   </data>
   <data name="Armor_Leto2" xml:space="preserve">
     <value>Броня Лето (модель II)</value>
@@ -617,7 +896,7 @@
     <value>Инженер</value>
   </data>
   <data name="Engrams" xml:space="preserve">
-    <value>Энграммы</value>
+    <value>Энграмма</value>
   </data>
   <data name="EtherealManor" xml:space="preserve">
     <value>Потусторонний особняк</value>
@@ -665,7 +944,7 @@
     <value>Забытый квартал</value>
   </data>
   <data name="Gems" xml:space="preserve">
-    <value>Мутаторы</value>
+    <value>Мутатор</value>
   </data>
   <data name="GildedChambers" xml:space="preserve">
     <value>Золотые покои</value>
@@ -782,7 +1061,7 @@
     <value>Осквернение</value>
   </data>
   <data name="Materials" xml:space="preserve">
-    <value>Материалы</value>
+    <value>Материал</value>
   </data>
   <data name="Material_ThaenLeaf" xml:space="preserve">
     <value>Лист Тейна</value>
@@ -986,7 +1265,7 @@
     <value>Владыка оружия</value>
   </data>
   <data name="Mods" xml:space="preserve">
-    <value>Модули</value>
+    <value>Модуль</value>
   </data>
   <data name="Mod_AbrasiveRounds" xml:space="preserve">
     <value>Абразивные патроны</value>
@@ -2117,7 +2396,7 @@
     <value>Фолиант знаний</value>
   </data>
   <data name="Traits" xml:space="preserve">
-    <value>Таланты</value>
+    <value>Талант</value>
   </data>
   <data name="Trait_Affliction" xml:space="preserve">
     <value>Несчастье</value>

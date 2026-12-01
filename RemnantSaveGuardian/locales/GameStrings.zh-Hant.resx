@@ -378,6 +378,9 @@
     <value>失重之重</value>
     <comment />
   </data>
+	<data name="Archetypes" xml:space="preserve">
+    <value>典型</value>
+  </data>
 	<data name="Archon" xml:space="preserve">
     <value>執政官</value>
     <comment />
@@ -426,6 +429,9 @@
     <value>頭部</value>
     <comment />
   </data>
+	<data name="Armor_Head_Hunter" xml:space="preserve">
+    <value>夜行者兜帽</value>
+  </data>
 	<data name="Armor_Hunter" xml:space="preserve">
     <value>夜行者</value>
     <comment />
@@ -437,6 +443,9 @@
 	<data name="Armor_Legs" xml:space="preserve">
     <value>腿部</value>
     <comment />
+  </data>
+	<data name="Armor_Legs_Hunter" xml:space="preserve">
+    <value>夜行者褲子</value>
   </data>
 	<data name="Armor_Leto2" xml:space="preserve">
     <value>萊托2型</value>

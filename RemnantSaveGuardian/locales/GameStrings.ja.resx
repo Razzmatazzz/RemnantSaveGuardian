@@ -391,6 +391,9 @@
   <data name="AncientCanopy" xml:space="preserve">
     <value>古代の天蓋</value>
   </data>
+  <data name="Archetypes" xml:space="preserve">
+    <value>アーキタイプ</value>
+  </data>
   <data name="Archon" xml:space="preserve">
     <value>アルコーン</value>
   </data>
@@ -412,6 +415,69 @@
   <data name="Armor_Body" xml:space="preserve">
     <value>本体</value>
   </data>
+  <data name="Armor_Body_Alchemist" xml:space="preserve">
+    <value>学者のオーバーコート</value>
+  </data>
+  <data name="Armor_Body_Archon" xml:space="preserve">
+    <value>ラビリンスのマント</value>
+  </data>
+  <data name="Armor_Body_Army" xml:space="preserve">
+    <value>バトルシャツ</value>
+  </data>
+  <data name="Armor_Body_Challenger" xml:space="preserve">
+    <value>ブルーザーのボディプレート</value>
+  </data>
+  <data name="Armor_Body_CrimsonGuard" xml:space="preserve">
+    <value>深紅の加護のプレート</value>
+  </data>
+  <data name="Armor_Body_Engineer" xml:space="preserve">
+    <value>技巧家のボディプレート</value>
+  </data>
+  <data name="Armor_Body_Explorer" xml:space="preserve">
+    <value>レルムウォーカーのチュニック</value>
+  </data>
+  <data name="Armor_Body_FaeRoyalGuard" xml:space="preserve">
+    <value>フェーの高貴なボディプレート</value>
+  </data>
+  <data name="Armor_Body_Gunslinger" xml:space="preserve">
+    <value>真昼の服</value>
+  </data>
+  <data name="Armor_Body_Handler" xml:space="preserve">
+    <value>トレーナーウェア</value>
+  </data>
+  <data name="Armor_Body_Hunter" xml:space="preserve">
+    <value>ナイト・ストーカーの服</value>
+  </data>
+  <data name="Armor_Body_Invader" xml:space="preserve">
+    <value>樹枝状の胸当て</value>
+  </data>
+  <data name="Armor_Body_Invoker" xml:space="preserve">
+    <value>使徒のマント</value>
+  </data>
+  <data name="Armor_Body_Leto2" xml:space="preserve">
+    <value>レト・マークIIアーマー</value>
+  </data>
+  <data name="Armor_Body_Medic" xml:space="preserve">
+    <value>軍医のオーバーコート</value>
+  </data>
+  <data name="Armor_Body_NerudWarrior" xml:space="preserve">
+    <value>フェティア・シャシー</value>
+  </data>
+  <data name="Armor_Body_RedWidow" xml:space="preserve">
+    <value>レッドウィドーの衣服</value>
+  </data>
+  <data name="Armor_Body_Ritualist" xml:space="preserve">
+    <value>狂信者のオーバーコート</value>
+  </data>
+  <data name="Armor_Body_SpaceWorker" xml:space="preserve">
+    <value>スペースワーカーのボディ</value>
+  </data>
+  <data name="Armor_Body_Summoner" xml:space="preserve">
+    <value>編込みのケージ</value>
+  </data>
+  <data name="Armor_Body_Warden" xml:space="preserve">
+    <value>ナノプレート祭服</value>
+  </data>
   <data name="Armor_Challenger" xml:space="preserve">
     <value>ブルーザ</value>
   </data>
@@ -424,14 +490,227 @@
   <data name="Armor_Gloves" xml:space="preserve">
     <value>グローブ</value>
   </data>
+  <data name="Armor_Gloves_Alchemist" xml:space="preserve">
+    <value>学者のグローブ</value>
+  </data>
+  <data name="Armor_Gloves_Archon" xml:space="preserve">
+    <value>ラビリンスのガントレット</value>
+  </data>
+  <data name="Armor_Gloves_Army" xml:space="preserve">
+    <value>バトルグローブ</value>
+  </data>
+  <data name="Armor_Gloves_Challenger" xml:space="preserve">
+    <value>ブルーザーのグローブ</value>
+  </data>
+  <data name="Armor_Gloves_CrimsonGuard" xml:space="preserve">
+    <value>深紅の加護のガントレット</value>
+  </data>
+  <data name="Armor_Gloves_Engineer" xml:space="preserve">
+    <value>技巧家のグローブ</value>
+  </data>
+  <data name="Armor_Gloves_Explorer" xml:space="preserve">
+    <value>レルムウォーカーのグローブ</value>
+  </data>
+  <data name="Armor_Gloves_FaeRoyalGuard" xml:space="preserve">
+    <value>フェーの高貴な腕甲</value>
+  </data>
+  <data name="Armor_Gloves_Gunslinger" xml:space="preserve">
+    <value>真昼の小手</value>
+  </data>
+  <data name="Armor_Gloves_Handler" xml:space="preserve">
+    <value>トレーナーの腕甲</value>
+  </data>
+  <data name="Armor_Gloves_Hunter" xml:space="preserve">
+    <value>ナイト・ストーカーのグローブ</value>
+  </data>
+  <data name="Armor_Gloves_Invader" xml:space="preserve">
+    <value>樹枝状の爪</value>
+  </data>
+  <data name="Armor_Gloves_Invoker" xml:space="preserve">
+    <value>使徒の腕甲</value>
+  </data>
+  <data name="Armor_Gloves_Leto2" xml:space="preserve">
+    <value>レト・マークIIグローブ</value>
+  </data>
+  <data name="Armor_Gloves_Medic" xml:space="preserve">
+    <value>軍医の手袋</value>
+  </data>
+  <data name="Armor_Gloves_NerudWarrior" xml:space="preserve">
+    <value>フェティアの破壊者</value>
+  </data>
+  <data name="Armor_Gloves_RedWidow" xml:space="preserve">
+    <value>レッドウィドーの腕甲</value>
+  </data>
+  <data name="Armor_Gloves_Ritualist" xml:space="preserve">
+    <value>狂信者の手袋</value>
+  </data>
+  <data name="Armor_Gloves_SpaceWorker" xml:space="preserve">
+    <value>スペースワーカーの手袋</value>
+  </data>
+  <data name="Armor_Gloves_Summoner" xml:space="preserve">
+    <value>もつれたグローブ</value>
+  </data>
+  <data name="Armor_Gloves_Warden" xml:space="preserve">
+    <value>ナノ加工の手</value>
+  </data>
   <data name="Armor_Head" xml:space="preserve">
     <value>頭</value>
+  </data>
+  <data name="Armor_Head_Alchemist" xml:space="preserve">
+    <value>学者の帽子</value>
+  </data>
+  <data name="Armor_Head_Archon" xml:space="preserve">
+    <value>ラビリンスのヘッドプレート</value>
+  </data>
+  <data name="Armor_Head_Army" xml:space="preserve">
+    <value>バトルヘルメット</value>
+  </data>
+  <data name="Armor_Head_BloodlessCrown" xml:space="preserve">
+    <value>血絶の王冠</value>
+  </data>
+  <data name="Armor_Head_Challenger" xml:space="preserve">
+    <value>ブルーザーのヘルメット</value>
+  </data>
+  <data name="Armor_Head_CrimsonGuard" xml:space="preserve">
+    <value>深紅の加護の埋葬布</value>
+  </data>
+  <data name="Armor_Head_Engineer" xml:space="preserve">
+    <value>技巧家のヘルメット</value>
+  </data>
+  <data name="Armor_Head_Explorer" xml:space="preserve">
+    <value>レルムウォーカーのベレー帽</value>
+  </data>
+  <data name="Armor_Head_FaeRoyalGuard" xml:space="preserve">
+    <value>フェーの高貴な頭飾り</value>
+  </data>
+  <data name="Armor_Head_Gunslinger" xml:space="preserve">
+    <value>真昼の帽子</value>
+  </data>
+  <data name="Armor_Head_Handler" xml:space="preserve">
+    <value>トレーナーのキャップ</value>
+  </data>
+  <data name="Armor_Head_Hunter" xml:space="preserve">
+    <value>ナイト・ストーカーの埋葬布</value>
+  </data>
+  <data name="Armor_Head_Invader" xml:space="preserve">
+    <value>樹枝状のマスク</value>
+  </data>
+  <data name="Armor_Head_Invoker" xml:space="preserve">
+    <value>使徒の頭飾り</value>
+  </data>
+  <data name="Armor_Head_Leto2" xml:space="preserve">
+    <value>レト・マーク2ヘルメット</value>
+  </data>
+  <data name="Armor_Head_LodestoneCrown" xml:space="preserve">
+    <value>天然磁石の王冠</value>
+  </data>
+  <data name="Armor_Head_Medic" xml:space="preserve">
+    <value>軍医のマスク</value>
+  </data>
+  <data name="Armor_Head_MudtoothsHat" xml:space="preserve">
+    <value>マッドトゥースの帽子</value>
+  </data>
+  <data name="Armor_Head_NerudWarrior" xml:space="preserve">
+    <value>フェティアセンサー</value>
+  </data>
+  <data name="Armor_Head_PilotsHelm" xml:space="preserve">
+    <value>航海長の兜</value>
+  </data>
+  <data name="Armor_Head_RedPrince" xml:space="preserve">
+    <value>赤の王子の王冠</value>
+  </data>
+  <data name="Armor_Head_RedWidow" xml:space="preserve">
+    <value>レッドウィドーの頭飾り</value>
+  </data>
+  <data name="Armor_Head_Ritualist" xml:space="preserve">
+    <value>狂信者の帽子</value>
+  </data>
+  <data name="Armor_Head_SpaceWorker" xml:space="preserve">
+    <value>スペースワーカーの仮面</value>
+  </data>
+  <data name="Armor_Head_Summoner" xml:space="preserve">
+    <value>編み込みの兜</value>
+  </data>
+  <data name="Armor_Head_TopHat" xml:space="preserve">
+    <value>ダンディーな帽子</value>
+  </data>
+  <data name="Armor_Head_TrueCrimsonCrown" xml:space="preserve">
+    <value>真紅の王冠</value>
+  </data>
+  <data name="Armor_Head_Warden" xml:space="preserve">
+    <value>ナノ加工の送信機</value>
+  </data>
+  <data name="Armor_Head_WeldingGoggles" xml:space="preserve">
+    <value>溶接ゴーグル</value>
   </data>
   <data name="Armor_Invader" xml:space="preserve">
     <value>侵入者</value>
   </data>
   <data name="Armor_Legs" xml:space="preserve">
     <value>脚部</value>
+  </data>
+  <data name="Armor_Legs_Alchemist" xml:space="preserve">
+    <value>学者のズボン</value>
+  </data>
+  <data name="Armor_Legs_Archon" xml:space="preserve">
+    <value>ラビリンスの脚具</value>
+  </data>
+  <data name="Armor_Legs_Army" xml:space="preserve">
+    <value>バトルスラックス</value>
+  </data>
+  <data name="Armor_Legs_Challenger" xml:space="preserve">
+    <value>ブルーザーのブーツ</value>
+  </data>
+  <data name="Armor_Legs_CrimsonGuard" xml:space="preserve">
+    <value>深紅の加護のサバトン</value>
+  </data>
+  <data name="Armor_Legs_Engineer" xml:space="preserve">
+    <value>技巧家のすね当て</value>
+  </data>
+  <data name="Armor_Legs_Explorer" xml:space="preserve">
+    <value>レルムウォーカーのパンタロン</value>
+  </data>
+  <data name="Armor_Legs_FaeRoyalGuard" xml:space="preserve">
+    <value>フェーの高貴なすね当て</value>
+  </data>
+  <data name="Armor_Legs_Gunslinger" xml:space="preserve">
+    <value>真昼の靴</value>
+  </data>
+  <data name="Armor_Legs_Handler" xml:space="preserve">
+    <value>トレーナーのワークブーツ</value>
+  </data>
+  <data name="Armor_Legs_Hunter" xml:space="preserve">
+    <value>ナイト・ストーカーのパンツ</value>
+  </data>
+  <data name="Armor_Legs_Invader" xml:space="preserve">
+    <value>樹枝状のレギンス</value>
+  </data>
+  <data name="Armor_Legs_Invoker" xml:space="preserve">
+    <value>使徒のすね当て</value>
+  </data>
+  <data name="Armor_Legs_Leto2" xml:space="preserve">
+    <value>レト・マークIIレギンス</value>
+  </data>
+  <data name="Armor_Legs_Medic" xml:space="preserve">
+    <value>軍医のズボン</value>
+  </data>
+  <data name="Armor_Legs_NerudWarrior" xml:space="preserve">
+    <value>フェティア・ロコモーター</value>
+  </data>
+  <data name="Armor_Legs_RedWidow" xml:space="preserve">
+    <value>レッドウィドーのレギンス</value>
+  </data>
+  <data name="Armor_Legs_Ritualist" xml:space="preserve">
+    <value>狂信者のシーブーツ</value>
+  </data>
+  <data name="Armor_Legs_SpaceWorker" xml:space="preserve">
+    <value>スペースワーカーの脚当て</value>
+  </data>
+  <data name="Armor_Legs_Summoner" xml:space="preserve">
+    <value>編みこみのすね当て</value>
+  </data>
+  <data name="Armor_Legs_Warden" xml:space="preserve">
+    <value>ナノ加工の腰</value>
   </data>
   <data name="Armor_Leto2" xml:space="preserve">
     <value>レト・マークIIアーマー</value>
@@ -674,7 +953,7 @@
     <value>見捨てられた領域</value>
   </data>
   <data name="Gems" xml:space="preserve">
-    <value>変異誘発物</value>
+    <value>ミューテーター</value>
   </data>
   <data name="GildedChambers" xml:space="preserve">
     <value>金色の部屋</value>
@@ -995,7 +1274,7 @@
     <value>ウェポンロード</value>
   </data>
   <data name="Mods" xml:space="preserve">
-    <value>Mod</value>
+    <value>モッド</value>
   </data>
   <data name="Mod_AbrasiveRounds" xml:space="preserve">
     <value>研磨弾薬</value>

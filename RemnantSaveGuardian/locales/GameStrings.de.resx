@@ -385,6 +385,9 @@
   <data name="AncientCanopy" xml:space="preserve">
     <value>Uralte Überdeckung</value>
   </data>
+  <data name="Archetypes" xml:space="preserve">
+    <value>Archetyp</value>
+  </data>
   <data name="Armor" xml:space="preserve">
     <value>Rüstung</value>
   </data>
@@ -393,6 +396,69 @@
   </data>
   <data name="Armor_Body" xml:space="preserve">
     <value>Körper</value>
+  </data>
+  <data name="Armor_Body_Alchemist" xml:space="preserve">
+    <value>Mantel des Akademikers</value>
+  </data>
+  <data name="Armor_Body_Archon" xml:space="preserve">
+    <value>Gewand des Labyrinths</value>
+  </data>
+  <data name="Armor_Body_Army" xml:space="preserve">
+    <value>Kampfhemd</value>
+  </data>
+  <data name="Armor_Body_Challenger" xml:space="preserve">
+    <value>Körperpanzer des Rabauken</value>
+  </data>
+  <data name="Armor_Body_CrimsonGuard" xml:space="preserve">
+    <value>Blutroter Schutzpanzer</value>
+  </data>
+  <data name="Armor_Body_Engineer" xml:space="preserve">
+    <value>Körperpanzer des Technikers</value>
+  </data>
+  <data name="Armor_Body_Explorer" xml:space="preserve">
+    <value>Tunika des Sphärenwandlers</value>
+  </data>
+  <data name="Armor_Body_FaeRoyalGuard" xml:space="preserve">
+    <value>Königlicher Brustschutz der Fae</value>
+  </data>
+  <data name="Armor_Body_Gunslinger" xml:space="preserve">
+    <value>Lederweste des Westernhelden</value>
+  </data>
+  <data name="Armor_Body_Handler" xml:space="preserve">
+    <value>Kleidung des Trainers</value>
+  </data>
+  <data name="Armor_Body_Hunter" xml:space="preserve">
+    <value>Gewand des Nachtschrats</value>
+  </data>
+  <data name="Armor_Body_Invader" xml:space="preserve">
+    <value>Zweigartiger Brustpanzer</value>
+  </data>
+  <data name="Armor_Body_Invoker" xml:space="preserve">
+    <value>Mantel des Schülers</value>
+  </data>
+  <data name="Armor_Body_Leto2" xml:space="preserve">
+    <value>Letos Rüstung Typ II</value>
+  </data>
+  <data name="Armor_Body_Medic" xml:space="preserve">
+    <value>Mantel des Frontsanitäters</value>
+  </data>
+  <data name="Armor_Body_NerudWarrior" xml:space="preserve">
+    <value>Phetyr-Fahrwerk</value>
+  </data>
+  <data name="Armor_Body_RedWidow" xml:space="preserve">
+    <value>Gewand der Roten Witwe</value>
+  </data>
+  <data name="Armor_Body_Ritualist" xml:space="preserve">
+    <value>Mantel des Fanatikers</value>
+  </data>
+  <data name="Armor_Body_SpaceWorker" xml:space="preserve">
+    <value>Schutzanzug des Weltraumarbeiters</value>
+  </data>
+  <data name="Armor_Body_Summoner" xml:space="preserve">
+    <value>Geknüpfter Brustkäfig</value>
+  </data>
+  <data name="Armor_Body_Warden" xml:space="preserve">
+    <value>Nanoplattierte Gewänder</value>
   </data>
   <data name="Armor_Challenger" xml:space="preserve">
     <value>Rabauke</value>
@@ -406,11 +472,224 @@
   <data name="Armor_Gloves" xml:space="preserve">
     <value>Handschuhe</value>
   </data>
+  <data name="Armor_Gloves_Alchemist" xml:space="preserve">
+    <value>Handschuhe des Akademikers</value>
+  </data>
+  <data name="Armor_Gloves_Archon" xml:space="preserve">
+    <value>Handschuhe des Labyrinths</value>
+  </data>
+  <data name="Armor_Gloves_Army" xml:space="preserve">
+    <value>Kampfhandschuhe</value>
+  </data>
+  <data name="Armor_Gloves_Challenger" xml:space="preserve">
+    <value>Handschuhe des Rabauken</value>
+  </data>
+  <data name="Armor_Gloves_CrimsonGuard" xml:space="preserve">
+    <value>Blutrote Schutzhandschuhe</value>
+  </data>
+  <data name="Armor_Gloves_Engineer" xml:space="preserve">
+    <value>Handschuhe des Technikers</value>
+  </data>
+  <data name="Armor_Gloves_Explorer" xml:space="preserve">
+    <value>Handschuhe des Sphärenwandlers</value>
+  </data>
+  <data name="Armor_Gloves_FaeRoyalGuard" xml:space="preserve">
+    <value>Königliche Armschienen der Fae</value>
+  </data>
+  <data name="Armor_Gloves_Gunslinger" xml:space="preserve">
+    <value>Armschienen des Westernhelden</value>
+  </data>
+  <data name="Armor_Gloves_Handler" xml:space="preserve">
+    <value>Armschienen des Trainers</value>
+  </data>
+  <data name="Armor_Gloves_Hunter" xml:space="preserve">
+    <value>Handschuhe des Nachtschrats</value>
+  </data>
+  <data name="Armor_Gloves_Invader" xml:space="preserve">
+    <value>Zweigartige Armschienen</value>
+  </data>
+  <data name="Armor_Gloves_Invoker" xml:space="preserve">
+    <value>Armschienen des Schülers</value>
+  </data>
+  <data name="Armor_Gloves_Leto2" xml:space="preserve">
+    <value>Letos Handschuhe Typ II</value>
+  </data>
+  <data name="Armor_Gloves_Medic" xml:space="preserve">
+    <value>Handschuhe des Frontsanitäters</value>
+  </data>
+  <data name="Armor_Gloves_NerudWarrior" xml:space="preserve">
+    <value>Phetyr-Brecher</value>
+  </data>
+  <data name="Armor_Gloves_RedWidow" xml:space="preserve">
+    <value>Armschienen der Roten Witwe</value>
+  </data>
+  <data name="Armor_Gloves_Ritualist" xml:space="preserve">
+    <value>Wickel des Fanatikers</value>
+  </data>
+  <data name="Armor_Gloves_SpaceWorker" xml:space="preserve">
+    <value>Handschuhe des Weltraumarbeiters</value>
+  </data>
+  <data name="Armor_Gloves_Summoner" xml:space="preserve">
+    <value>Geknüpfte Handschuhe</value>
+  </data>
+  <data name="Armor_Gloves_Warden" xml:space="preserve">
+    <value>Nanoplattierte Hände</value>
+  </data>
   <data name="Armor_Head" xml:space="preserve">
     <value>Kopf</value>
   </data>
+  <data name="Armor_Head_Alchemist" xml:space="preserve">
+    <value>Hut des Akademikers</value>
+  </data>
+  <data name="Armor_Head_Archon" xml:space="preserve">
+    <value>Kopfplatte des Labyrinths</value>
+  </data>
+  <data name="Armor_Head_Army" xml:space="preserve">
+    <value>Kampfhelm</value>
+  </data>
+  <data name="Armor_Head_BloodlessCrown" xml:space="preserve">
+    <value>Krone des Blutlosen</value>
+  </data>
+  <data name="Armor_Head_Challenger" xml:space="preserve">
+    <value>Helm des Rabauken</value>
+  </data>
+  <data name="Armor_Head_CrimsonGuard" xml:space="preserve">
+    <value>Blutrote Schutzhaube</value>
+  </data>
+  <data name="Armor_Head_Engineer" xml:space="preserve">
+    <value>Helm des Technikers</value>
+  </data>
+  <data name="Armor_Head_Explorer" xml:space="preserve">
+    <value>Barett des Sphärenwandlers</value>
+  </data>
+  <data name="Armor_Head_FaeRoyalGuard" xml:space="preserve">
+    <value>Königliche Kopfbedeckung der Fae</value>
+  </data>
+  <data name="Armor_Head_Gunslinger" xml:space="preserve">
+    <value>Hut des Westernhelden</value>
+  </data>
+  <data name="Armor_Head_Handler" xml:space="preserve">
+    <value>Kappe des Trainers</value>
+  </data>
+  <data name="Armor_Head_Hunter" xml:space="preserve">
+    <value>Kapuze des Nachtschrats</value>
+  </data>
+  <data name="Armor_Head_Invader" xml:space="preserve">
+    <value>Zweigartige Maske</value>
+  </data>
+  <data name="Armor_Head_Invoker" xml:space="preserve">
+    <value>Kopfbedeckung des Schülers</value>
+  </data>
+  <data name="Armor_Head_Leto2" xml:space="preserve">
+    <value>Letos Helm Typ II</value>
+  </data>
+  <data name="Armor_Head_LodestoneCrown" xml:space="preserve">
+    <value>Magnetsteinkrone</value>
+  </data>
+  <data name="Armor_Head_Medic" xml:space="preserve">
+    <value>Maske des Frontsanitäters</value>
+  </data>
+  <data name="Armor_Head_MudtoothsHat" xml:space="preserve">
+    <value>Matschzahns Hut</value>
+  </data>
+  <data name="Armor_Head_NerudWarrior" xml:space="preserve">
+    <value>Phetyr-Sensor</value>
+  </data>
+  <data name="Armor_Head_PilotsHelm" xml:space="preserve">
+    <value>Helm des Navigators</value>
+  </data>
+  <data name="Armor_Head_RedPrince" xml:space="preserve">
+    <value>Krone des Roten Prinzen</value>
+  </data>
+  <data name="Armor_Head_RedWidow" xml:space="preserve">
+    <value>Haube der Roten Witwe</value>
+  </data>
+  <data name="Armor_Head_Ritualist" xml:space="preserve">
+    <value>Hut des Fanatikers</value>
+  </data>
+  <data name="Armor_Head_SpaceWorker" xml:space="preserve">
+    <value>Maske des Weltraumarbeiters</value>
+  </data>
+  <data name="Armor_Head_Summoner" xml:space="preserve">
+    <value>Geknüpfter Helm</value>
+  </data>
+  <data name="Armor_Head_TopHat" xml:space="preserve">
+    <value>Eleganter Hut</value>
+  </data>
+  <data name="Armor_Head_TrueCrimsonCrown" xml:space="preserve">
+    <value>Blutrote Krone der Ehrlichkeit</value>
+  </data>
+  <data name="Armor_Head_Warden" xml:space="preserve">
+    <value>Nanoplattierter Transmitter</value>
+  </data>
+  <data name="Armor_Head_WeldingGoggles" xml:space="preserve">
+    <value>Schweißerbrille</value>
+  </data>
   <data name="Armor_Legs" xml:space="preserve">
     <value>Beine</value>
+  </data>
+  <data name="Armor_Legs_Alchemist" xml:space="preserve">
+    <value>Hose des Akademikers</value>
+  </data>
+  <data name="Armor_Legs_Archon" xml:space="preserve">
+    <value>Stiefel des Labyrinths</value>
+  </data>
+  <data name="Armor_Legs_Army" xml:space="preserve">
+    <value>Kampfhosen</value>
+  </data>
+  <data name="Armor_Legs_Challenger" xml:space="preserve">
+    <value>Stiefel des Rabauken</value>
+  </data>
+  <data name="Armor_Legs_CrimsonGuard" xml:space="preserve">
+    <value>Blutroter Eisenschuh</value>
+  </data>
+  <data name="Armor_Legs_Engineer" xml:space="preserve">
+    <value>Beinschienen des Technikers</value>
+  </data>
+  <data name="Armor_Legs_Explorer" xml:space="preserve">
+    <value>Beinkleider des Sphärenwandlers</value>
+  </data>
+  <data name="Armor_Legs_FaeRoyalGuard" xml:space="preserve">
+    <value>Königliche Beinschienen der Fae</value>
+  </data>
+  <data name="Armor_Legs_Gunslinger" xml:space="preserve">
+    <value>Stiefel des Westernhelden</value>
+  </data>
+  <data name="Armor_Legs_Handler" xml:space="preserve">
+    <value>Arbeitsstiefel des Trainers</value>
+  </data>
+  <data name="Armor_Legs_Hunter" xml:space="preserve">
+    <value>Hose des Nachtschrats</value>
+  </data>
+  <data name="Armor_Legs_Invader" xml:space="preserve">
+    <value>Zweigartige Beinlinge</value>
+  </data>
+  <data name="Armor_Legs_Invoker" xml:space="preserve">
+    <value>Beinschienen des Schülers</value>
+  </data>
+  <data name="Armor_Legs_Leto2" xml:space="preserve">
+    <value>Letos Beinpanzer Typ II</value>
+  </data>
+  <data name="Armor_Legs_Medic" xml:space="preserve">
+    <value>Hose des Frontsanitäters</value>
+  </data>
+  <data name="Armor_Legs_NerudWarrior" xml:space="preserve">
+    <value>Phetyr-Lokomotor</value>
+  </data>
+  <data name="Armor_Legs_RedWidow" xml:space="preserve">
+    <value>Beinlinge der Roten Witwe</value>
+  </data>
+  <data name="Armor_Legs_Ritualist" xml:space="preserve">
+    <value>Meeresstiefel des Fanatikers</value>
+  </data>
+  <data name="Armor_Legs_SpaceWorker" xml:space="preserve">
+    <value>Beinschutz des Weltraumarbeiters</value>
+  </data>
+  <data name="Armor_Legs_Summoner" xml:space="preserve">
+    <value>Geknüpfte Beinschienen</value>
+  </data>
+  <data name="Armor_Legs_Warden" xml:space="preserve">
+    <value>Nanoplattierter Gürtel</value>
   </data>
   <data name="Armor_Leto2" xml:space="preserve">
     <value>Letos Rüstung Typ II</value>
@@ -593,7 +872,7 @@
     <value>Ingenieur</value>
   </data>
   <data name="Engrams" xml:space="preserve">
-    <value>Engramme</value>
+    <value>Engramm</value>
   </data>
   <data name="EtherealManor" xml:space="preserve">
     <value>Ätherisches Herrenhaus</value>
@@ -632,7 +911,7 @@
     <value>Verlassenes Quartier</value>
   </data>
   <data name="Gems" xml:space="preserve">
-    <value>Umwandlungen</value>
+    <value>Umwandlung</value>
   </data>
   <data name="GildedChambers" xml:space="preserve">
     <value>Vergoldete Kammern</value>
@@ -2030,7 +2309,7 @@
     <value>Band des Wissens</value>
   </data>
   <data name="Traits" xml:space="preserve">
-    <value>Eigenschaften</value>
+    <value>Eigenschaft</value>
   </data>
   <data name="Trait_Affliction" xml:space="preserve">
     <value>Heimsuchung</value>
@@ -2162,7 +2441,7 @@
     <value>Station 13</value>
   </data>
   <data name="Weapons" xml:space="preserve">
-    <value>Waffen</value>
+    <value>Waffe</value>
   </data>
   <data name="Weapon_AbyssalHook" xml:space="preserve">
     <value>Abgrundtiefer Haken</value>
