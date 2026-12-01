@@ -16,20 +16,27 @@ using Microsoft.Win32;
 //      text matches the resx English value (exact, or a near match to tolerate typos).
 //   2. Otherwise, look up the resx English value in the English locres (exact match after normalizing).
 //   3. Translate that localization key with each language's Remnant2.locres.
+// An entry whose comment pins it to a localization key ("loc:[namespace]key") skips steps 1 and 2.
+// --pin-locations adds those pins for location names, using the keys saved with zone labels.
 
 var opts = Options.Parse(args);
 if (opts == null) return 1;
+
+var localesDir = opts.LocalesDir ?? FindLocalesDir();
+if (localesDir == null || !File.Exists(Path.Combine(localesDir, "GameStrings.resx")))
+{
+    Console.Error.WriteLine("Could not find RemnantSaveGuardian/locales/GameStrings.resx. Pass --locales <folder>.");
+    return 1;
+}
+if (opts.PinSaveDirs.Count > 0)
+{
+    return PinLocations(opts.PinSaveDirs, localesDir, opts.DryRun);
+}
 
 var paksDir = FindPaksDir(opts.GameDir);
 if (paksDir == null)
 {
     Console.Error.WriteLine("Could not find the Remnant 2 Paks folder. Pass --game <Remnant2 install folder>.");
-    return 1;
-}
-var localesDir = opts.LocalesDir ?? FindLocalesDir();
-if (localesDir == null || !File.Exists(Path.Combine(localesDir, "GameStrings.resx")))
-{
-    Console.Error.WriteLine("Could not find RemnantSaveGuardian/locales/GameStrings.resx. Pass --locales <folder>.");
     return 1;
 }
 Console.WriteLine($"Game paks: {paksDir}");
@@ -83,7 +90,9 @@ var assetsByName = provider.Files.Keys
 
 // ---- Resolve each resx entry to localization keys ----------------------------------------------------
 var neutralPath = Path.Combine(localesDir, "GameStrings.resx");
-var neutral = ReadStrings(XDocument.Load(neutralPath));
+var neutralDoc = XDocument.Load(neutralPath);
+var neutral = ReadStrings(neutralDoc);
+var pins = ReadPins(neutralDoc);
 
 // The app looks strings up by the game's asset names, and resx lookups are case-sensitive. If a key
 // matches a game asset except for case (e.g. Ring_LighthouseKeepersRing vs the game's
@@ -121,8 +130,15 @@ foreach (var (name, english) in neutral)
 
     Resolution? r = null;
 
+    // 0. Pinned to a localization key.
+    if (pins.TryGetValue(name, out var pin))
+    {
+        if (en.ContainsKey(pin)) r = new Resolution(new() { pin }, "pinned");
+        else Console.WriteLine($"Pinned key [{pin.Ns}]{pin.Key} for {name} is not in the game's English text; matching by name instead.");
+    }
+
     // 1. Asset with the same name as the key.
-    if (assetsByName.TryGetValue(name, out var assetPaths))
+    if (r == null && assetsByName.TryGetValue(name, out var assetPaths))
     {
         var candidates = new HashSet<(string, string)>();
         foreach (var path in assetPaths)
@@ -224,7 +240,7 @@ foreach (var file in resxFiles)
 var ok = report.Count(l => l.Contains("\tok\t"));
 var unresolved = report.Where(l => l.Contains("\tunresolved\t")).Select(l => l.Split('\t')[0]).ToList();
 Console.WriteLine();
-Console.WriteLine($"Resolved {ok} of {neutral.Count} entries ({report.Count(l => l.Contains("\tskipped\t"))} placeholders skipped, {unresolved.Count} unresolved).");
+Console.WriteLine($"Resolved {ok} of {neutral.Count} entries ({report.Count(l => l.Contains("\tpinned\t"))} by pinned key, {report.Count(l => l.Contains("\tskipped\t"))} placeholders skipped, {unresolved.Count} unresolved).");
 foreach (var s in summary) Console.WriteLine("  " + s);
 if (unresolved.Count > 0) Console.WriteLine($"Unresolved: {string.Join(", ", unresolved)}");
 if (opts.ReportPath != null)
@@ -236,6 +252,139 @@ if (opts.DryRun) Console.WriteLine("Dry run: no files written.");
 return 0;
 
 // ==================================================================================================
+
+// Pins location entries in the neutral GameStrings.resx to the game's localization keys. Every zone
+// in a world save has its label saved as an FText, which carries the localization key the game shows
+// it with; the app looks the label up by LocationKeys.FromName(label). Locations not in the resx yet
+// are added with their English name. game.json locations that are spelled differently from any
+// label (e.g. "Dark Conduit") are pinned too when their English text is exactly a label's.
+static int PinLocations(List<string> saveDirs, string localesDir, bool dryRun)
+{
+    var found = new Dictionary<string, Dictionary<(string Ns, string Key), string>>(StringComparer.Ordinal);
+    var files = 0;
+    foreach (var dir in saveDirs)
+    {
+        foreach (var file in Directory.EnumerateFiles(dir, "save_*.*").Where(f => !f.EndsWith(".txt", StringComparison.OrdinalIgnoreCase)))
+        {
+            try
+            {
+                var world = RemnantSaveGuardian.Saves.WorldSave.Load(file);
+                files++;
+                foreach (var tree in new[] { world.Campaign, world.Adventure })
+                {
+                    if (tree == null) continue;
+                    foreach (var zone in tree.Zones)
+                    {
+                        var text = zone.LabelText;
+                        if (text == null || text.HistoryType != 0 || string.IsNullOrWhiteSpace(text.Value) || string.IsNullOrEmpty(text.Key)) continue;
+                        var name = RemnantSaveGuardian.LocationKeys.FromName(text.Value);
+                        if (!found.TryGetValue(name, out var keys)) found[name] = keys = new();
+                        keys[(text.Namespace ?? "", text.Key)] = text.Value.Trim();
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.Error.WriteLine($"Skipping {file}: {ex.Message}");
+            }
+        }
+    }
+    Console.WriteLine($"Read {files} world saves: {found.Count} distinct zone labels.");
+
+    var neutralPath = Path.Combine(localesDir, "GameStrings.resx");
+    var doc = XDocument.Load(neutralPath, LoadOptions.PreserveWhitespace);
+    var dataByName = doc.Root!.Elements("data").Where(d => d.Attribute("type") == null)
+        .ToDictionary(d => (string)d.Attribute("name")!, StringComparer.Ordinal);
+    int pinned = 0, added = 0, unchanged = 0;
+    var problems = new List<string>();
+    var pinByText = new Dictionary<string, (string Ns, string Key)>(StringComparer.Ordinal);
+
+    void Pin(XElement data, (string Ns, string Key) key)
+    {
+        var comment = data.Element("comment");
+        if (comment != null) comment.Value = FormatPin(key);
+        else
+        {
+            var value = data.Element("value")!;
+            var indent = value.PreviousNode is XText ws && string.IsNullOrWhiteSpace(ws.Value) ? ws.Value : "\n    ";
+            value.AddAfterSelf(new XText(indent), new XElement("comment", FormatPin(key)));
+        }
+    }
+
+    foreach (var (name, keys) in found.OrderBy(f => f.Key, StringComparer.Ordinal))
+    {
+        if (keys.Count > 1)
+        {
+            problems.Add($"{name}: saved with several keys ({string.Join(", ", keys.Keys.Select(FormatPin))}); not pinned");
+            continue;
+        }
+        var (key, text) = keys.First();
+        pinByText[text] = key;
+        if (!dataByName.TryGetValue(name, out var data))
+        {
+            InsertSorted(doc.Root!, name, text, FormatPin(key));
+            added++;
+            continue;
+        }
+        var existing = ParsePin((string?)data.Element("comment"));
+        if (existing == key) { unchanged++; continue; }
+        if (existing != null)
+        {
+            problems.Add($"{name}: already pinned to {FormatPin(existing.Value)}, saves use {FormatPin(key)}; left as is");
+            continue;
+        }
+        var english = ((string?)data.Element("value") ?? "").Trim();
+        if (english != text)
+        {
+            problems.Add($"{name}: English is \"{english}\" but the game calls the zone \"{text}\"; not pinned");
+            continue;
+        }
+        Pin(data, key);
+        pinned++;
+    }
+
+    // game.json names for places whose zone label is spelled differently.
+    var gameJson = Path.Combine(localesDir, "..", "game.json");
+    if (File.Exists(gameJson))
+    {
+        var subLocations = System.Text.Json.Nodes.JsonNode.Parse(File.ReadAllText(gameJson))?["subLocations"]?.AsObject();
+        var names = subLocations?.SelectMany(w => w.Value!.AsObject().Select(kv => kv.Value!.ToString())) ?? Enumerable.Empty<string>();
+        foreach (var name in names.Select(RemnantSaveGuardian.LocationKeys.FromName).Distinct(StringComparer.Ordinal).Order(StringComparer.Ordinal))
+        {
+            if (found.ContainsKey(name) || !dataByName.TryGetValue(name, out var data) || data.Element("comment") != null) continue;
+            if (pinByText.TryGetValue(((string?)data.Element("value") ?? "").Trim(), out var key))
+            {
+                Pin(data, key);
+                pinned++;
+            }
+        }
+    }
+
+    Console.WriteLine($"Pinned {pinned}, added {added} new locations, {unchanged} already pinned.");
+    foreach (var p in problems) Console.WriteLine("  " + p);
+    if (added > 0) Console.WriteLine("New entries were added: update GameStrings.Designer.cs to match, or let Visual Studio regenerate it.");
+    if ((pinned > 0 || added > 0) && !dryRun) SaveResx(doc, neutralPath);
+    if (dryRun) Console.WriteLine("Dry run: no files written.");
+    return 0;
+}
+
+static string FormatPin((string Ns, string Key) key) => $"loc:[{key.Ns}]{key.Key}";
+
+static (string Ns, string Key)? ParsePin(string? comment)
+{
+    var m = System.Text.RegularExpressions.Regex.Match(comment ?? "", @"^\s*loc:\[(?<ns>[^\]]*)\](?<key>\S+)\s*$");
+    return m.Success ? (m.Groups["ns"].Value, m.Groups["key"].Value) : null;
+}
+
+// Localization keys that entries of the neutral resx are pinned to with a "loc:[namespace]key" comment.
+static Dictionary<string, (string Ns, string Key)> ReadPins(XDocument doc)
+{
+    var pins = new Dictionary<string, (string Ns, string Key)>(StringComparer.Ordinal);
+    foreach (var d in doc.Root!.Elements("data"))
+        if (ParsePin((string?)d.Element("comment")) is { } pin)
+            pins[(string)d.Attribute("name")!] = pin;
+    return pins;
+}
 
 // Finds localization keys referenced in a cooked asset by scanning for serialized ASCII FStrings
 // (int32 length incl. null terminator, then the bytes) that are keys in the English locres.
@@ -334,12 +483,14 @@ static int RemoveDuplicates(XElement root, Dictionary<string, string> canonicalK
 
 // Inserts a new <data> entry before the first existing entry that sorts after it, reusing the
 // indentation in front of the neighbouring entry so existing lines are left untouched.
-static void InsertSorted(XElement root, string name, string text)
+static void InsertSorted(XElement root, string name, string text, string? comment = null)
 {
     var el = new XElement("data",
         new XAttribute("name", name),
         new XAttribute(XNamespace.Xml + "space", "preserve"),
-        "\n    ", new XElement("value", text), "\n  ");
+        "\n    ", new XElement("value", text));
+    if (comment != null) el.Add("\n    ", new XElement("comment", comment));
+    el.Add("\n  ");
     var datas = root.Elements("data").Where(d => d.Attribute("type") == null).ToList();
     var next = datas.FirstOrDefault(d => string.Compare((string)d.Attribute("name")!, name, StringComparison.OrdinalIgnoreCase) > 0);
     var neighbour = next ?? datas.LastOrDefault();
@@ -413,6 +564,7 @@ class Options
     public string AesKey = "";
     public string? GameDir, LocalesDir, ReportPath;
     public bool DryRun, KeepExisting, SkipEnglish;
+    public List<string> PinSaveDirs = new();
 
     public static Options? Parse(string[] args)
     {
@@ -430,13 +582,14 @@ class Options
                 case "--dry-run": o.DryRun = true; break;
                 case "--keep-existing": o.KeepExisting = true; break;
                 case "--skip-english": o.SkipEnglish = true; break;
+                case "--pin-locations": o.PinSaveDirs.Add(Next()); break;
                 default:
                     Console.Error.WriteLine($"Unknown argument {args[i]}");
                     Usage();
                     return null;
             }
         }
-        if (string.IsNullOrWhiteSpace(o.AesKey))
+        if (string.IsNullOrWhiteSpace(o.AesKey) && o.PinSaveDirs.Count == 0)
         {
             Console.Error.WriteLine("No AES key. Set REMNANT2_AES_KEY or pass --aes / --aes-file.");
             Usage();
@@ -455,5 +608,8 @@ class Options
           --keep-existing      Only fill in missing translations; never overwrite
           --skip-english       Leave the neutral (English) GameStrings.resx alone
           --dry-run            Don't write any files
+          --pin-locations <dir>  Instead of translating, pin location entries to the localization
+                               keys saved with zone labels in this save folder (repeatable; no AES
+                               key or game install needed)
         """);
 }

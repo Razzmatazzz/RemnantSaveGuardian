@@ -28,13 +28,41 @@ dotnet run --project tools/GameStringsGenerator -- --aes-file aes.key --report g
 | `--keep-existing` | Only add missing translations; never overwrite existing ones |
 | `--skip-english` | Don't touch the neutral (English) `GameStrings.resx` |
 | `--dry-run` | Print the summary without writing files |
+| `--pin-locations <dir>` | Instead of translating, pin location entries to the game's keys from the saves in this folder (repeatable; see below) |
 
 Review the result with `git diff` before committing.
+
+### Pinning locations
+
+Every zone in a world save stores its name as an `FText`, which includes the game's own
+localization key for it. Pinning copies that key into the entry's comment in `GameStrings.resx`:
+
+```xml
+<data name="TheGreatBole" xml:space="preserve">
+  <value>The Great Bole</value>
+  <comment>loc:[]27B1F166401A1E65EB8F21AF34BD5B88</comment>
+</data>
+```
+
+A pinned entry is translated with exactly that key (report method `pinned`) instead of being matched
+by name or English text. Pinning needs neither the AES key nor the game, only save files:
+
+```bash
+dotnet run --project tools/GameStringsGenerator -- --pin-locations "%USERPROFILE%/Saved Games/Remnant2/Steam/<id>"
+```
+
+It reads every `save_*` file and backup in the folder. Locations missing from `GameStrings.resx` are
+added with their English name (update `GameStrings.Designer.cs` afterwards), and `game.json` names
+that are spelled differently from the save's (e.g. "Dark Conduit") are pinned when their English
+text is exactly a zone's name. An entry whose English differs from the zone's name is reported and
+left unpinned, since its key may also name something else (e.g. `AlepsisTaura` is the boss too).
+Saves only contain the zones a world rolled, so pinning from more saves covers more locations.
 
 ## How it works
 
 The neutral `GameStrings.resx` (English) is the list of entries. For each one:
 
+0. **Pinned key.** If the entry's comment is `loc:[namespace]key`, that key is used. Method: `pinned`.
 1. **Asset match.** If a game asset has the same file name as the resx key (for example
    `Amulet_AbrasiveWhetstone.uasset`), the tool scans its raw bytes for localization keys and
    picks the one whose English text matches the resx value. A small edit distance is allowed here,
@@ -62,9 +90,9 @@ Each run also tidies the files:
 Keys that aren't in the English file can't be checked this way, so every key a translation uses
 should also be in `GameStrings.resx`. Location names (`game.json` `subLocations` values, or names read
 from the save file) are looked up by a key made from the English name: each word capitalized, with
-spaces and punctuation removed (`GameInfo.LocationKey`), e.g. "Tower of the Unseen" →
-`TowerOfTheUnseen`. When a new location appears, add that key to `GameStrings.resx` with its English
-name and this tool can fill in the translations.
+spaces and punctuation removed (`LocationKeys.FromName`), e.g. "Tower of the Unseen" →
+`TowerOfTheUnseen`. When a new location appears, run `--pin-locations` on a save that has it: that
+adds the key with its English name and pins it, and the next run fills in the translations.
 
 Entries whose English value contains `{placeholders}` are skipped. Entries the game has no text for,
 or that can't be matched (mostly location and event names the app made up), keep their

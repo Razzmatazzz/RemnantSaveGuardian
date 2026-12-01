@@ -1028,7 +1028,7 @@ namespace RemnantSaveGuardian
                             currentSublocation = GameInfo.SubLocations[eventMatch.EventName];
                         } else if (currentMainLocation == null)
                         {
-                            currentSublocation = GameInfo.LocationKey(area.LocationName);
+                            currentSublocation = LocationKeys.FromName(area.LocationName);
                         }
                         if (currentSublocation == "ConsecratedThrone"|| currentSublocation == "ForgottenNull")
                         {

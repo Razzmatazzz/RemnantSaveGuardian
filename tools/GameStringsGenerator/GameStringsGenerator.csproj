@@ -17,4 +17,10 @@
     <PackageReference Include="CUE4Parse" Version="1.2.2.202611" />
   </ItemGroup>
 
+  <!-- The app's save parser and location keys, for pinning location names (pin-locations option). -->
+  <ItemGroup>
+    <Compile Include="..\..\RemnantSaveGuardian\Saves\*.cs" Link="App\Saves\%(Filename)%(Extension)" />
+    <Compile Include="..\..\RemnantSaveGuardian\LocationKeys.cs" Link="App\LocationKeys.cs" />
+  </ItemGroup>
+
 </Project>

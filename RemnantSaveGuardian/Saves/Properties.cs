@@ -55,6 +55,7 @@ namespace RemnantSaveGuardian.Saves
         public IEnumerable<T> GetArray<T>(string name) => GetValue<ArrayValue>(name)?.Items.OfType<T>() ?? Enumerable.Empty<T>();
 
         public int? GetInt(string name) => Get(name)?.Value is int v ? v : null;
+        public TextValue? GetText(string name) => Get(name)?.Value as TextValue;
         public string? GetString(string name) => Get(name)?.Value switch
         {
             string s => s,
@@ -125,17 +126,21 @@ namespace RemnantSaveGuardian.Saves
         public override string ToString() => $"Map<{KeyType},{ValueType}>[{Entries.Count}]";
     }
 
-    /// <summary>FText; only the displayable string is kept.</summary>
+    /// <summary>FText: its displayable string, plus the game's localization namespace and key when it has them.</summary>
     public sealed class TextValue
     {
-        public TextValue(sbyte historyType, string? key, string? value)
+        public TextValue(sbyte historyType, string? ns, string? key, string? value)
         {
             HistoryType = historyType;
+            Namespace = ns;
             Key = key;
             Value = value;
         }
 
         public sbyte HistoryType { get; }
+        /// <summary>Localization namespace (often empty) for base texts; null otherwise.</summary>
+        public string? Namespace { get; }
+        /// <summary>Localization key for base texts; null otherwise.</summary>
         public string? Key { get; }
         public string? Value { get; }
         public override string ToString() => Value ?? "";
@@ -323,14 +328,14 @@ namespace RemnantSaveGuardian.Saves
                 case -1: // None
                     {
                         bool hasCultureInvariantString = _r.ReadInt32() != 0;
-                        return new TextValue(historyType, null, hasCultureInvariantString ? _r.ReadFString() : null);
+                        return new TextValue(historyType, null, null, hasCultureInvariantString ? _r.ReadFString() : null);
                     }
                 case 0: // Base: namespace, key, source string
                     {
-                        _r.ReadFString();
+                        string ns = _r.ReadFString();
                         string key = _r.ReadFString();
                         string source = _r.ReadFString();
-                        return new TextValue(historyType, key, source);
+                        return new TextValue(historyType, ns, key, source);
                     }
                 default:
                     return null; // other history types are kept raw

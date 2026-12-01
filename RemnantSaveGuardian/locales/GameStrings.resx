@@ -125,6 +125,7 @@
   </data>
   <data name="AbyssalRift" xml:space="preserve">
     <value>Abyssal Rift</value>
+    <comment>loc:[]1F9B18454C021C063F5031AFFA23BF9C</comment>
   </data>
   <data name="Alchemist" xml:space="preserve">
     <value>Alchemist</value>
@@ -410,9 +411,11 @@
   </data>
   <data name="AshenWasteland" xml:space="preserve">
     <value>Ashen Wasteland</value>
+    <comment>loc:[]F903D1D642FCF66E775FE48267D82E8F</comment>
   </data>
   <data name="AstropathsRespite" xml:space="preserve">
     <value>Astropath's Respite</value>
+    <comment>loc:[]17BBCE414773D41F7FA4A190F6492D4D</comment>
   </data>
   <data name="Asylum" xml:space="preserve">
     <value>Asylum</value>
@@ -434,15 +437,18 @@
   </data>
   <data name="BeatificGallery" xml:space="preserve">
     <value>Beatific Gallery</value>
+    <comment>loc:[]2A08BBDC43BB25028D3AAFB5AD477377</comment>
   </data>
   <data name="BeatificPalace" xml:space="preserve">
     <value>Beatific Palace</value>
+    <comment>loc:[]101A9138470412C99E64E08767AE0755</comment>
   </data>
   <data name="BlackAndWhite" xml:space="preserve">
     <value>The Flames</value>
   </data>
   <data name="BlackenedCitadel" xml:space="preserve">
     <value>Blackened Citadel</value>
+    <comment>loc:[]D7586E2C4D3653F0D390CABB9FA20419</comment>
   </data>
   <data name="BlackHole" xml:space="preserve">
     <value>Gravity Anomaly</value>
@@ -467,21 +473,25 @@
   </data>
   <data name="BriellasReverie" xml:space="preserve">
     <value>Briella's Reverie</value>
+    <comment>loc:[]10C7D48B4F9283FC4B699E9994F59C26</comment>
   </data>
   <data name="BrocwitheQuarter" xml:space="preserve">
     <value>Brocwithe Quarter</value>
+    <comment>loc:[]F83939DB430BD61A129AEBA6701B7087</comment>
   </data>
   <data name="BrokenTomb" xml:space="preserve">
     <value>The Weald Stalker/The Gnarled Archer</value>
   </data>
   <data name="ButchersQuarter" xml:space="preserve">
     <value>Butcher's Quarter</value>
+    <comment>loc:[]857FFAE9465DCE33101D7689C739D1FE</comment>
   </data>
   <data name="Cass" xml:space="preserve">
     <value>Cass</value>
   </data>
   <data name="CathedralOfOmens" xml:space="preserve">
     <value>Cathedral of Omens</value>
+    <comment>loc:[]1BDBF1054DC5E18477A44B832732516D</comment>
   </data>
   <data name="CathedralOfSeasons" xml:space="preserve">
     <value>Cathedral of Omens</value>
@@ -500,18 +510,22 @@
   </data>
   <data name="ConsecratedThrone" xml:space="preserve">
     <value>Consecrated Throne</value>
+    <comment>loc:[]3F64D1784D304C00CA419EA7CD1C3C88</comment>
   </data>
   <data name="CorruptedHarbor" xml:space="preserve">
     <value>Corrupted Harbor</value>
+    <comment>loc:[]EFEAB71F462414CB5E7B91A91740D81F</comment>
   </data>
   <data name="CottonsKiln" xml:space="preserve">
     <value>Cotton's Kiln</value>
   </data>
   <data name="CouncilChamber" xml:space="preserve">
     <value>Council Chamber</value>
+    <comment>loc:[]086658744BB94D4692560B9C375968F2</comment>
   </data>
   <data name="CouncilTribunal" xml:space="preserve">
     <value>Council Tribunal</value>
+    <comment>loc:[]06A977BC4D10AF22EBAACE8007FE4C9A</comment>
   </data>
   <data name="CrimsonHarvest" xml:space="preserve">
     <value>The Burning</value>
@@ -521,6 +535,7 @@
   </data>
   <data name="DarkConduit" xml:space="preserve">
     <value>The Dark Conduit</value>
+    <comment>loc:[]18E79FE945A17858E9FBB287BD3566D5</comment>
   </data>
   <data name="DerelictLighthouse" xml:space="preserve">
     <value>Derelict Lighthouse</value>
@@ -557,6 +572,7 @@
   </data>
   <data name="EndairasEnd" xml:space="preserve">
     <value>Endaira's End</value>
+    <comment>loc:[]C2B758DB451BB33200C44BB4C0024E13</comment>
   </data>
   <data name="Engineer" xml:space="preserve">
     <value>Engineer</value>
@@ -566,6 +582,7 @@
   </data>
   <data name="EtherealManor" xml:space="preserve">
     <value>Ethereal Manor</value>
+    <comment>loc:[]D1AB7F534FBBDB64EA304B9ABA1A2920</comment>
   </data>
   <data name="Explorer" xml:space="preserve">
     <value>Explorer</value>
@@ -605,18 +622,22 @@
   </data>
   <data name="ForgottenField" xml:space="preserve">
     <value>Forgotten Field</value>
+    <comment>loc:[]F19708564642C04175299F9F0BFF20CC</comment>
   </data>
   <data name="ForgottenNull" xml:space="preserve">
     <value>Forgotten Null</value>
+    <comment>loc:[]47207196437AF2F69AD225A8E899F2AA</comment>
   </data>
   <data name="ForgottenPrison" xml:space="preserve">
     <value>Forgotten Prison</value>
+    <comment>loc:[]CF99AB0B45DEEB52CD859CB74ABFE81E</comment>
   </data>
   <data name="ForlornCoast" xml:space="preserve">
     <value>Forlorn Coast</value>
   </data>
   <data name="ForsakenQuarter" xml:space="preserve">
     <value>Forsaken Quarter</value>
+    <comment>loc:[]52E585C44CAC472F5F8D9389FFED43A4</comment>
   </data>
   <data name="Gems" xml:space="preserve">
     <value>Mutators</value>
@@ -641,6 +662,7 @@
   </data>
   <data name="HarvestersReach" xml:space="preserve">
     <value>Harvester's Reach</value>
+    <comment>loc:[]721BD4FC4FDC529134F430A23DED5972</comment>
   </data>
   <data name="Hatchery" xml:space="preserve">
     <value>Primogenitor</value>
@@ -656,6 +678,7 @@
   </data>
   <data name="ImperialGardens" xml:space="preserve">
     <value>Imperial Gardens</value>
+    <comment>loc:[]93FFA36145DE5FBC2037C6922BB9D501</comment>
   </data>
   <data name="IndignantFetish" xml:space="preserve">
     <value>Indignant Fetish</value>
@@ -668,6 +691,7 @@
   </data>
   <data name="Ironborough" xml:space="preserve">
     <value>Ironborough</value>
+    <comment>loc:[]8F55404C45E787BA518EF380B283AF25</comment>
   </data>
   <data name="IronGiant" xml:space="preserve">
     <value>Navigation Room</value>
@@ -707,6 +731,7 @@
   </data>
   <data name="KaeulasRest" xml:space="preserve">
     <value>Kaeula's Rest</value>
+    <comment>loc:[]5330335C43D8384FBD4E0191394869EB</comment>
   </data>
   <data name="KoaraKuriNest" xml:space="preserve">
     <value>Koara Kuri Nest</value>
@@ -716,6 +741,7 @@
   </data>
   <data name="LemarkDistrict" xml:space="preserve">
     <value>Lemark District</value>
+    <comment>loc:[]7660F2314F51AE8A149287889B1969D8</comment>
   </data>
   <data name="Library" xml:space="preserve">
     <value>Atrophy</value>
@@ -725,6 +751,7 @@
   </data>
   <data name="LogisticsBridge" xml:space="preserve">
     <value>Logistics Bridge</value>
+    <comment>loc:[]8A3ABB674DCB6E9792A3DF8E4BE33B9F</comment>
   </data>
   <data name="LuminousVale" xml:space="preserve">
     <value>Luminous Vale</value>
@@ -737,9 +764,11 @@
   </data>
   <data name="MaleficGallery" xml:space="preserve">
     <value>Malefic Gallery</value>
+    <comment>loc:[]BEDD55D54A30EB992D2209BC6AD647F3</comment>
   </data>
   <data name="MaleficPalace" xml:space="preserve">
     <value>Malefic Palace</value>
+    <comment>loc:[]6DF8018140C1E41A59D274A4419DC34A</comment>
   </data>
   <data name="ManyFaces" xml:space="preserve">
     <value>Corruptor</value>
@@ -902,6 +931,7 @@
   </data>
   <data name="MorrowParish" xml:space="preserve">
     <value>Morrow Parish</value>
+    <comment>loc:[]FBFF03374DEA4CBE2F12DFB438F281F9</comment>
   </data>
   <data name="MotherMind" xml:space="preserve">
     <value>Mother Mind</value>
@@ -923,6 +953,7 @@
   </data>
   <data name="NimuesRetreat" xml:space="preserve">
     <value>Nimue's Retreat</value>
+    <comment>loc:[]52BD2043472425EE2BC4ECBEDF03DDEF</comment>
   </data>
   <data name="Oink" xml:space="preserve">
     <value>Gorge</value>
@@ -947,9 +978,11 @@
   </data>
   <data name="PhantomWasteland" xml:space="preserve">
     <value>Phantom Wasteland</value>
+    <comment>loc:[]4D241AF64627A6F6AC6FAFB72EFA789E</comment>
   </data>
   <data name="PostulantsParlor" xml:space="preserve">
     <value>Postulant's Parlor</value>
+    <comment>loc:[]4FBF43C548732827F410B5A3934E6419</comment>
   </data>
   <data name="ProvingGrounds" xml:space="preserve">
     <value>Proving Grounds</value>
@@ -1049,6 +1082,7 @@
   </data>
   <data name="RetreatsHorizon" xml:space="preserve">
     <value>Retreat's Horizon</value>
+    <comment>loc:[]4437D22C4148C3908192BF8CAC63E6C1</comment>
   </data>
   <data name="Rings" xml:space="preserve">
     <value>Rings</value>
@@ -1502,6 +1536,7 @@
   </data>
   <data name="SeekersRest" xml:space="preserve">
     <value>Seeker's Rest</value>
+    <comment>loc:[]9EED8F0340EC5DDDB7D106A01E1F3F10</comment>
   </data>
   <data name="SewageFacility" xml:space="preserve">
     <value>The Flooded Room</value>
@@ -1511,6 +1546,7 @@
   </data>
   <data name="ShatteredGallery" xml:space="preserve">
     <value>Shattered Gallery</value>
+    <comment>loc:[]E800CDD3414B5FCAAE5DC58395BE16F0</comment>
   </data>
   <data name="Shockwire" xml:space="preserve">
     <value>Broken Cable</value>
@@ -1523,6 +1559,7 @@
   </data>
   <data name="SpectrumNexus" xml:space="preserve">
     <value>Spectrum Nexus</value>
+    <comment>loc:[]85CEEA9B4060A4C59A630A8D87BC32A3</comment>
   </data>
   <data name="StagnantManufactory" xml:space="preserve">
     <value>Stagnant Manufactory</value>
@@ -1544,12 +1581,14 @@
   </data>
   <data name="TerminusStation" xml:space="preserve">
     <value>Terminus Station</value>
+    <comment>loc:[]0B95E23E4B7EBBE7284CC086D13E1073</comment>
   </data>
   <data name="TheAstroPathsRespite" xml:space="preserve">
     <value>Astropath's Respite</value>
   </data>
   <data name="TheBackrooms" xml:space="preserve">
     <value>The Backrooms</value>
+    <comment>loc:[]053D44924B80AC215F42AEB47FD8C16A</comment>
   </data>
   <data name="TheBloodlessThrone" xml:space="preserve">
     <value>The Bloodless Throne</value>
@@ -1562,18 +1601,21 @@
   </data>
   <data name="TheDarkConduit" xml:space="preserve">
     <value>The Dark Conduit</value>
+    <comment>loc:[]18E79FE945A17858E9FBB287BD3566D5</comment>
   </data>
   <data name="TheDreamlessSleep" xml:space="preserve">
     <value>Statis Pod</value>
   </data>
   <data name="TheEonVault" xml:space="preserve">
     <value>The Eon Vault</value>
+    <comment>loc:[]8A84E5D945D9D10D58AA7EA2DDB15677</comment>
   </data>
   <data name="TheExpandingGlade" xml:space="preserve">
     <value>The Expanding Glade</value>
   </data>
   <data name="TheFarWoods" xml:space="preserve">
     <value>The Far Woods</value>
+    <comment>loc:[]71D9DF41491CE991820453B208A8EF9A</comment>
   </data>
   <data name="TheForbiddenGrove" xml:space="preserve">
     <value>The Forbidden Grove</value>
@@ -1583,36 +1625,45 @@
   </data>
   <data name="TheGreatBole" xml:space="preserve">
     <value>The Great Bole</value>
+    <comment>loc:[]27B1F166401A1E65EB8F21AF34BD5B88</comment>
   </data>
   <data name="TheGreatHall" xml:space="preserve">
     <value>The Great Hall</value>
+    <comment>loc:[]E8A2054145DA70376C10C29B5C3BA338</comment>
   </data>
   <data name="TheGreatSewers" xml:space="preserve">
     <value>The Great Sewers</value>
+    <comment>loc:[]713CE25A4E2CAB1A9C50CE9F03168261</comment>
   </data>
   <data name="TheHatchery" xml:space="preserve">
     <value>The Hatchery</value>
+    <comment>loc:[]AF1B53D24BBF6866B81076ADA7C87FAA</comment>
   </data>
   <data name="TheHunter" xml:space="preserve">
     <value>The Huntress</value>
   </data>
   <data name="TheLabyrinth" xml:space="preserve">
     <value>The Labyrinth</value>
+    <comment>loc:[]97E2037D487424C4010B48B1F86D6B34</comment>
   </data>
   <data name="TheLament" xml:space="preserve">
     <value>The Lament</value>
   </data>
   <data name="TheNamelessNest" xml:space="preserve">
     <value>The Nameless Nest</value>
+    <comment>loc:[]71A185654614B83FF0DDA7B4BF693880</comment>
   </data>
   <data name="ThePhantomWasteland" xml:space="preserve">
     <value>Phantom Wasteland</value>
+    <comment>loc:[]4D241AF64627A6F6AC6FAFB72EFA789E</comment>
   </data>
   <data name="ThePutridDomain" xml:space="preserve">
     <value>The Putrid Domain</value>
+    <comment>loc:[]51F7771E45AF190934EC9CA2A74E9A45</comment>
   </data>
   <data name="TheRedThrone" xml:space="preserve">
     <value>The Red Throne</value>
+    <comment>loc:[]89AFE81342B5D301E83701B0815788BB</comment>
   </data>
   <data name="TheSafe" xml:space="preserve">
     <value>Locked Safe</value>
@@ -1622,15 +1673,18 @@
   </data>
   <data name="TheTormentedAsylum" xml:space="preserve">
     <value>The Tormented Asylum</value>
+    <comment>loc:[]B7962BFE4E244339F625809D97322E56</comment>
   </data>
   <data name="TheTwistedChantry" xml:space="preserve">
     <value>The Twisted Chantry</value>
   </data>
   <data name="TheWidowsCourt" xml:space="preserve">
     <value>The Widow's Court</value>
+    <comment>loc:[]676D615C45F3530D5A30E8858CCD23B6</comment>
   </data>
   <data name="TheWitheringWeald" xml:space="preserve">
     <value>The Withering Weald</value>
+    <comment>loc:[]AA6CDA7344E047CB7488BA97C565A759</comment>
   </data>
   <data name="ThreeMenMorris" xml:space="preserve">
     <value>The Postulant</value>
@@ -1640,9 +1694,11 @@
   </data>
   <data name="TillersRest" xml:space="preserve">
     <value>Tiller's Rest</value>
+    <comment>loc:[]B50BD1EE48784E5F9ECAAAAF27271A14</comment>
   </data>
   <data name="TimelessHorizon" xml:space="preserve">
     <value>Timeless Horizon</value>
+    <comment>loc:[]F13BE2CE4D61C24079D525B4893F664B</comment>
   </data>
   <data name="TormentedAsylum" xml:space="preserve">
     <value>The Tormented Asylum</value>
@@ -1655,6 +1711,7 @@
   </data>
   <data name="TowerOfTheUnseen" xml:space="preserve">
     <value>Tower of the Unseen</value>
+    <comment>loc:[]53C385664ED69C6FBFA37C9B3D3F6E3D</comment>
   </data>
   <data name="Towers_ElevatorShaft" xml:space="preserve">
     <value>Elevator Shaft</value>
@@ -1769,6 +1826,7 @@
   </data>
   <data name="TwilightVale" xml:space="preserve">
     <value>Twilight Vale</value>
+    <comment>loc:[]27CEBB8043FB426B1C16FDBE758F2F47</comment>
   </data>
   <data name="Underworld_TheClaw" xml:space="preserve">
     <value>The Claw</value>
@@ -1778,6 +1836,7 @@
   </data>
   <data name="VoidVesselFacility" xml:space="preserve">
     <value>Void Vessel Facility</value>
+    <comment>loc:[]B49780E24321F9EC6A7955A8FFDCDFB9</comment>
   </data>
   <data name="WailingField" xml:space="preserve">
     <value>The Laemir</value>
@@ -2240,9 +2299,11 @@
   </data>
   <data name="SentinelsKeep" xml:space="preserve">
     <value>Sentinel's Keep</value>
+    <comment>loc:[]81DE294641E123C88B93EABA6658AC05</comment>
   </data>
   <data name="TheChimney" xml:space="preserve">
     <value>The Chimney</value>
+    <comment>loc:[]442EDD194C64E84E41DF6CB7EBDC78B4</comment>
   </data>
   <data name="Sewer_DLC" xml:space="preserve">
     <value>Sewer Hole</value>
