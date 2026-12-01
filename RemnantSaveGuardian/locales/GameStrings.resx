@@ -1978,6 +1978,7 @@
   </data>
   <data name="Ring_RingOfDeflection" xml:space="preserve">
     <value>Ring of Deflection</value>
+    <comment>loc:[]E39F7E1F484B1B9B3EFD8BB64A1E07DB</comment>
   </data>
   <data name="Ring_RingOfDiversion" xml:space="preserve">
     <value>Ring of Diversion</value>
