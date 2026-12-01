@@ -429,6 +429,9 @@
   <data name="Amulet_ZeroHour" xml:space="preserve">
     <value>제로 아워</value>
   </data>
+  <data name="AncientCanopy" xml:space="preserve">
+    <value>고대 캐노피</value>
+  </data>
   <data name="Archon" xml:space="preserve">
     <value>집정관</value>
   </data>
@@ -546,6 +549,9 @@
   <data name="AsylumStory" xml:space="preserve">
     <value>정신병원</value>
   </data>
+  <data name="AthenaeumWek" xml:space="preserve">
+    <value>아테나움 웨크</value>
+  </data>
   <data name="BairnsCrossing" xml:space="preserve">
     <value>베이른의 교차점</value>
   </data>
@@ -640,7 +646,7 @@
     <value>의회실</value>
   </data>
   <data name="CouncilTribunal" xml:space="preserve">
-    <value>의회실</value>
+    <value>의회 재판소</value>
   </data>
   <data name="CrimsonHarvest" xml:space="preserve">
     <value>화형</value>
@@ -654,6 +660,12 @@
   <data name="DerelictLighthouse" xml:space="preserve">
     <value>버려진 등대</value>
   </data>
+  <data name="DesertedAtelier" xml:space="preserve">
+    <value>버려진 아틀리에</value>
+  </data>
+  <data name="DetritusFoundry" xml:space="preserve">
+    <value>폐기물 주조 공장</value>
+  </data>
   <data name="DLC3Story" xml:space="preserve">
     <value>어둠의 지평선</value>
   </data>
@@ -666,11 +678,17 @@
   <data name="DranOracle" xml:space="preserve">
     <value>드란 예언자</value>
   </data>
+  <data name="DransDream" xml:space="preserve">
+    <value>드란의 꿈</value>
+  </data>
   <data name="DranStarter" xml:space="preserve">
     <value>Dran City</value>
   </data>
   <data name="DrzyrReplicator" xml:space="preserve">
     <value>드르지르 복제자</value>
+  </data>
+  <data name="EarthenColiseum" xml:space="preserve">
+    <value>지구 대경기장</value>
   </data>
   <data name="EmpressStory" xml:space="preserve">
     <value>영원의 여제</value>
@@ -744,6 +762,9 @@
   <data name="ForlornCoast" xml:space="preserve">
     <value>황량한 해안</value>
   </data>
+  <data name="ForsakenQuarter" xml:space="preserve">
+    <value>버림받은 구역</value>
+  </data>
   <data name="Gems" xml:space="preserve">
     <value>뮤테이터</value>
   </data>
@@ -752,6 +773,9 @@
   </data>
   <data name="GlisteringCloister" xml:space="preserve">
     <value>반짝이는 수도원</value>
+  </data>
+  <data name="GoddesssRest" xml:space="preserve">
+    <value>여신의 휴식</value>
   </data>
   <data name="GoldenHall_Nimue" xml:space="preserve">
     <value>니므에의 은신처</value>
@@ -854,6 +878,12 @@
   </data>
   <data name="LivingStone" xml:space="preserve">
     <value>WeepingAngels</value>
+  </data>
+  <data name="LogisticsBridge" xml:space="preserve">
+    <value>물류용 다리</value>
+  </data>
+  <data name="LuminousVale" xml:space="preserve">
+    <value>발광의 계곡</value>
   </data>
   <data name="LurkerVents" xml:space="preserve">
     <value>W.D. 109</value>
@@ -1101,6 +1131,9 @@
   <data name="MotherMind" xml:space="preserve">
     <value>마더 마인드</value>
   </data>
+  <data name="MucidTerrarium" xml:space="preserve">
+    <value>점액성 테라리엄</value>
+  </data>
   <data name="Mudtooth" xml:space="preserve">
     <value>머드투스</value>
   </data>
@@ -1146,6 +1179,9 @@
   <data name="PhantomWasteland" xml:space="preserve">
     <value>혼령 황무지</value>
   </data>
+  <data name="ProvingGrounds" xml:space="preserve">
+    <value>특성 시험장</value>
+  </data>
   <data name="Relic_Consumable_BloodlessHeart" xml:space="preserve">
     <value>피도 눈물도 없는 심장</value>
   </data>
@@ -1162,7 +1198,7 @@
     <value>수리 연구실</value>
   </data>
   <data name="RetreatsHorizon" xml:space="preserve">
-    <value>니므에의 은신처</value>
+    <value>도피의 수평선</value>
   </data>
   <data name="Ring_BlackSpinel" xml:space="preserve">
     <value>검은 첨정석</value>
@@ -1347,8 +1383,17 @@
   <data name="ShiftingSoldier" xml:space="preserve">
     <value>스톤워든</value>
   </data>
+  <data name="StagnantManufactory" xml:space="preserve">
+    <value>정체된 공장</value>
+  </data>
   <data name="SunkenHaunt" xml:space="preserve">
     <value>가라앉은 소굴</value>
+  </data>
+  <data name="TheBackrooms" xml:space="preserve">
+    <value>밀실</value>
+  </data>
+  <data name="TheBloodlessThrone" xml:space="preserve">
+    <value>핏줄 없는 왕좌</value>
   </data>
   <data name="TheConvergence" xml:space="preserve">
     <value>융합</value>
@@ -1357,7 +1402,7 @@
     <value>관리인</value>
   </data>
   <data name="TheDarkConduit" xml:space="preserve">
-    <value>암흑 전달자</value>
+    <value>어두운 통로</value>
   </data>
   <data name="TheEonVault" xml:space="preserve">
     <value>영겁의 금고</value>
@@ -1367,6 +1412,9 @@
   </data>
   <data name="TheForgottenCommune" xml:space="preserve">
     <value>잊힌 공동체</value>
+  </data>
+  <data name="TheLabyrinth" xml:space="preserve">
+    <value>미궁</value>
   </data>
   <data name="ThePhantomWasteland" xml:space="preserve">
     <value>혼령 황무지</value>
@@ -2202,6 +2250,9 @@
   <data name="Trait_Wayfarer" xml:space="preserve">
     <value>나그네</value>
   </data>
+  <data name="TwilightVale" xml:space="preserve">
+    <value>황혼 계곡</value>
+  </data>
   <data name="Underworld_TheClaw" xml:space="preserve">
     <value>The Claw</value>
   </data>
@@ -2215,7 +2266,7 @@
     <value>레미르</value>
   </data>
   <data name="WalkOfRemembrance" xml:space="preserve">
-    <value>망자의 길</value>
+    <value>기억의 오솔길</value>
   </data>
   <data name="Ward13" xml:space="preserve">
     <value>13구역</value>

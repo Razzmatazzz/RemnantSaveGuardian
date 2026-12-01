@@ -1623,6 +1623,9 @@
     <value>女獵人</value>
     <comment />
   </data>
+	<data name="TheLabyrinth" xml:space="preserve">
+    <value>迷宮</value>
+  </data>
 	<data name="TheLament" xml:space="preserve">
     <value>輓歌</value>
     <comment />

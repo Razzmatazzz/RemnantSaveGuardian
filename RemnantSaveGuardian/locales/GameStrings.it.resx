@@ -64,6 +64,9 @@
   <data name="AboveBelow" xml:space="preserve">
     <value>Il Carnefice</value>
   </data>
+  <data name="AbyssalRift" xml:space="preserve">
+    <value>Fessura abissale</value>
+  </data>
   <data name="AgronomySector" xml:space="preserve">
     <value>Settore di agronomia</value>
   </data>
@@ -382,6 +385,9 @@
   <data name="Amulet_ZeroHour" xml:space="preserve">
     <value>Ora zero</value>
   </data>
+  <data name="AncientCanopy" xml:space="preserve">
+    <value>Chioma antica</value>
+  </data>
   <data name="Archon" xml:space="preserve">
     <value>Arconte</value>
   </data>
@@ -460,14 +466,23 @@
   <data name="AsylumStory" xml:space="preserve">
     <value>Il manicomio</value>
   </data>
+  <data name="AthenaeumWek" xml:space="preserve">
+    <value>Ateneo dei Wek</value>
+  </data>
   <data name="BairnsCrossing" xml:space="preserve">
     <value>Crocevia del bambino</value>
   </data>
   <data name="Base" xml:space="preserve">
     <value>Terra</value>
   </data>
+  <data name="BeatificGallery" xml:space="preserve">
+    <value>Galleria beatifica</value>
+  </data>
   <data name="BeatificPalace" xml:space="preserve">
     <value>Palazzo beatifico</value>
+  </data>
+  <data name="BlackenedCitadel" xml:space="preserve">
+    <value>Cittadella nera</value>
   </data>
   <data name="BloatKing" xml:space="preserve">
     <value>Re gonfio</value>
@@ -480,6 +495,9 @@
   </data>
   <data name="BriellasGarden" xml:space="preserve">
     <value>Giardino di Briella</value>
+  </data>
+  <data name="BriellasReverie" xml:space="preserve">
+    <value>Sogno di Briella</value>
   </data>
   <data name="BrocwitheQuarter" xml:space="preserve">
     <value>Distretto Brocwithe</value>
@@ -502,11 +520,17 @@
   <data name="Challenger" xml:space="preserve">
     <value>Sfidante</value>
   </data>
+  <data name="ChamberOfTheFaithless" xml:space="preserve">
+    <value>Camera dei Senzafede</value>
+  </data>
   <data name="CharnelHouse" xml:space="preserve">
     <value>Barghest l'ignobile</value>
   </data>
   <data name="CoastAtoner" xml:space="preserve">
     <value>Penitente straziato</value>
+  </data>
+  <data name="ConsecratedThrone" xml:space="preserve">
+    <value>Trono consacrato</value>
   </data>
   <data name="CorruptedHarbor" xml:space="preserve">
     <value>Approdo corrotto</value>
@@ -517,6 +541,9 @@
   <data name="CouncilChamber" xml:space="preserve">
     <value>Camera del Consiglio</value>
   </data>
+  <data name="CouncilTribunal" xml:space="preserve">
+    <value>Tribunale del Consiglio</value>
+  </data>
   <data name="CustodianEye" xml:space="preserve">
     <value>L'occhio del Guardiano</value>
   </data>
@@ -526,14 +553,26 @@
   <data name="DerelictLighthouse" xml:space="preserve">
     <value>Faro abbandonato</value>
   </data>
+  <data name="DesertedAtelier" xml:space="preserve">
+    <value>Laboratorio abbandonato</value>
+  </data>
+  <data name="DetritusFoundry" xml:space="preserve">
+    <value>Fonderia di detriti</value>
+  </data>
   <data name="DormantNErudianFacility" xml:space="preserve">
     <value>Struttura N'erudiana inattiva</value>
   </data>
   <data name="DranGrenadier" xml:space="preserve">
     <value>Gwendil, la non bruciata</value>
   </data>
+  <data name="DransDream" xml:space="preserve">
+    <value>Sogno del Dran</value>
+  </data>
   <data name="DrzyrReplicator" xml:space="preserve">
     <value>Replicatore Drzyr</value>
+  </data>
+  <data name="EarthenColiseum" xml:space="preserve">
+    <value>Arena litica</value>
   </data>
   <data name="EndairasEnd" xml:space="preserve">
     <value>Fine di Endaira</value>
@@ -562,20 +601,38 @@
   <data name="FaeWarriorRing" xml:space="preserve">
     <value>Anello del guerriero Fae</value>
   </data>
+  <data name="FaithlessThicket" xml:space="preserve">
+    <value>Boschetto empio</value>
+  </data>
   <data name="Flautist" xml:space="preserve">
     <value>Nexus dei Root</value>
   </data>
   <data name="ForgottenField" xml:space="preserve">
     <value>Campo dimenticato</value>
   </data>
+  <data name="ForgottenNull" xml:space="preserve">
+    <value>Nulla dimenticato</value>
+  </data>
   <data name="ForgottenPrison" xml:space="preserve">
     <value>Prigione dimenticata</value>
+  </data>
+  <data name="ForlornCoast" xml:space="preserve">
+    <value>Costa desolata</value>
+  </data>
+  <data name="ForsakenQuarter" xml:space="preserve">
+    <value>Distretto abbandonato</value>
   </data>
   <data name="Gems" xml:space="preserve">
     <value>Mutatori</value>
   </data>
   <data name="GildedChambers" xml:space="preserve">
     <value>Camere dorate</value>
+  </data>
+  <data name="GlisteringCloister" xml:space="preserve">
+    <value>Monastero scintillante</value>
+  </data>
+  <data name="GoddesssRest" xml:space="preserve">
+    <value>Recesso della dea</value>
   </data>
   <data name="GoldenHall_Nimue" xml:space="preserve">
     <value>Ritirata di Nimue</value>
@@ -664,11 +721,20 @@
   <data name="Lighthouse" xml:space="preserve">
     <value>Faro abbandonato</value>
   </data>
+  <data name="LogisticsBridge" xml:space="preserve">
+    <value>Ponte logistico</value>
+  </data>
+  <data name="LuminousVale" xml:space="preserve">
+    <value>Valle luminosa</value>
+  </data>
   <data name="Main" xml:space="preserve">
     <value>Terra</value>
   </data>
   <data name="MaleficGallery" xml:space="preserve">
     <value>Galleria maligna</value>
+  </data>
+  <data name="MaleficPalace" xml:space="preserve">
+    <value>Palazzo malefico</value>
   </data>
   <data name="ManyFaces" xml:space="preserve">
     <value>Corruttore</value>
@@ -979,8 +1045,14 @@
   <data name="Mod_Witchfire" xml:space="preserve">
     <value>Fuoco stregato</value>
   </data>
+  <data name="MorrowParish" xml:space="preserve">
+    <value>Parrocchia di Morrow</value>
+  </data>
   <data name="MotherMind" xml:space="preserve">
     <value>Mente Madre</value>
+  </data>
+  <data name="MucidTerrarium" xml:space="preserve">
+    <value>Terrario mucido</value>
   </data>
   <data name="Mudtooth" xml:space="preserve">
     <value>Dente di fango</value>
@@ -1000,6 +1072,12 @@
   <data name="OraclesRefuge" xml:space="preserve">
     <value>Rifugio dell'Oracolo</value>
   </data>
+  <data name="PalaceOfTheOneTrueKing" xml:space="preserve">
+    <value>Palazzo dell'Unico Vero Re</value>
+  </data>
+  <data name="PathwayOfTheFallen" xml:space="preserve">
+    <value>Sentiero dei caduti</value>
+  </data>
   <data name="Phantom" xml:space="preserve">
     <value>L'Astropatico</value>
   </data>
@@ -1008,6 +1086,9 @@
   </data>
   <data name="PostulantsParlor" xml:space="preserve">
     <value>Salotto del Postulante</value>
+  </data>
+  <data name="ProvingGrounds" xml:space="preserve">
+    <value>Banco di prova</value>
   </data>
   <data name="Quest_Global_TheHunterDream_Template01" xml:space="preserve">
     <value>Palazzo beatifico</value>
@@ -1116,6 +1197,9 @@
   </data>
   <data name="RepairLab" xml:space="preserve">
     <value>Laboratorio di riparazione</value>
+  </data>
+  <data name="RetreatsHorizon" xml:space="preserve">
+    <value>Orizzonte della ritirata</value>
   </data>
   <data name="Ring_AcidStone" xml:space="preserve">
     <value>Pietra acida</value>
@@ -1807,6 +1891,9 @@
   <data name="Sarcophagus" xml:space="preserve">
     <value>Putrefazione</value>
   </data>
+  <data name="SeekersRest" xml:space="preserve">
+    <value>Rifugio del Cercatore</value>
+  </data>
   <data name="SentinelsKeep" xml:space="preserve">
     <value>Fortezza della sentinella</value>
   </data>
@@ -1822,17 +1909,29 @@
   <data name="SpectrumNexus" xml:space="preserve">
     <value>Nexus spettrale</value>
   </data>
+  <data name="StagnantManufactory" xml:space="preserve">
+    <value>Fabbrica stagnante</value>
+  </data>
   <data name="StoreRoom" xml:space="preserve">
     <value>La progenie</value>
   </data>
   <data name="Summoner" xml:space="preserve">
     <value>Evocatore</value>
   </data>
+  <data name="SunkenHaunt" xml:space="preserve">
+    <value>Covo inabissato</value>
+  </data>
   <data name="TerminusStation" xml:space="preserve">
     <value>Capolinea</value>
   </data>
   <data name="TheAstroPathsRespite" xml:space="preserve">
     <value>Riposo dell'Astropatico</value>
+  </data>
+  <data name="TheBackrooms" xml:space="preserve">
+    <value>Le backroom</value>
+  </data>
+  <data name="TheBloodlessThrone" xml:space="preserve">
+    <value>Il trono del senza sangue</value>
   </data>
   <data name="TheChimney" xml:space="preserve">
     <value>Il camino</value>
@@ -1852,11 +1951,20 @@
   <data name="TheDarkConduit" xml:space="preserve">
     <value>Il conduttore oscuro</value>
   </data>
+  <data name="TheEonVault" xml:space="preserve">
+    <value>La cripta degli eoni</value>
+  </data>
   <data name="TheExpandingGlade" xml:space="preserve">
     <value>La radura crescente</value>
   </data>
   <data name="TheFarWoods" xml:space="preserve">
     <value>I Boschi Distanti</value>
+  </data>
+  <data name="TheForbiddenGrove" xml:space="preserve">
+    <value>Il Bosco proibito</value>
+  </data>
+  <data name="TheForgottenCommune" xml:space="preserve">
+    <value>La comunità dimenticata</value>
   </data>
   <data name="TheGreatBole" xml:space="preserve">
     <value>Il grande tronco</value>
@@ -1872,6 +1980,9 @@
   </data>
   <data name="TheHunter" xml:space="preserve">
     <value>La cacciatrice</value>
+  </data>
+  <data name="TheLabyrinth" xml:space="preserve">
+    <value>Il Labirinto</value>
   </data>
   <data name="TheLament" xml:space="preserve">
     <value>Il lamento</value>
@@ -1900,11 +2011,17 @@
   <data name="TheWidowsCourt" xml:space="preserve">
     <value>La Corte della Vedova</value>
   </data>
+  <data name="TheWitheringWeald" xml:space="preserve">
+    <value>I Boschi Morenti</value>
+  </data>
   <data name="ThresholdOfTheUnknown" xml:space="preserve">
     <value>Soglia dell'ignoto</value>
   </data>
   <data name="TillersRest" xml:space="preserve">
     <value>Rifugio del coltivatore</value>
+  </data>
+  <data name="TimelessHorizon" xml:space="preserve">
+    <value>Orizzonte senza tempo</value>
   </data>
   <data name="TombRaid" xml:space="preserve">
     <value>La sfida</value>
@@ -2050,11 +2167,17 @@
   <data name="Trait_Wayfarer" xml:space="preserve">
     <value>Viandante</value>
   </data>
+  <data name="TwilightVale" xml:space="preserve">
+    <value>Valle del crepuscolo</value>
+  </data>
   <data name="VaultOfTheFormless" xml:space="preserve">
     <value>Cripta del Senzaforma</value>
   </data>
   <data name="VoidVesselFacility" xml:space="preserve">
     <value>Struttura della nave del vuoto</value>
+  </data>
+  <data name="WalkOfRemembrance" xml:space="preserve">
+    <value>Percorso della memoria</value>
   </data>
   <data name="Weapons" xml:space="preserve">
     <value>ARMI</value>

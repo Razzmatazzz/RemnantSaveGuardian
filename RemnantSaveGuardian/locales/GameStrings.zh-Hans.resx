@@ -399,6 +399,9 @@
 	<data name="Amulet_WeightlessWeight" xml:space="preserve">
     <value>无重之重</value>
   </data>
+	<data name="AncientCanopy" xml:space="preserve">
+    <value>古代穹顶</value>
+  </data>
 	<data name="Archon" xml:space="preserve">
     <value>执政官</value>
   </data>
@@ -522,6 +525,9 @@
 	<data name="AsylumStory" xml:space="preserve">
     <value>精神病院</value>
   </data>
+	<data name="AthenaeumWek" xml:space="preserve">
+    <value>威克圣院阅览室</value>
+  </data>
 	<data name="Base" xml:space="preserve">
     <value>地球</value>
   </data>
@@ -624,11 +630,20 @@
 	<data name="DerelictLighthouse" xml:space="preserve">
     <value>秘密灯塔</value>
   </data>
+	<data name="DesertedAtelier" xml:space="preserve">
+    <value>荒废的工作室</value>
+  </data>
+	<data name="DetritusFoundry" xml:space="preserve">
+    <value>碎料铸造厂</value>
+  </data>
 	<data name="DranGrenadier" xml:space="preserve">
     <value>不燃者格温迪尔</value>
   </data>
 	<data name="DranOracle" xml:space="preserve">
     <value>德兰先知</value>
+  </data>
+	<data name="DransDream" xml:space="preserve">
+    <value>德兰人的梦</value>
   </data>
 	<data name="DranStarter" xml:space="preserve">
     <value>德兰城</value>
@@ -638,6 +653,9 @@
   </data>
 	<data name="Dwell" xml:space="preserve">
     <value>叨沃</value>
+  </data>
+	<data name="EarthenColiseum" xml:space="preserve">
+    <value>土石竞技场</value>
   </data>
 	<data name="ElevatorShaft" xml:space="preserve">
     <value>电梯井</value>
@@ -717,11 +735,17 @@
 	<data name="ForlornCoast" xml:space="preserve">
     <value>凄凉海岸</value>
   </data>
+	<data name="ForsakenQuarter" xml:space="preserve">
+    <value>废弃区</value>
+  </data>
 	<data name="Gems" xml:space="preserve">
     <value>突变因子</value>
   </data>
 	<data name="GlisteringCloister" xml:space="preserve">
     <value>闪光回廊</value>
+  </data>
+	<data name="GoddesssRest" xml:space="preserve">
+    <value>女神之息</value>
   </data>
 	<data name="GoldenHall" xml:space="preserve">
     <value>黄金殿堂</value>
@@ -860,6 +884,12 @@
   </data>
 	<data name="Location" xml:space="preserve">
     <value>位置</value>
+  </data>
+	<data name="LogisticsBridge" xml:space="preserve">
+    <value>物流桥</value>
+  </data>
+	<data name="LuminousVale" xml:space="preserve">
+    <value>辉光谷地</value>
   </data>
 	<data name="LurkerVents" xml:space="preserve">
     <value>W.D. 109</value>
@@ -1092,6 +1122,9 @@
 	<data name="MotherMind" xml:space="preserve">
     <value>灵智之母</value>
   </data>
+	<data name="MucidTerrarium" xml:space="preserve">
+    <value>黏液容器</value>
+  </data>
 	<data name="Mudtooth" xml:space="preserve">
     <value>泥牙</value>
   </data>
@@ -1154,6 +1187,9 @@
   </data>
 	<data name="Point of Interest" xml:space="preserve">
     <value>兴趣点</value>
+  </data>
+	<data name="ProvingGrounds" xml:space="preserve">
+    <value>鹤立鸡群</value>
   </data>
 	<data name="Quests" xml:space="preserve">
     <value>任务</value>
@@ -1863,6 +1899,9 @@
 	<data name="SilverGold" xml:space="preserve">
     <value>手牵手仙灵雕像</value>
   </data>
+	<data name="StagnantManufactory" xml:space="preserve">
+    <value>停滞工厂</value>
+  </data>
 	<data name="StasisSiege" xml:space="preserve">
     <value>里斯拉圣院纹饰门</value>
   </data>
@@ -1884,6 +1923,12 @@
 	<data name="TalRatha" xml:space="preserve">
     <value>达拉裟</value>
   </data>
+	<data name="TheBackrooms" xml:space="preserve">
+    <value>密室</value>
+  </data>
+	<data name="TheBloodlessThrone" xml:space="preserve">
+    <value>断血王座</value>
+  </data>
 	<data name="TheDarkConduit" xml:space="preserve">
     <value>黑暗之渠</value>
   </data>
@@ -1895,6 +1940,9 @@
   </data>
 	<data name="TheForgottenCommune" xml:space="preserve">
     <value>被遗忘的公社</value>
+  </data>
+	<data name="TheLabyrinth" xml:space="preserve">
+    <value>迷宫</value>
   </data>
 	<data name="TheLament" xml:space="preserve">
     <value>挽歌</value>
@@ -2075,6 +2123,9 @@
   </data>
 	<data name="Trait_Wayfarer" xml:space="preserve">
     <value>旅行家</value>
+  </data>
+	<data name="TwilightVale" xml:space="preserve">
+    <value>暮光谷地</value>
   </data>
 	<data name="Type" xml:space="preserve">
     <value>类型</value>
