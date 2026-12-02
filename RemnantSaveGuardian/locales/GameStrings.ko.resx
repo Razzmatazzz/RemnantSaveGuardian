@@ -117,14 +117,35 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="/Items/Archetypes/Invoker/Engram/Engram_Invoker" xml:space="preserve">
+    <value>인보커</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt1" xml:space="preserve">
+    <value>월트의 쪽지 (1)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt2" xml:space="preserve">
+    <value>월트의 쪽지 (2)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt3" xml:space="preserve">
+    <value>월트의 쪽지 (3)</value>
+  </data>
   <data name="AbandonedRuins" xml:space="preserve">
     <value>버려진 폐허</value>
+  </data>
+  <data name="Abberation" xml:space="preserve">
+    <value>일탈체</value>
+  </data>
+  <data name="Abomination" xml:space="preserve">
+    <value>흉물</value>
   </data>
   <data name="AboveBelow" xml:space="preserve">
     <value>집행자</value>
   </data>
   <data name="AbyssalRift" xml:space="preserve">
     <value>심해의 균열</value>
+  </data>
+  <data name="AdventureMode" xml:space="preserve">
+    <value>어드벤처 모드</value>
   </data>
   <data name="AgronomySector" xml:space="preserve">
     <value>농경학 지구</value>
@@ -434,6 +455,9 @@
   </data>
   <data name="Archetypes" xml:space="preserve">
     <value>아키타입</value>
+  </data>
+  <data name="Archetype_Ritualist" xml:space="preserve">
+    <value>의식술사</value>
   </data>
   <data name="Archon" xml:space="preserve">
     <value>집정관</value>
@@ -868,7 +892,7 @@
     <value>Monster in the Drain</value>
   </data>
   <data name="Boss" xml:space="preserve">
-    <value>월드 보스</value>
+    <value>보스</value>
   </data>
   <data name="Brabus" xml:space="preserve">
     <value>브라버스</value>
@@ -936,6 +960,9 @@
   <data name="CrimsonHarvest" xml:space="preserve">
     <value>화형</value>
   </data>
+  <data name="CryptHidden" xml:space="preserve">
+    <value>지하 묘지의 숨겨진 통로</value>
+  </data>
   <data name="CustodianEye" xml:space="preserve">
     <value>관리인의 눈</value>
   </data>
@@ -974,6 +1001,9 @@
   </data>
   <data name="EarthenColiseum" xml:space="preserve">
     <value>지구 대경기장</value>
+  </data>
+  <data name="ElevatorShaft" xml:space="preserve">
+    <value>엘리베이터 통로</value>
   </data>
   <data name="EmpressStory" xml:space="preserve">
     <value>영원의 여제</value>
@@ -1031,6 +1061,12 @@
   </data>
   <data name="FaithlessThicket" xml:space="preserve">
     <value>불신의 수풀</value>
+  </data>
+  <data name="Fester" xml:space="preserve">
+    <value>농양</value>
+  </data>
+  <data name="FieryGraveyard" xml:space="preserve">
+    <value>불타는 묘지</value>
   </data>
   <data name="Foesaken Quarter" xml:space="preserve">
     <value>버림받은 구역</value>
@@ -1107,6 +1143,9 @@
   <data name="IronGiant" xml:space="preserve">
     <value>내비게이션 룸</value>
   </data>
+  <data name="Item" xml:space="preserve">
+    <value>아이템</value>
+  </data>
   <data name="Item_HiddenContainer_Material_Engram_Alchemist" xml:space="preserve">
     <value>연금술사</value>
   </data>
@@ -1146,10 +1185,19 @@
   <data name="KaeulasRest" xml:space="preserve">
     <value>카에울라의 휴식처</value>
   </data>
+  <data name="KoaraKuri" xml:space="preserve">
+    <value>코아라 쿠리 둥지</value>
+  </data>
   <data name="KoaraKuriNest" xml:space="preserve">
     <value>코아라 쿠리 둥지</value>
   </data>
   <data name="Labyrinth" xml:space="preserve">
+    <value>미궁</value>
+  </data>
+  <data name="LabyrinthBackrooms" xml:space="preserve">
+    <value>밀실</value>
+  </data>
+  <data name="LabyrinthStory" xml:space="preserve">
     <value>미궁</value>
   </data>
   <data name="LaemirsLyceum" xml:space="preserve">
@@ -1163,6 +1211,9 @@
   </data>
   <data name="LivingStone" xml:space="preserve">
     <value>WeepingAngels</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>위치</value>
   </data>
   <data name="LogisticsBridge" xml:space="preserve">
     <value>물류용 다리</value>
@@ -1182,6 +1233,9 @@
   <data name="MaleficPalace" xml:space="preserve">
     <value>사악한 궁전</value>
   </data>
+  <data name="Mantagora" xml:space="preserve">
+    <value>만타고라</value>
+  </data>
   <data name="ManyFaces" xml:space="preserve">
     <value>타락자</value>
   </data>
@@ -1197,6 +1251,12 @@
   <data name="Medic" xml:space="preserve">
     <value>위생병</value>
   </data>
+  <data name="Meidra" xml:space="preserve">
+    <value>메이드라</value>
+  </data>
+  <data name="Merchant" xml:space="preserve">
+    <value>상인</value>
+  </data>
   <data name="MetaGem_Bandit" xml:space="preserve">
     <value>강도</value>
   </data>
@@ -1205,6 +1265,9 @@
   </data>
   <data name="MetaGem_Bulletweaver" xml:space="preserve">
     <value>불렛위버</value>
+  </data>
+  <data name="MetaGem_ChargedWounds" xml:space="preserve">
+    <value>격앙된 상처</value>
   </data>
   <data name="MetaGem_Detonator" xml:space="preserve">
     <value>기폭 장치</value>
@@ -1302,7 +1365,7 @@
   <data name="MetaGem_VolatileStrike" xml:space="preserve">
     <value>휘발성 타격</value>
   </data>
-  <data name="MiniBoss" xml:space="preserve">
+  <data name="Miniboss" xml:space="preserve">
     <value>보스 던전</value>
   </data>
   <data name="Mods" xml:space="preserve">
@@ -1431,17 +1494,29 @@
   <data name="NerudGuardian" xml:space="preserve">
     <value>샤할라: 네루드의 심령 수호자</value>
   </data>
+  <data name="NightWeaver" xml:space="preserve">
+    <value>나이트위버</value>
+  </data>
   <data name="Nightweb" xml:space="preserve">
     <value>나이트위버 거미줄</value>
   </data>
+  <data name="Nimue" xml:space="preserve">
+    <value>니므에</value>
+  </data>
   <data name="NimuesRetreat" xml:space="preserve">
     <value>니므에의 은신처</value>
+  </data>
+  <data name="OilField" xml:space="preserve">
+    <value>유전</value>
   </data>
   <data name="Oink" xml:space="preserve">
     <value>고르게</value>
   </data>
   <data name="OraclesRefuge" xml:space="preserve">
     <value>계시의 피난처</value>
+  </data>
+  <data name="OTK" xml:space="preserve">
+    <value>각성한 왕</value>
   </data>
   <data name="OverworldFog" xml:space="preserve">
     <value>외곽 안개</value>
@@ -1464,8 +1539,17 @@
   <data name="PhantomWasteland" xml:space="preserve">
     <value>혼령 황무지</value>
   </data>
+  <data name="Preacher" xml:space="preserve">
+    <value>설교가</value>
+  </data>
   <data name="ProvingGrounds" xml:space="preserve">
     <value>특성 시험장</value>
+  </data>
+  <data name="Quest" xml:space="preserve">
+    <value>퀘스트</value>
+  </data>
+  <data name="Ravager" xml:space="preserve">
+    <value>타락한 약탈자</value>
   </data>
   <data name="Relic_Consumable_BloodlessHeart" xml:space="preserve">
     <value>피도 눈물도 없는 심장</value>
@@ -1659,6 +1743,9 @@
   <data name="Ring_WiredInhibitor" xml:space="preserve">
     <value>유선 억제기</value>
   </data>
+  <data name="Rookery" xml:space="preserve">
+    <value>까마귀 떼 숲</value>
+  </data>
   <data name="RootMadness" xml:space="preserve">
     <value>감염된 심연</value>
   </data>
@@ -1667,6 +1754,15 @@
   </data>
   <data name="ShiftingSoldier" xml:space="preserve">
     <value>스톤워든</value>
+  </data>
+  <data name="Shrewd" xml:space="preserve">
+    <value>슈르드</value>
+  </data>
+  <data name="Siege" xml:space="preserve">
+    <value>공성</value>
+  </data>
+  <data name="Simulacrum" xml:space="preserve">
+    <value>모조품</value>
   </data>
   <data name="StagnantManufactory" xml:space="preserve">
     <value>정체된 공장</value>
@@ -1682,6 +1778,9 @@
   </data>
   <data name="TheBloodlessThrone" xml:space="preserve">
     <value>핏줄 없는 왕좌</value>
+  </data>
+  <data name="TheClaw" xml:space="preserve">
+    <value>거대한 집게</value>
   </data>
   <data name="TheConvergence" xml:space="preserve">
     <value>융합</value>
@@ -2796,6 +2895,9 @@
   <data name="WindHollow" xml:space="preserve">
     <value>바람 탑</value>
   </data>
+  <data name="Wither" xml:space="preserve">
+    <value>고사</value>
+  </data>
   <data name="WitheredNecropolis" xml:space="preserve">
     <value>메마른 묘지</value>
   </data>
@@ -3172,7 +3274,7 @@
     <value>비통</value>
   </data>
   <data name="AsylumHouse" xml:space="preserve">
-    <value>머로우 요양원</value>
+    <value>정신병원</value>
   </data>
   <data name="RedPrince" xml:space="preserve">
     <value>붉은 왕자</value>

@@ -117,11 +117,36 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="/Items/Archetypes/Invoker/Engram/Engram_Invoker" xml:space="preserve">
+    <value>Invoker</value>
+    <comment>loc:[]61BF15E444D3307DDDA38383C9AC2BB1</comment>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt1" xml:space="preserve">
+    <value>Walt's Note (1)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt2" xml:space="preserve">
+    <value>Walt's Note (2)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt3" xml:space="preserve">
+    <value>Walt's Note (3)</value>
+  </data>
   <data name="AbandonedRuins" xml:space="preserve">
     <value>Abandoned Ruins</value>
   </data>
+  <data name="Abberation" xml:space="preserve">
+    <value>Aberration</value>
+    <comment>loc:[]203D1E9F4C16C095B5EF75A1B8CADA3A</comment>
+  </data>
+  <data name="Abomination" xml:space="preserve">
+    <value>Abomination</value>
+    <comment>loc:[]213935514269733F231E9E8BE666B28F</comment>
+  </data>
   <data name="AboveBelow" xml:space="preserve">
     <value>The Executioner</value>
+  </data>
+  <data name="AdventureMode" xml:space="preserve">
+    <value>Adventure Mode</value>
+    <comment>loc:[]1CE8CFA7490F9595FF5F21A887E240E7</comment>
   </data>
   <data name="AbyssalRift" xml:space="preserve">
     <value>Abyssal Rift</value>
@@ -383,6 +408,10 @@
   <data name="Amulet_WeightlessWeight" xml:space="preserve">
     <value>Weightless Weight</value>
     <comment>loc:[]FAD1F69346EA3144FAA83CBCDA1A1147</comment>
+  </data>
+  <data name="Archetype_Ritualist" xml:space="preserve">
+    <value>Ritualist</value>
+    <comment>loc:[]F9A269474CAE355516FFFE8F3789923F</comment>
   </data>
   <data name="AncientCanopy" xml:space="preserve">
     <value>Ancient Canopy</value>
@@ -859,6 +888,10 @@
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>Ripsaw</value>
   </data>
+  <data name="AsylumHouse" xml:space="preserve">
+    <value>The Asylum</value>
+    <comment>loc:[]12BBF9B249711C37F06A299FA1ADBAD8</comment>
+  </data>
   <data name="AsylumStory" xml:space="preserve">
     <value>The Asylum</value>
   </data>
@@ -900,6 +933,10 @@
   </data>
   <data name="BoneHarvesterLair" xml:space="preserve">
     <value>Monster in the Drain</value>
+  </data>
+  <data name="Boss" xml:space="preserve">
+    <value>Boss</value>
+    <comment>loc:[]1DB4B1544D38A7024106B99FA259DE20</comment>
   </data>
   <data name="Brabus" xml:space="preserve">
     <value>Brabus</value>
@@ -966,6 +1003,9 @@
   <data name="CrimsonHarvest" xml:space="preserve">
     <value>The Burning</value>
   </data>
+  <data name="CryptHidden" xml:space="preserve">
+    <value>Hidden Crypt Passage</value>
+  </data>
   <data name="CustodianEye" xml:space="preserve">
     <value>The Custodian's Eye</value>
   </data>
@@ -1001,6 +1041,9 @@
   <data name="DrzyrReplicator" xml:space="preserve">
     <value>Drzyr Replicator</value>
   </data>
+  <data name="ElevatorShaft" xml:space="preserve">
+    <value>Elevator Shaft</value>
+  </data>
   <data name="EarthenColiseum" xml:space="preserve">
     <value>Earthen Coliseum</value>
   </data>
@@ -1017,6 +1060,9 @@
   <data name="Engrams" xml:space="preserve">
     <value>Engram</value>
     <comment>loc:[]AFF883114FED62E1E2D0038E16B2055C</comment>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Event</value>
   </data>
   <data name="EtherealManor" xml:space="preserve">
     <value>Ethereal Manor</value>
@@ -1051,6 +1097,13 @@
   </data>
   <data name="FaeWarriorRing" xml:space="preserve">
     <value>Fae Warrior Ring</value>
+  </data>
+  <data name="Fester" xml:space="preserve">
+    <value>Fester</value>
+    <comment>loc:[]5F06376A4652E7C0BC7E26B19D38D37F</comment>
+  </data>
+  <data name="FieryGraveyard" xml:space="preserve">
+    <value>Fiery Graveyard</value>
   </data>
   <data name="FaithlessThicket" xml:space="preserve">
     <value>Faithless Thicket</value>
@@ -1112,8 +1165,14 @@
   <data name="HiddenMaze" xml:space="preserve">
     <value>Maze</value>
   </data>
+  <data name="Home" xml:space="preserve">
+    <value>Home</value>
+  </data>
   <data name="Hunter" xml:space="preserve">
     <value>Hunter</value>
+  </data>
+  <data name="IAmLegendStory" xml:space="preserve">
+    <value>{Story}: {World_Nerud}</value>
   </data>
   <data name="ImperialGardens" xml:space="preserve">
     <value>Imperial Gardens</value>
@@ -1121,6 +1180,9 @@
   </data>
   <data name="IndignantFetish" xml:space="preserve">
     <value>Indignant Fetish</value>
+  </data>
+  <data name="Injectable" xml:space="preserve">
+    <value>Injectable</value>
   </data>
   <data name="InfestedAbyss" xml:space="preserve">
     <value>Infested Abyss</value>
@@ -1137,6 +1199,10 @@
   </data>
   <data name="IslandJump" xml:space="preserve">
     <value>Island Jump Puzzle</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Item</value>
+    <comment>loc:[]610DE8284EF888A80F312A9EDF25A345</comment>
   </data>
   <data name="Item_HiddenContainer_Material_Engram_Alchemist" xml:space="preserve">
     <value>Alchemist</value>
@@ -1172,8 +1238,24 @@
     <value>Kaeula's Rest</value>
     <comment>loc:[]5330335C43D8384FBD4E0191394869EB</comment>
   </data>
+  <data name="KoaraKuri" xml:space="preserve">
+    <value>Koara Kuri Nest</value>
+    <comment>loc:[]A546549946BF8DD1DA44DFB3B93B00C7</comment>
+  </data>
   <data name="KoaraKuriNest" xml:space="preserve">
     <value>Koara Kuri Nest</value>
+  </data>
+  <data name="Labyrinth" xml:space="preserve">
+    <value>The Labyrinth</value>
+    <comment>loc:[]97E2037D487424C4010B48B1F86D6B34</comment>
+  </data>
+  <data name="LabyrinthBackrooms" xml:space="preserve">
+    <value>The Backrooms</value>
+    <comment>loc:[]053D44924B80AC215F42AEB47FD8C16A</comment>
+  </data>
+  <data name="LabyrinthStory" xml:space="preserve">
+    <value>The Labyrinth</value>
+    <comment>loc:[]97E2037D487424C4010B48B1F86D6B34</comment>
   </data>
   <data name="LaemirsLyceum" xml:space="preserve">
     <value>Laemirs' Lyceum</value>
@@ -1187,6 +1269,10 @@
   </data>
   <data name="LivingStone" xml:space="preserve">
     <value>Weeping Angels</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Location</value>
+    <comment>loc:[]0D02B99E453428B8FC885FA855A40D3F</comment>
   </data>
   <data name="LogisticsBridge" xml:space="preserve">
     <value>Logistics Bridge</value>
@@ -1204,6 +1290,10 @@
   <data name="MaleficGallery" xml:space="preserve">
     <value>Malefic Gallery</value>
     <comment>loc:[]BEDD55D54A30EB992D2209BC6AD647F3</comment>
+  </data>
+  <data name="Mantagora" xml:space="preserve">
+    <value>Mantagora</value>
+    <comment>loc:[]E77EE5324EB63E775646B4A302FC5E28</comment>
   </data>
   <data name="MaleficPalace" xml:space="preserve">
     <value>Malefic Palace</value>
@@ -1226,6 +1316,14 @@
   <data name="Medic" xml:space="preserve">
     <value>Medic</value>
   </data>
+  <data name="Meidra" xml:space="preserve">
+    <value>Meidra</value>
+    <comment>loc:[]9DBFE5524CBE88938BF91FBAC90899B4</comment>
+  </data>
+  <data name="Merchant" xml:space="preserve">
+    <value>Merchant</value>
+    <comment>loc:[]060818914B332C405C760BB545C8B2E9</comment>
+  </data>
   <data name="MetaGem_Bandit" xml:space="preserve">
     <value>Bandit</value>
     <comment>loc:[]69462EC94B96C2FDAA922C9CBB0AEEB1</comment>
@@ -1233,6 +1331,10 @@
   <data name="MetaGem_Bulletweaver" xml:space="preserve">
     <value>Bulletweaver</value>
     <comment>loc:[]C43280284E8200E7B5AF6E82E61072ED</comment>
+  </data>
+  <data name="MetaGem_ChargedWounds" xml:space="preserve">
+    <value>Charged Wounds</value>
+    <comment>loc:[]7B13FCC243F0C6357E3321B43AEB7423</comment>
   </data>
   <data name="MetaGem_Disengage" xml:space="preserve">
     <value>Disengage</value>
@@ -1305,6 +1407,9 @@
   <data name="MetaGem_VengefulStrike" xml:space="preserve">
     <value>Vengeful Strike</value>
     <comment>loc:[]79D059954FCD1669A62A8F9A866AD97E</comment>
+  </data>
+  <data name="Miniboss" xml:space="preserve">
+    <value>Miniboss</value>
   </data>
   <data name="Mods" xml:space="preserve">
     <value>Mod</value>
@@ -1437,18 +1542,37 @@
   <data name="NerudGuardian" xml:space="preserve">
     <value>Sha’Hala : Spectral Guardian of N’Erud</value>
   </data>
+  <data name="NightWeaver" xml:space="preserve">
+    <value>Nightweaver</value>
+    <comment>loc:[]E562D011489D1B2B82B5B890B65DFDEC</comment>
+  </data>
   <data name="Nightweb" xml:space="preserve">
     <value>Nightweaver's Web</value>
+  </data>
+  <data name="Nimue" xml:space="preserve">
+    <value>Nimue</value>
+    <comment>loc:[]09BD6BFE40B62624482AEEBFE593DBD9</comment>
   </data>
   <data name="NimuesRetreat" xml:space="preserve">
     <value>Nimue's Retreat</value>
     <comment>loc:[]52BD2043472425EE2BC4ECBEDF03DDEF</comment>
   </data>
+  <data name="OilField" xml:space="preserve">
+    <value>Oil Field</value>
+  </data>
   <data name="Oink" xml:space="preserve">
     <value>Gorge</value>
   </data>
+  <data name="OneTrueKing" xml:space="preserve">
+    <value>The One True King</value>
+    <comment>loc:[]06C9586F4629A1EFB138EABF5966004C</comment>
+  </data>
   <data name="OraclesRefuge" xml:space="preserve">
     <value>Oracle's Refuge</value>
+  </data>
+  <data name="OTK" xml:space="preserve">
+    <value>The Awakened King</value>
+    <comment>loc:[]DCF1F5344BC48D7A9F2ABE9F61DFC6DD</comment>
   </data>
   <data name="OverworldFog" xml:space="preserve">
     <value>Overworld Fog</value>
@@ -1472,6 +1596,14 @@
   <data name="PostulantsParlor" xml:space="preserve">
     <value>Postulant's Parlor</value>
     <comment>loc:[]4FBF43C548732827F410B5A3934E6419</comment>
+  </data>
+  <data name="Preacher" xml:space="preserve">
+    <value>Preacher</value>
+    <comment>loc:[]59C6A92449A27B122FF286BDC0FB5D48</comment>
+  </data>
+  <data name="Quest" xml:space="preserve">
+    <value>Quest</value>
+    <comment>loc:[]07A612034A051547C94B7BB1DCF9935B</comment>
   </data>
   <data name="ProvingGrounds" xml:space="preserve">
     <value>Proving Grounds</value>
@@ -1499,6 +1631,10 @@
   </data>
   <data name="Quest_Story_Empress_Zone01_Template01" xml:space="preserve">
     <value>The Red Throne</value>
+  </data>
+  <data name="Ravager" xml:space="preserve">
+    <value>Corrupted Ravager</value>
+    <comment>loc:[]CC8E9EEC47F0439BEDED4786CB0CB475</comment>
   </data>
   <data name="RavagersLair" xml:space="preserve">
     <value>Ravager's Lair</value>
@@ -2158,6 +2294,9 @@
   <data name="RisingTides" xml:space="preserve">
     <value>Flooding Sewer</value>
   </data>
+  <data name="Rookery" xml:space="preserve">
+    <value>Rookery</value>
+  </data>
   <data name="Root" xml:space="preserve">
     <value>The Root</value>
     <comment>loc:[]41C789C94F451CE2EAB6398C636DE6A4</comment>
@@ -2197,11 +2336,22 @@
   <data name="Shockwire" xml:space="preserve">
     <value>Broken Cable</value>
   </data>
+  <data name="Shrewd" xml:space="preserve">
+    <value>Shrewd</value>
+    <comment>loc:[]7926097B40986DBB40A43896323A2573</comment>
+  </data>
   <data name="SideD" xml:space="preserve">
     <value>Dungeon</value>
   </data>
+  <data name="Siege" xml:space="preserve">
+    <value>Siege</value>
+  </data>
   <data name="SilverGold" xml:space="preserve">
     <value>The Statues</value>
+  </data>
+  <data name="Simulacrum" xml:space="preserve">
+    <value>Simulacrum</value>
+    <comment>loc:[]01A818F547C142FA3E1956922C12B7EB</comment>
   </data>
   <data name="SpectrumNexus" xml:space="preserve">
     <value>Spectrum Nexus</value>
@@ -2239,6 +2389,9 @@
   <data name="TheBackrooms" xml:space="preserve">
     <value>The Backrooms</value>
     <comment>loc:[]053D44924B80AC215F42AEB47FD8C16A</comment>
+  </data>
+  <data name="TheClaw" xml:space="preserve">
+    <value>The Claw</value>
   </data>
   <data name="TheBloodlessThrone" xml:space="preserve">
     <value>The Bloodless Throne</value>
@@ -2793,6 +2946,10 @@
   <data name="WindHollow" xml:space="preserve">
     <value>Flute Tower</value>
   </data>
+  <data name="Wither" xml:space="preserve">
+    <value>Wither</value>
+    <comment>loc:[]785AD2D64D4FE54491F0D29529ECEFD3</comment>
+  </data>
   <data name="WorldBoss" xml:space="preserve">
     <value>World Boss</value>
   </data>
@@ -3275,7 +3432,7 @@
     <comment>loc:[]02A5E0F44F3EC10C09CA398D97C11EF0</comment>
   </data>
   <data name="Leywise" xml:space="preserve">
-    <value></value>
+    <value>Leywise</value>
   </data>
   <data name="MetaGem_BottomFeeder" xml:space="preserve">
     <value>Spirit Feeder</value>

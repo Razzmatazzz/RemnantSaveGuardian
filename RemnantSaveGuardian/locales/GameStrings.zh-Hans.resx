@@ -117,8 +117,20 @@
 	<resheader name="writer">
 		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
 	</resheader>
+	<data name="/Items/Archetypes/Invoker/Engram/Engram_Invoker" xml:space="preserve">
+    <value>祈求者</value>
+  </data>
+	<data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt1" xml:space="preserve">
+		<value>沃尔特的笔记 (1)</value>
+	</data>
+	<data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt2" xml:space="preserve">
+		<value>沃尔特的笔记 (2)</value>
+	</data>
+	<data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt3" xml:space="preserve">
+		<value>沃尔特的笔记 (3)</value>
+	</data>
 	<data name="Abberation" xml:space="preserve">
-    <value>突变</value>
+    <value>畸变</value>
   </data>
 	<data name="Abomination" xml:space="preserve">
     <value>丑恶</value>
@@ -128,6 +140,9 @@
   </data>
 	<data name="AbyssalRift" xml:space="preserve">
     <value>深渊裂隙</value>
+  </data>
+	<data name="AdventureMode" xml:space="preserve">
+    <value>冒险模式</value>
   </data>
 	<data name="Alchemist" xml:space="preserve">
     <value>炼金术师</value>
@@ -404,6 +419,9 @@
   </data>
 	<data name="Archetypes" xml:space="preserve">
     <value>职业</value>
+  </data>
+	<data name="Archetype_Ritualist" xml:space="preserve">
+    <value>祭祀者</value>
   </data>
 	<data name="Archon" xml:space="preserve">
     <value>执政官</value>
@@ -799,7 +817,7 @@
     <value>链锯</value>
   </data>
 	<data name="AsylumHouse" xml:space="preserve">
-    <value>精神病院屋子</value>
+    <value>精神病院</value>
   </data>
 	<data name="AsylumStory" xml:space="preserve">
     <value>精神病院</value>
@@ -835,7 +853,7 @@
     <value>白骨收获者巢穴</value>
   </data>
 	<data name="Boss" xml:space="preserve">
-    <value>世界Boss</value>
+    <value>头目</value>
   </data>
 	<data name="Brabus" xml:space="preserve">
     <value>布拉巴斯</value>
@@ -1062,9 +1080,6 @@
 	<data name="Hunter" xml:space="preserve">
     <value>猎人</value>
   </data>
-	<data name="IAmLegendStory" xml:space="preserve">
-    <value>我是传奇</value>
-  </data>
 	<data name="ImperialGardens" xml:space="preserve">
     <value>皇家花园</value>
   </data>
@@ -1147,13 +1162,16 @@
     <value>丛林</value>
   </data>
 	<data name="KoaraKuri" xml:space="preserve">
-    <value>柯亚拉库里</value>
+    <value>柯亚拉库里巢穴</value>
   </data>
 	<data name="Labyrinth" xml:space="preserve">
     <value>迷宫</value>
   </data>
 	<data name="LabyrinthBackrooms" xml:space="preserve">
-    <value>迷宫后室</value>
+    <value>密室</value>
+  </data>
+	<data name="LabyrinthStory" xml:space="preserve">
+    <value>迷宫</value>
   </data>
 	<data name="LaemirsLyceum" xml:space="preserve">
     <value>莱米尔学院</value>
@@ -1217,6 +1235,9 @@
   </data>
 	<data name="MetaGem_Bulletweaver" xml:space="preserve">
     <value>子弹织造者</value>
+  </data>
+	<data name="MetaGem_ChargedWounds" xml:space="preserve">
+    <value>充能伤痕</value>
   </data>
 	<data name="MetaGem_DeadlyCalm" xml:space="preserve">
     <value>致命的平静</value>
@@ -1302,7 +1323,7 @@
 	<data name="MetaGem_WeaponLord" xml:space="preserve">
     <value>武器之王</value>
   </data>
-	<data name="MiniBoss" xml:space="preserve">
+	<data name="Miniboss" xml:space="preserve">
     <value>小Boss</value>
   </data>
 	<data name="Mods" xml:space="preserve">
@@ -1431,6 +1452,12 @@
 	<data name="Oink" xml:space="preserve">
     <value>胃</value>
   </data>
+	<data name="OneTrueKing" xml:space="preserve">
+    <value>独一真皇</value>
+  </data>
+	<data name="OTK" xml:space="preserve">
+    <value>真皇的苏醒</value>
+  </data>
 	<data name="Overworld" xml:space="preserve">
     <value>地图</value>
   </data>
@@ -1473,6 +1500,9 @@
 	<data name="ProvingGrounds" xml:space="preserve">
     <value>鹤立鸡群</value>
   </data>
+	<data name="Quest" xml:space="preserve">
+    <value>任务</value>
+  </data>
 	<data name="Quests" xml:space="preserve">
     <value>任务</value>
   </data>
@@ -1495,7 +1525,7 @@
     <value>红王座</value>
   </data>
 	<data name="Ravager" xml:space="preserve">
-    <value>劫掠者</value>
+    <value>腐败劫掠者</value>
   </data>
 	<data name="RavagersLair" xml:space="preserve">
     <value>劫掠者的巢穴</value>
@@ -2175,8 +2205,14 @@
 	<data name="SideD" xml:space="preserve">
     <value>地宫</value>
   </data>
+	<data name="Siege" xml:space="preserve">
+		<value>围攻</value>
+	</data>
 	<data name="SilverGold" xml:space="preserve">
     <value>手牵手仙灵雕像</value>
+  </data>
+	<data name="Simulacrum" xml:space="preserve">
+    <value>拟像</value>
   </data>
 	<data name="StagnantManufactory" xml:space="preserve">
     <value>停滞工厂</value>
@@ -3181,7 +3217,7 @@
     <value>雷维斯</value>
   </data>
 	<data name="Preacher" xml:space="preserve">
-    <value>传道士</value>
+    <value>传教士</value>
   </data>
 	<data name="AbandonedRuins" xml:space="preserve">
 		<value>废弃符石</value>

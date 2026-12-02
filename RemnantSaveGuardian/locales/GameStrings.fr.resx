@@ -58,6 +58,18 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="/Items/Archetypes/Invoker/Engram/Engram_Invoker" xml:space="preserve">
+    <value>Convocateur</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt1" xml:space="preserve">
+    <value>Note de Walt (1)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt2" xml:space="preserve">
+    <value>Note de Walt (2)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt3" xml:space="preserve">
+    <value>Note de Walt (3)</value>
+  </data>
   <data name="AbandonedRuins" xml:space="preserve">
     <value>Ruines abandonnées</value>
   </data>
@@ -66,6 +78,9 @@
   </data>
   <data name="AbyssalRift" xml:space="preserve">
     <value>Faille abyssale</value>
+  </data>
+  <data name="AdventureMode" xml:space="preserve">
+    <value>Mode Aventure</value>
   </data>
   <data name="AgronomySector" xml:space="preserve">
     <value>Secteur agronomique</value>
@@ -390,6 +405,9 @@
   </data>
   <data name="Archetypes" xml:space="preserve">
     <value>Archétype</value>
+  </data>
+  <data name="Archetype_Ritualist" xml:space="preserve">
+    <value>Ritualiste</value>
   </data>
   <data name="Archon" xml:space="preserve">
     <value>Archonte</value>
@@ -754,6 +772,9 @@
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>Dents-de-Scie</value>
   </data>
+  <data name="AsylumHouse" xml:space="preserve">
+    <value>L'asile</value>
+  </data>
   <data name="AsylumStory" xml:space="preserve">
     <value>L'asile</value>
   </data>
@@ -841,6 +862,9 @@
   <data name="CouncilTribunal" xml:space="preserve">
     <value>Tribunal du Conseil</value>
   </data>
+  <data name="CryptHidden" xml:space="preserve">
+    <value>Passage secret de la crypte</value>
+  </data>
   <data name="CustodianEye" xml:space="preserve">
     <value>L'Œil du Conservateur</value>
   </data>
@@ -874,6 +898,9 @@
   <data name="EarthenColiseum" xml:space="preserve">
     <value>Colisée de terre</value>
   </data>
+  <data name="ElevatorShaft" xml:space="preserve">
+    <value>Cage d'ascenseur</value>
+  </data>
   <data name="EndairasEnd" xml:space="preserve">
     <value>Fin d'Endaira</value>
   </data>
@@ -885,6 +912,9 @@
   </data>
   <data name="EtherealManor" xml:space="preserve">
     <value>Manoir éthéré</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Événement</value>
   </data>
   <data name="Explorer" xml:space="preserve">
     <value>Explorateur</value>
@@ -903,6 +933,12 @@
   </data>
   <data name="FaithlessThicket" xml:space="preserve">
     <value>Bosquet infidèle</value>
+  </data>
+  <data name="Fester" xml:space="preserve">
+    <value>Nécrose</value>
+  </data>
+  <data name="FieryGraveyard" xml:space="preserve">
+    <value>Cimetière en flammes</value>
   </data>
   <data name="Flautist" xml:space="preserve">
     <value>Nexus de la Racine</value>
@@ -949,6 +985,9 @@
   <data name="Hatchery" xml:space="preserve">
     <value>Premier ancêtre</value>
   </data>
+  <data name="Home" xml:space="preserve">
+    <value>Base</value>
+  </data>
   <data name="Hunter" xml:space="preserve">
     <value>Chasseur</value>
   </data>
@@ -964,11 +1003,17 @@
   <data name="InfestedAbyss" xml:space="preserve">
     <value>Abîme infesté</value>
   </data>
+  <data name="Injectable" xml:space="preserve">
+    <value>Événement aléatoire</value>
+  </data>
   <data name="Invader" xml:space="preserve">
     <value>Envahisseur</value>
   </data>
   <data name="Ironborough" xml:space="preserve">
     <value>Ferbourg</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Objet</value>
   </data>
   <data name="Item_HiddenContainer_Material_Engram_Alchemist" xml:space="preserve">
     <value>Alchimiste</value>
@@ -1009,8 +1054,20 @@
   <data name="KaeulasRest" xml:space="preserve">
     <value>Repos de Kaeula</value>
   </data>
+  <data name="KoaraKuri" xml:space="preserve">
+    <value>Nid de koara-kuri</value>
+  </data>
   <data name="KoaraKuriNest" xml:space="preserve">
     <value>Nid de koara-kuri</value>
+  </data>
+  <data name="Labyrinth" xml:space="preserve">
+    <value>Labyrinthe</value>
+  </data>
+  <data name="LabyrinthBackrooms" xml:space="preserve">
+    <value>Arrière-salles</value>
+  </data>
+  <data name="LabyrinthStory" xml:space="preserve">
+    <value>Labyrinthe</value>
   </data>
   <data name="LemarkDistrict" xml:space="preserve">
     <value>Quartier des Lemark</value>
@@ -1020,6 +1077,9 @@
   </data>
   <data name="Lighthouse" xml:space="preserve">
     <value>Phare délabré</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Emplacement</value>
   </data>
   <data name="LogisticsBridge" xml:space="preserve">
     <value>Passerelle logistique</value>
@@ -1039,6 +1099,9 @@
   <data name="MaleficPalace" xml:space="preserve">
     <value>Palais maléfique</value>
   </data>
+  <data name="Mantagora" xml:space="preserve">
+    <value>Mantagore</value>
+  </data>
   <data name="ManyFaces" xml:space="preserve">
     <value>Corruption</value>
   </data>
@@ -1050,6 +1113,9 @@
   </data>
   <data name="Medic" xml:space="preserve">
     <value>Médecin</value>
+  </data>
+  <data name="Merchant" xml:space="preserve">
+    <value>Marchand</value>
   </data>
   <data name="MetaGem_Bandit" xml:space="preserve">
     <value>Armure de bandit</value>
@@ -1068,6 +1134,9 @@
   </data>
   <data name="MetaGem_Bulletweaver" xml:space="preserve">
     <value>Tisse-balles</value>
+  </data>
+  <data name="MetaGem_ChargedWounds" xml:space="preserve">
+    <value>Blessures chargées</value>
   </data>
   <data name="MetaGem_DeadlyCalm" xml:space="preserve">
     <value>Silence de mort</value>
@@ -1243,6 +1312,9 @@
   <data name="MetaGem_WeaponLord" xml:space="preserve">
     <value>Maître d'armes</value>
   </data>
+  <data name="Miniboss" xml:space="preserve">
+    <value>Mini-boss</value>
+  </data>
   <data name="Mods" xml:space="preserve">
     <value>Mods</value>
   </data>
@@ -1375,11 +1447,23 @@
   <data name="NerudGuardian" xml:space="preserve">
     <value>Sha'Hala : Protecteur spectral de N'Erud</value>
   </data>
+  <data name="NightWeaver" xml:space="preserve">
+    <value>Tisse-Nuit</value>
+  </data>
+  <data name="Nimue" xml:space="preserve">
+    <value>Nimuë</value>
+  </data>
   <data name="NimuesRetreat" xml:space="preserve">
     <value>Retraite de Nimuë</value>
   </data>
+  <data name="OilField" xml:space="preserve">
+    <value>Champ pétrolifère</value>
+  </data>
   <data name="Oink" xml:space="preserve">
     <value>Dévoreur</value>
+  </data>
+  <data name="OneTrueKing" xml:space="preserve">
+    <value>Le Vrai Roi</value>
   </data>
   <data name="OraclesRefuge" xml:space="preserve">
     <value>Refuge de l'Oracle</value>
@@ -1398,6 +1482,12 @@
   </data>
   <data name="PostulantsParlor" xml:space="preserve">
     <value>Salon du Postulant</value>
+  </data>
+  <data name="Preacher" xml:space="preserve">
+    <value>Prédicateur</value>
+  </data>
+  <data name="Quest" xml:space="preserve">
+    <value>Quête</value>
   </data>
   <data name="Quests" xml:space="preserve">
     <value>Quête</value>
@@ -1419,6 +1509,9 @@
   </data>
   <data name="Quest_Story_Empress_Zone01_Template01" xml:space="preserve">
     <value>Trône rouge</value>
+  </data>
+  <data name="Ravager" xml:space="preserve">
+    <value>Ravageur corrompu</value>
   </data>
   <data name="RavagersLair" xml:space="preserve">
     <value>Repaire du Ravageur</value>
@@ -2188,6 +2281,9 @@
   <data name="Ritualist" xml:space="preserve">
     <value>Ritualiste</value>
   </data>
+  <data name="Rookery" xml:space="preserve">
+    <value>La corbeautière</value>
+  </data>
   <data name="Root" xml:space="preserve">
     <value>La Racine</value>
   </data>
@@ -2227,6 +2323,15 @@
   <data name="ShiftingSoldier" xml:space="preserve">
     <value>Le Gardien de pierre</value>
   </data>
+  <data name="Shrewd" xml:space="preserve">
+    <value>Malin</value>
+  </data>
+  <data name="Siege" xml:space="preserve">
+    <value>Assaut</value>
+  </data>
+  <data name="Simulacrum" xml:space="preserve">
+    <value>Simulacre</value>
+  </data>
   <data name="SpectrumNexus" xml:space="preserve">
     <value>Nexus du spectre</value>
   </data>
@@ -2235,6 +2340,9 @@
   </data>
   <data name="StoreRoom" xml:space="preserve">
     <value>La progéniture</value>
+  </data>
+  <data name="Story" xml:space="preserve">
+    <value>Histoire</value>
   </data>
   <data name="Summoner" xml:space="preserve">
     <value>Invocateur</value>
@@ -2256,6 +2364,9 @@
   </data>
   <data name="TheChimney" xml:space="preserve">
     <value>Cheminées</value>
+  </data>
+  <data name="TheClaw" xml:space="preserve">
+    <value>La Griffe</value>
   </data>
   <data name="TheConvergence" xml:space="preserve">
     <value>La Convergence</value>
@@ -2793,6 +2904,9 @@
   </data>
   <data name="Witch" xml:space="preserve">
     <value>Sorcière des profondeurs</value>
+  </data>
+  <data name="Wither" xml:space="preserve">
+    <value>Flétrissure</value>
   </data>
   <data name="WitheredNecropolis" xml:space="preserve">
     <value>Nécropole flétrie</value>

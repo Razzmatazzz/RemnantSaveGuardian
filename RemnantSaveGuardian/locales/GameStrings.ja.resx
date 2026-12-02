@@ -58,14 +58,35 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="/Items/Archetypes/Invoker/Engram/Engram_Invoker" xml:space="preserve">
+    <value>起動者</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt1" xml:space="preserve">
+    <value>ウォルトのメモ (1)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt2" xml:space="preserve">
+    <value>ウォルトのメモ (2)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt3" xml:space="preserve">
+    <value>ウォルトのメモ (3)</value>
+  </data>
   <data name="AbandonedRuins" xml:space="preserve">
     <value>廃墟</value>
+  </data>
+  <data name="Abberation" xml:space="preserve">
+    <value>異常個体</value>
+  </data>
+  <data name="Abomination" xml:space="preserve">
+    <value>忌まわしき者</value>
   </data>
   <data name="AboveBelow" xml:space="preserve">
     <value>執行人</value>
   </data>
   <data name="AbyssalRift" xml:space="preserve">
     <value>深層の割れ目</value>
+  </data>
+  <data name="AdventureMode" xml:space="preserve">
+    <value>アドベンチャーモード</value>
   </data>
   <data name="AgronomySector" xml:space="preserve">
     <value>作物学セクター</value>
@@ -393,6 +414,9 @@
   </data>
   <data name="Archetypes" xml:space="preserve">
     <value>アーキタイプ</value>
+  </data>
+  <data name="Archetype_Ritualist" xml:space="preserve">
+    <value>儀式師</value>
   </data>
   <data name="Archon" xml:space="preserve">
     <value>アルコーン</value>
@@ -763,6 +787,9 @@
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>縦びきのこ</value>
   </data>
+  <data name="AsylumHouse" xml:space="preserve">
+    <value>保護施設</value>
+  </data>
   <data name="AsylumStory" xml:space="preserve">
     <value>保護施設</value>
   </data>
@@ -795,6 +822,9 @@
   </data>
   <data name="BloodmoonAltar" xml:space="preserve">
     <value>ブラッドムーンの祭壇</value>
+  </data>
+  <data name="Boss" xml:space="preserve">
+    <value>ボス</value>
   </data>
   <data name="Brabus" xml:space="preserve">
     <value>ブラバス</value>
@@ -856,6 +886,9 @@
   <data name="CouncilTribunal" xml:space="preserve">
     <value>評議会の法廷</value>
   </data>
+  <data name="CryptHidden" xml:space="preserve">
+    <value>地下墓所の隠し通路</value>
+  </data>
   <data name="CustodianEye" xml:space="preserve">
     <value>カストディアンの眼</value>
   </data>
@@ -898,6 +931,9 @@
   <data name="EarthenColiseum" xml:space="preserve">
     <value>土のコロシアム</value>
   </data>
+  <data name="ElevatorShaft" xml:space="preserve">
+    <value>エレベーターシャフト</value>
+  </data>
   <data name="EndairasEnd" xml:space="preserve">
     <value>エンダイラの果て</value>
   </data>
@@ -909,6 +945,9 @@
   </data>
   <data name="EtherealManor" xml:space="preserve">
     <value>幽体の荘園</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>イベント</value>
   </data>
   <data name="Explorer" xml:space="preserve">
     <value>探検家</value>
@@ -933,6 +972,12 @@
   </data>
   <data name="FaithlessThicket" xml:space="preserve">
     <value>不実なやぶ</value>
+  </data>
+  <data name="Fester" xml:space="preserve">
+    <value>化膿</value>
+  </data>
+  <data name="FieryGraveyard" xml:space="preserve">
+    <value>燃える墓地</value>
   </data>
   <data name="Flautist" xml:space="preserve">
     <value>ルートの中核</value>
@@ -979,6 +1024,9 @@
   <data name="Hatchery" xml:space="preserve">
     <value>プリモジニター</value>
   </data>
+  <data name="Home" xml:space="preserve">
+    <value>拠点</value>
+  </data>
   <data name="Hunter" xml:space="preserve">
     <value>ハンター</value>
   </data>
@@ -994,11 +1042,17 @@
   <data name="InfestedAbyss" xml:space="preserve">
     <value>群棲する深淵</value>
   </data>
+  <data name="Injectable" xml:space="preserve">
+    <value>ランダムイベント</value>
+  </data>
   <data name="Invader" xml:space="preserve">
     <value>侵入者</value>
   </data>
   <data name="Ironborough" xml:space="preserve">
     <value>鉄の自治</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>アイテム</value>
   </data>
   <data name="Item_HiddenContainer_Material_Engram_Alchemist" xml:space="preserve">
     <value>錬金術師</value>
@@ -1039,17 +1093,35 @@
   <data name="KaeulasRest" xml:space="preserve">
     <value>カエウラの休息</value>
   </data>
+  <data name="KoaraKuri" xml:space="preserve">
+    <value>コアラ・クリ・ネスト</value>
+  </data>
   <data name="KoaraKuriNest" xml:space="preserve">
     <value>コアラ・クリ・ネスト</value>
   </data>
+  <data name="Labyrinth" xml:space="preserve">
+    <value>ラビリンス</value>
+  </data>
+  <data name="LabyrinthBackrooms" xml:space="preserve">
+    <value>バックルーム</value>
+  </data>
+  <data name="LabyrinthStory" xml:space="preserve">
+    <value>ラビリンス</value>
+  </data>
   <data name="LemarkDistrict" xml:space="preserve">
     <value>レマーク地区</value>
+  </data>
+  <data name="Leywise" xml:space="preserve">
+    <value>レイワイズ</value>
   </data>
   <data name="Library" xml:space="preserve">
     <value>萎縮</value>
   </data>
   <data name="Lighthouse" xml:space="preserve">
     <value>放棄された灯台</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>場所</value>
   </data>
   <data name="LogisticsBridge" xml:space="preserve">
     <value>輸送用の橋</value>
@@ -1066,6 +1138,9 @@
   <data name="MaleficPalace" xml:space="preserve">
     <value>不吉な宮殿</value>
   </data>
+  <data name="Mantagora" xml:space="preserve">
+    <value>マンタゴーラ</value>
+  </data>
   <data name="ManyFaces" xml:space="preserve">
     <value>破壊者</value>
   </data>
@@ -1077,6 +1152,12 @@
   </data>
   <data name="Medic" xml:space="preserve">
     <value>メディック</value>
+  </data>
+  <data name="Meidra" xml:space="preserve">
+    <value>メイドラ</value>
+  </data>
+  <data name="Merchant" xml:space="preserve">
+    <value>商人</value>
   </data>
   <data name="MetaGem_Bandit" xml:space="preserve">
     <value>盗賊</value>
@@ -1095,6 +1176,9 @@
   </data>
   <data name="MetaGem_Bulletweaver" xml:space="preserve">
     <value>バレットウィーバー</value>
+  </data>
+  <data name="MetaGem_ChargedWounds" xml:space="preserve">
+    <value>傷ついた心</value>
   </data>
   <data name="MetaGem_DeadlyCalm" xml:space="preserve">
     <value>無風状態</value>
@@ -1273,6 +1357,9 @@
   <data name="MetaGem_WeaponLord" xml:space="preserve">
     <value>ウェポンロード</value>
   </data>
+  <data name="Miniboss" xml:space="preserve">
+    <value>ミニボス</value>
+  </data>
   <data name="Mods" xml:space="preserve">
     <value>モッド</value>
   </data>
@@ -1405,17 +1492,32 @@
   <data name="NerudGuardian" xml:space="preserve">
     <value>シャハラ：ネルードの妖霊守護者</value>
   </data>
+  <data name="NightWeaver" xml:space="preserve">
+    <value>ナイトウィーバー</value>
+  </data>
+  <data name="Nimue" xml:space="preserve">
+    <value>ニムエ</value>
+  </data>
   <data name="NimuesRetreat" xml:space="preserve">
     <value>ニムエの隠れ家</value>
   </data>
+  <data name="OilField" xml:space="preserve">
+    <value>油田</value>
+  </data>
   <data name="Oink" xml:space="preserve">
     <value>ゴルジュ</value>
+  </data>
+  <data name="OneTrueKing" xml:space="preserve">
+    <value>真なる唯一の王</value>
   </data>
   <data name="OneTrueKingStory" xml:space="preserve">
     <value>目覚めし王</value>
   </data>
   <data name="OraclesRefuge" xml:space="preserve">
     <value>オラクルの避難</value>
+  </data>
+  <data name="OTK" xml:space="preserve">
+    <value>目覚めし王</value>
   </data>
   <data name="PalaceOfTheOneTrueKing" xml:space="preserve">
     <value>真なる唯一の王の宮殿</value>
@@ -1432,8 +1534,14 @@
   <data name="PostulantsParlor" xml:space="preserve">
     <value>聖職志願者の間</value>
   </data>
+  <data name="Preacher" xml:space="preserve">
+    <value>説教者</value>
+  </data>
   <data name="ProvingGrounds" xml:space="preserve">
     <value>性能試験場</value>
+  </data>
+  <data name="Quest" xml:space="preserve">
+    <value>クエスト</value>
   </data>
   <data name="Quests" xml:space="preserve">
     <value>クエスト</value>
@@ -1455,6 +1563,9 @@
   </data>
   <data name="Quest_Story_Empress_Zone01_Template01" xml:space="preserve">
     <value>赤い玉座</value>
+  </data>
+  <data name="Ravager" xml:space="preserve">
+    <value>腐敗したラヴェジャー</value>
   </data>
   <data name="RavagersLair" xml:space="preserve">
     <value>ラヴェジャーの巣</value>
@@ -2230,6 +2341,9 @@
   <data name="Ritualist" xml:space="preserve">
     <value>儀式師</value>
   </data>
+  <data name="Rookery" xml:space="preserve">
+    <value>カラスの営巣地</value>
+  </data>
   <data name="Root" xml:space="preserve">
     <value>ルート</value>
   </data>
@@ -2269,6 +2383,15 @@
   <data name="ShiftingSoldier" xml:space="preserve">
     <value>ストーンウォーデン</value>
   </data>
+  <data name="Shrewd" xml:space="preserve">
+    <value>鋭敏</value>
+  </data>
+  <data name="Siege" xml:space="preserve">
+    <value>包囲</value>
+  </data>
+  <data name="Simulacrum" xml:space="preserve">
+    <value>シミュラークラム</value>
+  </data>
   <data name="SpectrumNexus" xml:space="preserve">
     <value>残像の中核</value>
   </data>
@@ -2304,6 +2427,9 @@
   </data>
   <data name="TheChimney" xml:space="preserve">
     <value>煙突</value>
+  </data>
+  <data name="TheClaw" xml:space="preserve">
+    <value>巨大な機械の爪</value>
   </data>
   <data name="TheConvergence" xml:space="preserve">
     <value>収束</value>
@@ -2874,6 +3000,9 @@
   </data>
   <data name="Witch" xml:space="preserve">
     <value>沈んだ魔女</value>
+  </data>
+  <data name="Wither" xml:space="preserve">
+    <value>ウィザー</value>
   </data>
   <data name="WitheredNecropolis" xml:space="preserve">
     <value>さびれた共同墓地</value>

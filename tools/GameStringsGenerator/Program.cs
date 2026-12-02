@@ -97,14 +97,16 @@ var pins = ReadPins(neutralDoc);
 
 // The app looks strings up by the game's asset names, and resx lookups are case-sensitive. If a key
 // matches a game asset except for case (e.g. Ring_LighthouseKeepersRing vs the game's
-// Ring_LightHouseKeepersRing), rename it to the game's casing in every file.
+// Ring_LightHouseKeepersRing), rename it to the game's casing in every file. Pinned keys are left
+// alone: some are looked up by other names that only look like asset names, such as the
+// NightWeaver event in game.json (the game's asset is Nightweaver).
 var renames = new Dictionary<string, string>(StringComparer.Ordinal);
 if (!opts.SkipEnglish)
 {
     var neutralNames = neutral.Select(n => n.Name).ToHashSet(StringComparer.Ordinal);
     foreach (var (name, _) in neutral)
     {
-        if (!assetsByName.TryGetValue(name, out var paths)) continue;
+        if (pins.ContainsKey(name) || !assetsByName.TryGetValue(name, out var paths)) continue;
         var assetNames = paths.Select(p => Path.GetFileNameWithoutExtension(p)).Distinct(StringComparer.Ordinal).ToList();
         if (assetNames.Contains(name, StringComparer.Ordinal) || assetNames.Count != 1) continue;
         if (!neutralNames.Contains(assetNames[0])) renames[name] = assetNames[0];

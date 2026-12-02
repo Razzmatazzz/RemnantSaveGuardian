@@ -58,14 +58,35 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="/Items/Archetypes/Invoker/Engram/Engram_Invoker" xml:space="preserve">
+    <value>Колдун</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt1" xml:space="preserve">
+    <value>Записка Вальта (1)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt2" xml:space="preserve">
+    <value>Записка Вальта (2)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt3" xml:space="preserve">
+    <value>Записка Вальта (3)</value>
+  </data>
   <data name="AbandonedRuins" xml:space="preserve">
     <value>Заброшенные руины</value>
+  </data>
+  <data name="Abberation" xml:space="preserve">
+    <value>Искажение</value>
+  </data>
+  <data name="Abomination" xml:space="preserve">
+    <value>Мерзость</value>
   </data>
   <data name="AboveBelow" xml:space="preserve">
     <value>Палач</value>
   </data>
   <data name="AbyssalRift" xml:space="preserve">
     <value>Разлом бездны</value>
+  </data>
+  <data name="AdventureMode" xml:space="preserve">
+    <value>Режим «Приключение»</value>
   </data>
   <data name="AgronomySector" xml:space="preserve">
     <value>Аграрный сектор</value>
@@ -390,6 +411,9 @@
   </data>
   <data name="Archetypes" xml:space="preserve">
     <value>Класс</value>
+  </data>
+  <data name="Archetype_Ritualist" xml:space="preserve">
+    <value>Мастер обрядов</value>
   </data>
   <data name="Archon" xml:space="preserve">
     <value>Архонт</value>
@@ -754,6 +778,9 @@
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>Пила</value>
   </data>
+  <data name="AsylumHouse" xml:space="preserve">
+    <value>Лечебница</value>
+  </data>
   <data name="AsylumStory" xml:space="preserve">
     <value>Лечебница</value>
   </data>
@@ -786,6 +813,9 @@
   </data>
   <data name="BloodmoonAltar" xml:space="preserve">
     <value>Алтарь Кровавой Луны</value>
+  </data>
+  <data name="Boss" xml:space="preserve">
+    <value>Босс</value>
   </data>
   <data name="Brabus" xml:space="preserve">
     <value>Брабус</value>
@@ -847,6 +877,9 @@
   <data name="CouncilTribunal" xml:space="preserve">
     <value>Суд Совета</value>
   </data>
+  <data name="CryptHidden" xml:space="preserve">
+    <value>Тайный проход склепа</value>
+  </data>
   <data name="CustodianEye" xml:space="preserve">
     <value>Око Покровителя</value>
   </data>
@@ -889,6 +922,9 @@
   <data name="EarthenColiseum" xml:space="preserve">
     <value>Земляной стадион</value>
   </data>
+  <data name="ElevatorShaft" xml:space="preserve">
+    <value>Шахта лифта</value>
+  </data>
   <data name="EndairasEnd" xml:space="preserve">
     <value>Тупик Эндайры</value>
   </data>
@@ -900,6 +936,9 @@
   </data>
   <data name="EtherealManor" xml:space="preserve">
     <value>Потусторонний особняк</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Событие</value>
   </data>
   <data name="Explorer" xml:space="preserve">
     <value>Исследователь</value>
@@ -924,6 +963,12 @@
   </data>
   <data name="FaithlessThicket" xml:space="preserve">
     <value>Вероломные заросли</value>
+  </data>
+  <data name="Fester" xml:space="preserve">
+    <value>Нагноение</value>
+  </data>
+  <data name="FieryGraveyard" xml:space="preserve">
+    <value>Пылающее кладбище</value>
   </data>
   <data name="Flautist" xml:space="preserve">
     <value>Сплетение Корня</value>
@@ -970,6 +1015,9 @@
   <data name="Hatchery" xml:space="preserve">
     <value>Прародитель</value>
   </data>
+  <data name="Home" xml:space="preserve">
+    <value>База</value>
+  </data>
   <data name="Hunter" xml:space="preserve">
     <value>Охотник</value>
   </data>
@@ -985,11 +1033,17 @@
   <data name="InfestedAbyss" xml:space="preserve">
     <value>Заражённая бездна</value>
   </data>
+  <data name="Injectable" xml:space="preserve">
+    <value>Случайное событие</value>
+  </data>
   <data name="Invader" xml:space="preserve">
     <value>Захватчик</value>
   </data>
   <data name="Ironborough" xml:space="preserve">
     <value>Айронборо</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Предмет</value>
   </data>
   <data name="Item_HiddenContainer_Material_Engram_Alchemist" xml:space="preserve">
     <value>Алхимик</value>
@@ -1030,17 +1084,35 @@
   <data name="KaeulasRest" xml:space="preserve">
     <value>Покой Кеулы</value>
   </data>
+  <data name="KoaraKuri" xml:space="preserve">
+    <value>Гнездо коара-кури</value>
+  </data>
   <data name="KoaraKuriNest" xml:space="preserve">
     <value>Гнездо коара-кури</value>
   </data>
+  <data name="Labyrinth" xml:space="preserve">
+    <value>Лабиринт</value>
+  </data>
+  <data name="LabyrinthBackrooms" xml:space="preserve">
+    <value>Служебные помещения</value>
+  </data>
+  <data name="LabyrinthStory" xml:space="preserve">
+    <value>Лабиринт</value>
+  </data>
   <data name="LemarkDistrict" xml:space="preserve">
     <value>Квартал Лемарков</value>
+  </data>
+  <data name="Leywise" xml:space="preserve">
+    <value>Лейвайз</value>
   </data>
   <data name="Library" xml:space="preserve">
     <value>Атрофия</value>
   </data>
   <data name="Lighthouse" xml:space="preserve">
     <value>Старинный маяк</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Зона</value>
   </data>
   <data name="LogisticsBridge" xml:space="preserve">
     <value>Грузовой мост</value>
@@ -1057,6 +1129,9 @@
   <data name="MaleficPalace" xml:space="preserve">
     <value>Дворец пагубы</value>
   </data>
+  <data name="Mantagora" xml:space="preserve">
+    <value>Мантагора</value>
+  </data>
   <data name="ManyFaces" xml:space="preserve">
     <value>Осквернение</value>
   </data>
@@ -1068,6 +1143,12 @@
   </data>
   <data name="Medic" xml:space="preserve">
     <value>Медик</value>
+  </data>
+  <data name="Meidra" xml:space="preserve">
+    <value>Мейдра</value>
+  </data>
+  <data name="Merchant" xml:space="preserve">
+    <value>Обмен</value>
   </data>
   <data name="MetaGem_Bandit" xml:space="preserve">
     <value>Бандит</value>
@@ -1086,6 +1167,9 @@
   </data>
   <data name="MetaGem_Bulletweaver" xml:space="preserve">
     <value>Ткач пуль</value>
+  </data>
+  <data name="MetaGem_ChargedWounds" xml:space="preserve">
+    <value>Заряженные раны</value>
   </data>
   <data name="MetaGem_DeadlyCalm" xml:space="preserve">
     <value>Смертельное спокойствие</value>
@@ -1264,6 +1348,9 @@
   <data name="MetaGem_WeaponLord" xml:space="preserve">
     <value>Владыка оружия</value>
   </data>
+  <data name="Miniboss" xml:space="preserve">
+    <value>Мини-босс</value>
+  </data>
   <data name="Mods" xml:space="preserve">
     <value>Модуль</value>
   </data>
@@ -1396,17 +1483,32 @@
   <data name="NerudGuardian" xml:space="preserve">
     <value>Ша'хала, призрачный страж Н'еруда</value>
   </data>
+  <data name="NightWeaver" xml:space="preserve">
+    <value>Ночная Ткачиха</value>
+  </data>
+  <data name="Nimue" xml:space="preserve">
+    <value>Нимуэ</value>
+  </data>
   <data name="NimuesRetreat" xml:space="preserve">
     <value>Убежище Нимуэ</value>
   </data>
+  <data name="OilField" xml:space="preserve">
+    <value>Нефтяное месторождение</value>
+  </data>
   <data name="Oink" xml:space="preserve">
     <value>Обжора</value>
+  </data>
+  <data name="OneTrueKing" xml:space="preserve">
+    <value>Истинный король</value>
   </data>
   <data name="OneTrueKingStory" xml:space="preserve">
     <value>Пробуждённый король</value>
   </data>
   <data name="OraclesRefuge" xml:space="preserve">
     <value>Убежище оракула</value>
+  </data>
+  <data name="OTK" xml:space="preserve">
+    <value>Пробуждённый король</value>
   </data>
   <data name="PalaceOfTheOneTrueKing" xml:space="preserve">
     <value>Дворец Истинного короля</value>
@@ -1423,8 +1525,14 @@
   <data name="PostulantsParlor" xml:space="preserve">
     <value>Зал Послушника</value>
   </data>
+  <data name="Preacher" xml:space="preserve">
+    <value>Проповедник</value>
+  </data>
   <data name="ProvingGrounds" xml:space="preserve">
     <value>Истинный талант</value>
+  </data>
+  <data name="Quest" xml:space="preserve">
+    <value>Задание</value>
   </data>
   <data name="Quests" xml:space="preserve">
     <value>Задание</value>
@@ -1446,6 +1554,9 @@
   </data>
   <data name="Quest_Story_Empress_Zone01_Template01" xml:space="preserve">
     <value>Красный трон</value>
+  </data>
+  <data name="Ravager" xml:space="preserve">
+    <value>Оскверненный Разоритель</value>
   </data>
   <data name="RavagersLair" xml:space="preserve">
     <value>Логово Разорителя</value>
@@ -2215,6 +2326,9 @@
   <data name="Ritualist" xml:space="preserve">
     <value>Мастер обрядов</value>
   </data>
+  <data name="Rookery" xml:space="preserve">
+    <value>Гнездовье</value>
+  </data>
   <data name="Root" xml:space="preserve">
     <value>Корень</value>
   </data>
@@ -2254,6 +2368,15 @@
   <data name="ShiftingSoldier" xml:space="preserve">
     <value>Каменный страж</value>
   </data>
+  <data name="Shrewd" xml:space="preserve">
+    <value>Прозорливость</value>
+  </data>
+  <data name="Siege" xml:space="preserve">
+    <value>Осада</value>
+  </data>
+  <data name="Simulacrum" xml:space="preserve">
+    <value>Симулякр</value>
+  </data>
   <data name="SpectrumNexus" xml:space="preserve">
     <value>Спектральное сплетение</value>
   </data>
@@ -2289,6 +2412,9 @@
   </data>
   <data name="TheChimney" xml:space="preserve">
     <value>Дымоход</value>
+  </data>
+  <data name="TheClaw" xml:space="preserve">
+    <value>Клешня</value>
   </data>
   <data name="TheConvergence" xml:space="preserve">
     <value>Слияние</value>
@@ -2853,6 +2979,9 @@
   </data>
   <data name="Witch" xml:space="preserve">
     <value>Утопленная ведьма</value>
+  </data>
+  <data name="Wither" xml:space="preserve">
+    <value>Иссушение</value>
   </data>
   <data name="WitheredNecropolis" xml:space="preserve">
     <value>Обветшалый некрополь</value>

@@ -93,7 +93,9 @@ Each run also tidies the files:
 - **Key casing.** Resx lookups are case-sensitive and the app looks items up by their game asset
   name, so a key that matches a game asset except for case is renamed to the game's casing in every
   file (e.g. `Ring_LighthouseKeepersRing` → `Ring_LightHouseKeepersRing`). Update
-  `GameStrings.Designer.cs` to match, or let Visual Studio regenerate it.
+  `GameStrings.Designer.cs` to match, or let Visual Studio regenerate it. Pinned keys are never
+  renamed, so pin a key whose casing must stay as it is (e.g. the `NightWeaver` event, which
+  `game.json` spells differently from the game's `Nightweaver` asset).
 - **Duplicates.** Repeated entries, including names that differ from an English key only in case,
   are collapsed into one, keeping a non-empty value. A single translation whose name differs from
   the English key only in case is renamed to match, since it would otherwise never be found.
