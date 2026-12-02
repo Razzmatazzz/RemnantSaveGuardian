@@ -61,6 +61,15 @@
   <data name="/Items/Archetypes/Invoker/Engram/Engram_Invoker" xml:space="preserve">
     <value>起動者</value>
   </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt1" xml:space="preserve">
+    <value>ウォルトのメモ (1)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt2" xml:space="preserve">
+    <value>ウォルトのメモ (2)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt3" xml:space="preserve">
+    <value>ウォルトのメモ (3)</value>
+  </data>
   <data name="AbandonedRuins" xml:space="preserve">
     <value>廃墟</value>
   </data>
@@ -877,6 +886,9 @@
   <data name="CouncilTribunal" xml:space="preserve">
     <value>評議会の法廷</value>
   </data>
+  <data name="CryptHidden" xml:space="preserve">
+    <value>地下墓所の隠し通路</value>
+  </data>
   <data name="CustodianEye" xml:space="preserve">
     <value>カストディアンの眼</value>
   </data>
@@ -919,6 +931,9 @@
   <data name="EarthenColiseum" xml:space="preserve">
     <value>土のコロシアム</value>
   </data>
+  <data name="ElevatorShaft" xml:space="preserve">
+    <value>エレベーターシャフト</value>
+  </data>
   <data name="EndairasEnd" xml:space="preserve">
     <value>エンダイラの果て</value>
   </data>
@@ -930,6 +945,9 @@
   </data>
   <data name="EtherealManor" xml:space="preserve">
     <value>幽体の荘園</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>イベント</value>
   </data>
   <data name="Explorer" xml:space="preserve">
     <value>探検家</value>
@@ -957,6 +975,9 @@
   </data>
   <data name="Fester" xml:space="preserve">
     <value>化膿</value>
+  </data>
+  <data name="FieryGraveyard" xml:space="preserve">
+    <value>燃える墓地</value>
   </data>
   <data name="Flautist" xml:space="preserve">
     <value>ルートの中核</value>
@@ -1003,6 +1024,9 @@
   <data name="Hatchery" xml:space="preserve">
     <value>プリモジニター</value>
   </data>
+  <data name="Home" xml:space="preserve">
+    <value>拠点</value>
+  </data>
   <data name="Hunter" xml:space="preserve">
     <value>ハンター</value>
   </data>
@@ -1017,6 +1041,9 @@
   </data>
   <data name="InfestedAbyss" xml:space="preserve">
     <value>群棲する深淵</value>
+  </data>
+  <data name="Injectable" xml:space="preserve">
+    <value>ランダムイベント</value>
   </data>
   <data name="Invader" xml:space="preserve">
     <value>侵入者</value>
@@ -1330,6 +1357,9 @@
   <data name="MetaGem_WeaponLord" xml:space="preserve">
     <value>ウェポンロード</value>
   </data>
+  <data name="Miniboss" xml:space="preserve">
+    <value>ミニボス</value>
+  </data>
   <data name="Mods" xml:space="preserve">
     <value>モッド</value>
   </data>
@@ -1470,6 +1500,9 @@
   </data>
   <data name="NimuesRetreat" xml:space="preserve">
     <value>ニムエの隠れ家</value>
+  </data>
+  <data name="OilField" xml:space="preserve">
+    <value>油田</value>
   </data>
   <data name="Oink" xml:space="preserve">
     <value>ゴルジュ</value>
@@ -2308,6 +2341,9 @@
   <data name="Ritualist" xml:space="preserve">
     <value>儀式師</value>
   </data>
+  <data name="Rookery" xml:space="preserve">
+    <value>カラスの営巣地</value>
+  </data>
   <data name="Root" xml:space="preserve">
     <value>ルート</value>
   </data>
@@ -2350,6 +2386,9 @@
   <data name="Shrewd" xml:space="preserve">
     <value>鋭敏</value>
   </data>
+  <data name="Siege" xml:space="preserve">
+    <value>包囲</value>
+  </data>
   <data name="Simulacrum" xml:space="preserve">
     <value>シミュラークラム</value>
   </data>
@@ -2388,6 +2427,9 @@
   </data>
   <data name="TheChimney" xml:space="preserve">
     <value>煙突</value>
+  </data>
+  <data name="TheClaw" xml:space="preserve">
+    <value>巨大な機械の爪</value>
   </data>
   <data name="TheConvergence" xml:space="preserve">
     <value>収束</value>

@@ -61,6 +61,15 @@
   <data name="/Items/Archetypes/Invoker/Engram/Engram_Invoker" xml:space="preserve">
     <value>Invocador</value>
   </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt1" xml:space="preserve">
+    <value>Nota do Walt (1)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt2" xml:space="preserve">
+    <value>Nota do Walt (2)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt3" xml:space="preserve">
+    <value>Nota do Walt (3)</value>
+  </data>
   <data name="AbandonedRuins" xml:space="preserve">
     <value>Ruínas Abandonadas</value>
   </data>
@@ -859,6 +868,9 @@
   <data name="CouncilTribunal" xml:space="preserve">
     <value>Tribunal do Conselho</value>
   </data>
+  <data name="CryptHidden" xml:space="preserve">
+    <value>Passagem Oculta da Cripta</value>
+  </data>
   <data name="CustodianEye" xml:space="preserve">
     <value>O Olho de Vigia</value>
   </data>
@@ -892,6 +904,9 @@
   <data name="EarthenColiseum" xml:space="preserve">
     <value>Coliseu Terreno</value>
   </data>
+  <data name="ElevatorShaft" xml:space="preserve">
+    <value>Poço do Elevador</value>
+  </data>
   <data name="EndairasEnd" xml:space="preserve">
     <value>Fim de Endaira</value>
   </data>
@@ -903,6 +918,9 @@
   </data>
   <data name="EtherealManor" xml:space="preserve">
     <value>Mansão Etérea</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Evento</value>
   </data>
   <data name="Explorer" xml:space="preserve">
     <value>Explorador</value>
@@ -924,6 +942,9 @@
   </data>
   <data name="Fester" xml:space="preserve">
     <value>Apodrecimento</value>
+  </data>
+  <data name="FieryGraveyard" xml:space="preserve">
+    <value>Cemitério em Chamas</value>
   </data>
   <data name="Flautist" xml:space="preserve">
     <value>Nexo da Raiz</value>
@@ -970,6 +991,9 @@
   <data name="Hatchery" xml:space="preserve">
     <value>Primogênito</value>
   </data>
+  <data name="Home" xml:space="preserve">
+    <value>Base</value>
+  </data>
   <data name="Hunter" xml:space="preserve">
     <value>Caçador</value>
   </data>
@@ -984,6 +1008,9 @@
   </data>
   <data name="InfestedAbyss" xml:space="preserve">
     <value>Abismo Infestado</value>
+  </data>
+  <data name="Injectable" xml:space="preserve">
+    <value>Evento Aleatório</value>
   </data>
   <data name="Invader" xml:space="preserve">
     <value>Errante</value>
@@ -1282,6 +1309,9 @@
   <data name="MetaGem_WeaponLord" xml:space="preserve">
     <value>Senhor das Armas</value>
   </data>
+  <data name="Miniboss" xml:space="preserve">
+    <value>Minichefe</value>
+  </data>
   <data name="Mods" xml:space="preserve">
     <value>Mod de Arma</value>
   </data>
@@ -1410,6 +1440,9 @@
   </data>
   <data name="NimuesRetreat" xml:space="preserve">
     <value>Retiro da Nimue</value>
+  </data>
+  <data name="OilField" xml:space="preserve">
+    <value>Campo de Petróleo</value>
   </data>
   <data name="Oink" xml:space="preserve">
     <value>Ravina</value>
@@ -2236,6 +2269,9 @@
   <data name="Ritualist" xml:space="preserve">
     <value>Ritualista</value>
   </data>
+  <data name="Rookery" xml:space="preserve">
+    <value>O Viveiro</value>
+  </data>
   <data name="Root" xml:space="preserve">
     <value>A Raiz</value>
   </data>
@@ -2278,6 +2314,9 @@
   <data name="Shrewd" xml:space="preserve">
     <value>Perspicácia</value>
   </data>
+  <data name="Siege" xml:space="preserve">
+    <value>Cerco</value>
+  </data>
   <data name="Simulacrum" xml:space="preserve">
     <value>Simulacro</value>
   </data>
@@ -2316,6 +2355,9 @@
   </data>
   <data name="TheChimney" xml:space="preserve">
     <value>A Chaminé</value>
+  </data>
+  <data name="TheClaw" xml:space="preserve">
+    <value>A Garra</value>
   </data>
   <data name="TheConvergence" xml:space="preserve">
     <value>A Convergência</value>

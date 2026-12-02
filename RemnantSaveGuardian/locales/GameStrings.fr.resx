@@ -61,6 +61,15 @@
   <data name="/Items/Archetypes/Invoker/Engram/Engram_Invoker" xml:space="preserve">
     <value>Convocateur</value>
   </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt1" xml:space="preserve">
+    <value>Note de Walt (1)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt2" xml:space="preserve">
+    <value>Note de Walt (2)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt3" xml:space="preserve">
+    <value>Note de Walt (3)</value>
+  </data>
   <data name="AbandonedRuins" xml:space="preserve">
     <value>Ruines abandonnées</value>
   </data>
@@ -853,6 +862,9 @@
   <data name="CouncilTribunal" xml:space="preserve">
     <value>Tribunal du Conseil</value>
   </data>
+  <data name="CryptHidden" xml:space="preserve">
+    <value>Passage secret de la crypte</value>
+  </data>
   <data name="CustodianEye" xml:space="preserve">
     <value>L'Œil du Conservateur</value>
   </data>
@@ -886,6 +898,9 @@
   <data name="EarthenColiseum" xml:space="preserve">
     <value>Colisée de terre</value>
   </data>
+  <data name="ElevatorShaft" xml:space="preserve">
+    <value>Cage d'ascenseur</value>
+  </data>
   <data name="EndairasEnd" xml:space="preserve">
     <value>Fin d'Endaira</value>
   </data>
@@ -897,6 +912,9 @@
   </data>
   <data name="EtherealManor" xml:space="preserve">
     <value>Manoir éthéré</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Événement</value>
   </data>
   <data name="Explorer" xml:space="preserve">
     <value>Explorateur</value>
@@ -918,6 +936,9 @@
   </data>
   <data name="Fester" xml:space="preserve">
     <value>Nécrose</value>
+  </data>
+  <data name="FieryGraveyard" xml:space="preserve">
+    <value>Cimetière en flammes</value>
   </data>
   <data name="Flautist" xml:space="preserve">
     <value>Nexus de la Racine</value>
@@ -964,6 +985,9 @@
   <data name="Hatchery" xml:space="preserve">
     <value>Premier ancêtre</value>
   </data>
+  <data name="Home" xml:space="preserve">
+    <value>Base</value>
+  </data>
   <data name="Hunter" xml:space="preserve">
     <value>Chasseur</value>
   </data>
@@ -978,6 +1002,9 @@
   </data>
   <data name="InfestedAbyss" xml:space="preserve">
     <value>Abîme infesté</value>
+  </data>
+  <data name="Injectable" xml:space="preserve">
+    <value>Événement aléatoire</value>
   </data>
   <data name="Invader" xml:space="preserve">
     <value>Envahisseur</value>
@@ -1285,6 +1312,9 @@
   <data name="MetaGem_WeaponLord" xml:space="preserve">
     <value>Maître d'armes</value>
   </data>
+  <data name="Miniboss" xml:space="preserve">
+    <value>Mini-boss</value>
+  </data>
   <data name="Mods" xml:space="preserve">
     <value>Mods</value>
   </data>
@@ -1425,6 +1455,9 @@
   </data>
   <data name="NimuesRetreat" xml:space="preserve">
     <value>Retraite de Nimuë</value>
+  </data>
+  <data name="OilField" xml:space="preserve">
+    <value>Champ pétrolifère</value>
   </data>
   <data name="Oink" xml:space="preserve">
     <value>Dévoreur</value>
@@ -2248,6 +2281,9 @@
   <data name="Ritualist" xml:space="preserve">
     <value>Ritualiste</value>
   </data>
+  <data name="Rookery" xml:space="preserve">
+    <value>La corbeautière</value>
+  </data>
   <data name="Root" xml:space="preserve">
     <value>La Racine</value>
   </data>
@@ -2290,6 +2326,9 @@
   <data name="Shrewd" xml:space="preserve">
     <value>Malin</value>
   </data>
+  <data name="Siege" xml:space="preserve">
+    <value>Assaut</value>
+  </data>
   <data name="Simulacrum" xml:space="preserve">
     <value>Simulacre</value>
   </data>
@@ -2301,6 +2340,9 @@
   </data>
   <data name="StoreRoom" xml:space="preserve">
     <value>La progéniture</value>
+  </data>
+  <data name="Story" xml:space="preserve">
+    <value>Histoire</value>
   </data>
   <data name="Summoner" xml:space="preserve">
     <value>Invocateur</value>
@@ -2322,6 +2364,9 @@
   </data>
   <data name="TheChimney" xml:space="preserve">
     <value>Cheminées</value>
+  </data>
+  <data name="TheClaw" xml:space="preserve">
+    <value>La Griffe</value>
   </data>
   <data name="TheConvergence" xml:space="preserve">
     <value>La Convergence</value>

@@ -3094,7 +3094,7 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Story: N&apos;Erud.
+        ///   Looks up a localized string similar to {Story}: {World_Nerud}.
         /// </summary>
         public static string IAmLegendStory {
             get {

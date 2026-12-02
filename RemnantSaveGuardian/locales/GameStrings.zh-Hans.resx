@@ -120,6 +120,15 @@
 	<data name="/Items/Archetypes/Invoker/Engram/Engram_Invoker" xml:space="preserve">
     <value>祈求者</value>
   </data>
+	<data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt1" xml:space="preserve">
+		<value>沃尔特的笔记 (1)</value>
+	</data>
+	<data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt2" xml:space="preserve">
+		<value>沃尔特的笔记 (2)</value>
+	</data>
+	<data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt3" xml:space="preserve">
+		<value>沃尔特的笔记 (3)</value>
+	</data>
 	<data name="Abberation" xml:space="preserve">
     <value>畸变</value>
   </data>
@@ -1070,9 +1079,6 @@
   </data>
 	<data name="Hunter" xml:space="preserve">
     <value>猎人</value>
-  </data>
-	<data name="IAmLegendStory" xml:space="preserve">
-    <value>我是传奇</value>
   </data>
 	<data name="ImperialGardens" xml:space="preserve">
     <value>皇家花园</value>
@@ -2199,6 +2205,9 @@
 	<data name="SideD" xml:space="preserve">
     <value>地宫</value>
   </data>
+	<data name="Siege" xml:space="preserve">
+		<value>围攻</value>
+	</data>
 	<data name="SilverGold" xml:space="preserve">
     <value>手牵手仙灵雕像</value>
   </data>

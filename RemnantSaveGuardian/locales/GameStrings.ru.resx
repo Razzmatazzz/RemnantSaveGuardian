@@ -61,6 +61,15 @@
   <data name="/Items/Archetypes/Invoker/Engram/Engram_Invoker" xml:space="preserve">
     <value>Колдун</value>
   </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt1" xml:space="preserve">
+    <value>Записка Вальта (1)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt2" xml:space="preserve">
+    <value>Записка Вальта (2)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt3" xml:space="preserve">
+    <value>Записка Вальта (3)</value>
+  </data>
   <data name="AbandonedRuins" xml:space="preserve">
     <value>Заброшенные руины</value>
   </data>
@@ -868,6 +877,9 @@
   <data name="CouncilTribunal" xml:space="preserve">
     <value>Суд Совета</value>
   </data>
+  <data name="CryptHidden" xml:space="preserve">
+    <value>Тайный проход склепа</value>
+  </data>
   <data name="CustodianEye" xml:space="preserve">
     <value>Око Покровителя</value>
   </data>
@@ -910,6 +922,9 @@
   <data name="EarthenColiseum" xml:space="preserve">
     <value>Земляной стадион</value>
   </data>
+  <data name="ElevatorShaft" xml:space="preserve">
+    <value>Шахта лифта</value>
+  </data>
   <data name="EndairasEnd" xml:space="preserve">
     <value>Тупик Эндайры</value>
   </data>
@@ -921,6 +936,9 @@
   </data>
   <data name="EtherealManor" xml:space="preserve">
     <value>Потусторонний особняк</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Событие</value>
   </data>
   <data name="Explorer" xml:space="preserve">
     <value>Исследователь</value>
@@ -948,6 +966,9 @@
   </data>
   <data name="Fester" xml:space="preserve">
     <value>Нагноение</value>
+  </data>
+  <data name="FieryGraveyard" xml:space="preserve">
+    <value>Пылающее кладбище</value>
   </data>
   <data name="Flautist" xml:space="preserve">
     <value>Сплетение Корня</value>
@@ -994,6 +1015,9 @@
   <data name="Hatchery" xml:space="preserve">
     <value>Прародитель</value>
   </data>
+  <data name="Home" xml:space="preserve">
+    <value>База</value>
+  </data>
   <data name="Hunter" xml:space="preserve">
     <value>Охотник</value>
   </data>
@@ -1008,6 +1032,9 @@
   </data>
   <data name="InfestedAbyss" xml:space="preserve">
     <value>Заражённая бездна</value>
+  </data>
+  <data name="Injectable" xml:space="preserve">
+    <value>Случайное событие</value>
   </data>
   <data name="Invader" xml:space="preserve">
     <value>Захватчик</value>
@@ -1321,6 +1348,9 @@
   <data name="MetaGem_WeaponLord" xml:space="preserve">
     <value>Владыка оружия</value>
   </data>
+  <data name="Miniboss" xml:space="preserve">
+    <value>Мини-босс</value>
+  </data>
   <data name="Mods" xml:space="preserve">
     <value>Модуль</value>
   </data>
@@ -1461,6 +1491,9 @@
   </data>
   <data name="NimuesRetreat" xml:space="preserve">
     <value>Убежище Нимуэ</value>
+  </data>
+  <data name="OilField" xml:space="preserve">
+    <value>Нефтяное месторождение</value>
   </data>
   <data name="Oink" xml:space="preserve">
     <value>Обжора</value>
@@ -2293,6 +2326,9 @@
   <data name="Ritualist" xml:space="preserve">
     <value>Мастер обрядов</value>
   </data>
+  <data name="Rookery" xml:space="preserve">
+    <value>Гнездовье</value>
+  </data>
   <data name="Root" xml:space="preserve">
     <value>Корень</value>
   </data>
@@ -2335,6 +2371,9 @@
   <data name="Shrewd" xml:space="preserve">
     <value>Прозорливость</value>
   </data>
+  <data name="Siege" xml:space="preserve">
+    <value>Осада</value>
+  </data>
   <data name="Simulacrum" xml:space="preserve">
     <value>Симулякр</value>
   </data>
@@ -2373,6 +2412,9 @@
   </data>
   <data name="TheChimney" xml:space="preserve">
     <value>Дымоход</value>
+  </data>
+  <data name="TheClaw" xml:space="preserve">
+    <value>Клешня</value>
   </data>
   <data name="TheConvergence" xml:space="preserve">
     <value>Слияние</value>

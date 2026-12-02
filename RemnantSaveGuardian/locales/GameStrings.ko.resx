@@ -120,6 +120,15 @@
   <data name="/Items/Archetypes/Invoker/Engram/Engram_Invoker" xml:space="preserve">
     <value>인보커</value>
   </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt1" xml:space="preserve">
+    <value>월트의 쪽지 (1)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt2" xml:space="preserve">
+    <value>월트의 쪽지 (2)</value>
+  </data>
+  <data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt3" xml:space="preserve">
+    <value>월트의 쪽지 (3)</value>
+  </data>
   <data name="AbandonedRuins" xml:space="preserve">
     <value>버려진 폐허</value>
   </data>
@@ -951,6 +960,9 @@
   <data name="CrimsonHarvest" xml:space="preserve">
     <value>화형</value>
   </data>
+  <data name="CryptHidden" xml:space="preserve">
+    <value>지하 묘지의 숨겨진 통로</value>
+  </data>
   <data name="CustodianEye" xml:space="preserve">
     <value>관리인의 눈</value>
   </data>
@@ -989,6 +1001,9 @@
   </data>
   <data name="EarthenColiseum" xml:space="preserve">
     <value>지구 대경기장</value>
+  </data>
+  <data name="ElevatorShaft" xml:space="preserve">
+    <value>엘리베이터 통로</value>
   </data>
   <data name="EmpressStory" xml:space="preserve">
     <value>영원의 여제</value>
@@ -1049,6 +1064,9 @@
   </data>
   <data name="Fester" xml:space="preserve">
     <value>농양</value>
+  </data>
+  <data name="FieryGraveyard" xml:space="preserve">
+    <value>불타는 묘지</value>
   </data>
   <data name="Foesaken Quarter" xml:space="preserve">
     <value>버림받은 구역</value>
@@ -1488,6 +1506,9 @@
   <data name="NimuesRetreat" xml:space="preserve">
     <value>니므에의 은신처</value>
   </data>
+  <data name="OilField" xml:space="preserve">
+    <value>유전</value>
+  </data>
   <data name="Oink" xml:space="preserve">
     <value>고르게</value>
   </data>
@@ -1722,6 +1743,9 @@
   <data name="Ring_WiredInhibitor" xml:space="preserve">
     <value>유선 억제기</value>
   </data>
+  <data name="Rookery" xml:space="preserve">
+    <value>까마귀 떼 숲</value>
+  </data>
   <data name="RootMadness" xml:space="preserve">
     <value>감염된 심연</value>
   </data>
@@ -1733,6 +1757,9 @@
   </data>
   <data name="Shrewd" xml:space="preserve">
     <value>슈르드</value>
+  </data>
+  <data name="Siege" xml:space="preserve">
+    <value>공성</value>
   </data>
   <data name="Simulacrum" xml:space="preserve">
     <value>모조품</value>
@@ -1751,6 +1778,9 @@
   </data>
   <data name="TheBloodlessThrone" xml:space="preserve">
     <value>핏줄 없는 왕좌</value>
+  </data>
+  <data name="TheClaw" xml:space="preserve">
+    <value>거대한 집게</value>
   </data>
   <data name="TheConvergence" xml:space="preserve">
     <value>융합</value>

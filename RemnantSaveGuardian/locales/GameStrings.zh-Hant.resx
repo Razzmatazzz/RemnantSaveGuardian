@@ -117,6 +117,15 @@
 	<resheader name="writer">
 		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
 	</resheader>
+	<data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt1" xml:space="preserve">
+		<value>沃爾特的筆記 (1)</value>
+	</data>
+	<data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt2" xml:space="preserve">
+		<value>沃爾特的筆記 (2)</value>
+	</data>
+	<data name="/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt3" xml:space="preserve">
+		<value>沃爾特的筆記 (3)</value>
+	</data>
 	<data name="AbandonedRuins" xml:space="preserve">
     <value>Abandoned Ruins</value>
     <comment />
@@ -1567,6 +1576,9 @@
     <value>佐曦的戒指</value>
     <comment />
   </data>
+	<data name="Rookery" xml:space="preserve">
+		<value>烏鴉群棲地</value>
+	</data>
 	<data name="Root" xml:space="preserve">
     <value>根蔓</value>
     <comment />
@@ -1606,6 +1618,9 @@
     <value>副本</value>
     <comment />
   </data>
+	<data name="Siege" xml:space="preserve">
+		<value>圍攻</value>
+	</data>
 	<data name="SilverGold" xml:space="preserve">
     <value>手牽手仙靈雕像</value>
     <comment />
@@ -2528,9 +2543,6 @@
 	</data>
 	<data name="WailingField" xml:space="preserve">
 		<value>慟哭之地</value>
-	</data>
-	<data name="IAmLegendStory" xml:space="preserve">
-		<value>達拉裟靈魂火種故事</value>
 	</data>
 	<data name="Ring_RingOfTheDamned" xml:space="preserve">
 		<value>詛咒之戒</value>

@@ -1172,7 +1172,7 @@
     <value>Hunter</value>
   </data>
   <data name="IAmLegendStory" xml:space="preserve">
-    <value>Story: N'Erud</value>
+    <value>{Story}: {World_Nerud}</value>
   </data>
   <data name="ImperialGardens" xml:space="preserve">
     <value>Imperial Gardens</value>
