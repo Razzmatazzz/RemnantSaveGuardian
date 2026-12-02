@@ -128,6 +128,9 @@
 	<data name="AbyssalRift" xml:space="preserve">
     <value>深淵裂隙</value>
   </data>
+	<data name="AdventureMode" xml:space="preserve">
+    <value>冒險模式</value>
+  </data>
 	<data name="Alchemist" xml:space="preserve">
     <value>煉金術師</value>
     <comment />
@@ -694,6 +697,9 @@
     <value>科亞拉庫里巢穴</value>
     <comment />
   </data>
+	<data name="LabyrinthStory" xml:space="preserve">
+    <value>迷宮</value>
+  </data>
 	<data name="LaemirsLyceum" xml:space="preserve">
     <value>萊米爾利克</value>
     <comment />
@@ -914,6 +920,9 @@
   </data>
 	<data name="PhantomWasteland" xml:space="preserve">
     <value>幽影荒原</value>
+  </data>
+	<data name="Quest" xml:space="preserve">
+    <value>任務</value>
   </data>
 	<data name="Quest_Item_Extermination_AICore" xml:space="preserve">
     <value>記憶核心Ⅱ</value>
@@ -1600,6 +1609,9 @@
 	<data name="SilverGold" xml:space="preserve">
     <value>手牽手仙靈雕像</value>
     <comment />
+  </data>
+	<data name="Simulacrum" xml:space="preserve">
+    <value>擬像</value>
   </data>
 	<data name="StoreRoom" xml:space="preserve">
     <value>幼體</value>
@@ -2404,7 +2416,7 @@
 		<value>迷宫後室</value>
 	</data>
 	<data name="Labyrinth" xml:space="preserve">
-		<value>迷宫</value>
+		<value>迷宮</value>
 	</data>
 	<data name="RedPrince" xml:space="preserve">
 		<value>紅王子</value>
@@ -2488,7 +2500,7 @@
 		<value>腐敗港灣</value>
 	</data>
 	<data name="Boss" xml:space="preserve">
-		<value>世界王</value>
+		<value>首領</value>
 	</data>
 	<data name="CryptHidden" xml:space="preserve">
 		<value>隱藏的地穴-橫躺棺材</value>
@@ -2497,7 +2509,7 @@
 		<value>煙囪</value>
 	</data>
 	<data name="Location" xml:space="preserve">
-		<value>地區</value>
+		<value>位置</value>
 	</data>
 	<data name="Mantagora" xml:space="preserve">
 		<value>曼陀羅</value>

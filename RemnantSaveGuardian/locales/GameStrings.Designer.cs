@@ -61,11 +61,65 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Invoker.
+        /// </summary>
+        public static string _Items_Archetypes_Invoker_Engram_Engram_Invoker {
+            get {
+                return ResourceManager.GetString("/Items/Archetypes/Invoker/Engram/Engram_Invoker", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Walt&apos;s Note (1).
+        /// </summary>
+        public static string _Quests_Quest_Story_DLC2_LoreItem_BP_Pan_Interactive_Note_Walt1 {
+            get {
+                return ResourceManager.GetString("/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt1", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Walt&apos;s Note (2).
+        /// </summary>
+        public static string _Quests_Quest_Story_DLC2_LoreItem_BP_Pan_Interactive_Note_Walt2 {
+            get {
+                return ResourceManager.GetString("/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Walt&apos;s Note (3).
+        /// </summary>
+        public static string _Quests_Quest_Story_DLC2_LoreItem_BP_Pan_Interactive_Note_Walt3 {
+            get {
+                return ResourceManager.GetString("/Quests/Quest_Story_DLC2/LoreItem_BP/Pan_Interactive_Note_Walt3", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Abandoned Ruins.
         /// </summary>
         public static string AbandonedRuins {
             get {
                 return ResourceManager.GetString("AbandonedRuins", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Aberration.
+        /// </summary>
+        public static string Abberation {
+            get {
+                return ResourceManager.GetString("Abberation", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Abomination.
+        /// </summary>
+        public static string Abomination {
+            get {
+                return ResourceManager.GetString("Abomination", resourceCulture);
             }
         }
         
@@ -84,6 +138,15 @@ namespace RemnantSaveGuardian.locales {
         public static string AbyssalRift {
             get {
                 return ResourceManager.GetString("AbyssalRift", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Adventure Mode.
+        /// </summary>
+        public static string AdventureMode {
+            get {
+                return ResourceManager.GetString("AdventureMode", resourceCulture);
             }
         }
         
@@ -948,6 +1011,15 @@ namespace RemnantSaveGuardian.locales {
         public static string AncientCanopyStory {
             get {
                 return ResourceManager.GetString("AncientCanopyStory", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Ritualist.
+        /// </summary>
+        public static string Archetype_Ritualist {
+            get {
+                return ResourceManager.GetString("Archetype_Ritualist", resourceCulture);
             }
         }
         
@@ -2160,6 +2232,15 @@ namespace RemnantSaveGuardian.locales {
         /// <summary>
         ///   Looks up a localized string similar to The Asylum.
         /// </summary>
+        public static string AsylumHouse {
+            get {
+                return ResourceManager.GetString("AsylumHouse", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The Asylum.
+        /// </summary>
         public static string AsylumStory {
             get {
                 return ResourceManager.GetString("AsylumStory", resourceCulture);
@@ -2271,6 +2352,15 @@ namespace RemnantSaveGuardian.locales {
         public static string BoneHarvesterLair {
             get {
                 return ResourceManager.GetString("BoneHarvesterLair", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Boss.
+        /// </summary>
+        public static string Boss {
+            get {
+                return ResourceManager.GetString("Boss", resourceCulture);
             }
         }
         
@@ -2491,6 +2581,15 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Hidden Crypt Passage.
+        /// </summary>
+        public static string CryptHidden {
+            get {
+                return ResourceManager.GetString("CryptHidden", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to The Custodian&apos;s Eye.
         /// </summary>
         public static string CustodianEye {
@@ -2617,6 +2716,15 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Elevator Shaft.
+        /// </summary>
+        public static string ElevatorShaft {
+            get {
+                return ResourceManager.GetString("ElevatorShaft", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to The Eternal Empress.
         /// </summary>
         public static string EmpressStory {
@@ -2658,6 +2766,15 @@ namespace RemnantSaveGuardian.locales {
         public static string EtherealManor {
             get {
                 return ResourceManager.GetString("EtherealManor", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Event.
+        /// </summary>
+        public static string Event {
+            get {
+                return ResourceManager.GetString("Event", resourceCulture);
             }
         }
         
@@ -2757,6 +2874,24 @@ namespace RemnantSaveGuardian.locales {
         public static string FaithlessThicket {
             get {
                 return ResourceManager.GetString("FaithlessThicket", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Fester.
+        /// </summary>
+        public static string Fester {
+            get {
+                return ResourceManager.GetString("Fester", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Fiery Graveyard.
+        /// </summary>
+        public static string FieryGraveyard {
+            get {
+                return ResourceManager.GetString("FieryGraveyard", resourceCulture);
             }
         }
         
@@ -2941,11 +3076,29 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Home.
+        /// </summary>
+        public static string Home {
+            get {
+                return ResourceManager.GetString("Home", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Hunter.
         /// </summary>
         public static string Hunter {
             get {
                 return ResourceManager.GetString("Hunter", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Story: N&apos;Erud.
+        /// </summary>
+        public static string IAmLegendStory {
+            get {
+                return ResourceManager.GetString("IAmLegendStory", resourceCulture);
             }
         }
         
@@ -2982,6 +3135,15 @@ namespace RemnantSaveGuardian.locales {
         public static string InfestedAbyss {
             get {
                 return ResourceManager.GetString("InfestedAbyss", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Injectable.
+        /// </summary>
+        public static string Injectable {
+            get {
+                return ResourceManager.GetString("Injectable", resourceCulture);
             }
         }
         
@@ -3027,6 +3189,15 @@ namespace RemnantSaveGuardian.locales {
         public static string IslandJump {
             get {
                 return ResourceManager.GetString("IslandJump", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Item.
+        /// </summary>
+        public static string Item {
+            get {
+                return ResourceManager.GetString("Item", resourceCulture);
             }
         }
         
@@ -3150,9 +3321,45 @@ namespace RemnantSaveGuardian.locales {
         /// <summary>
         ///   Looks up a localized string similar to Koara Kuri Nest.
         /// </summary>
+        public static string KoaraKuri {
+            get {
+                return ResourceManager.GetString("KoaraKuri", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Koara Kuri Nest.
+        /// </summary>
         public static string KoaraKuriNest {
             get {
                 return ResourceManager.GetString("KoaraKuriNest", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The Labyrinth.
+        /// </summary>
+        public static string Labyrinth {
+            get {
+                return ResourceManager.GetString("Labyrinth", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The Backrooms.
+        /// </summary>
+        public static string LabyrinthBackrooms {
+            get {
+                return ResourceManager.GetString("LabyrinthBackrooms", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The Labyrinth.
+        /// </summary>
+        public static string LabyrinthStory {
+            get {
+                return ResourceManager.GetString("LabyrinthStory", resourceCulture);
             }
         }
         
@@ -3175,7 +3382,7 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Leywise.
         /// </summary>
         public static string Leywise {
             get {
@@ -3207,6 +3414,15 @@ namespace RemnantSaveGuardian.locales {
         public static string LivingStone {
             get {
                 return ResourceManager.GetString("LivingStone", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Location.
+        /// </summary>
+        public static string Location {
+            get {
+                return ResourceManager.GetString("Location", resourceCulture);
             }
         }
         
@@ -3283,6 +3499,15 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Mantagora.
+        /// </summary>
+        public static string Mantagora {
+            get {
+                return ResourceManager.GetString("Mantagora", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Corruptor.
         /// </summary>
         public static string ManyFaces {
@@ -3324,6 +3549,24 @@ namespace RemnantSaveGuardian.locales {
         public static string Medic {
             get {
                 return ResourceManager.GetString("Medic", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Meidra.
+        /// </summary>
+        public static string Meidra {
+            get {
+                return ResourceManager.GetString("Meidra", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Merchant.
+        /// </summary>
+        public static string Merchant {
+            get {
+                return ResourceManager.GetString("Merchant", resourceCulture);
             }
         }
         
@@ -3378,6 +3621,15 @@ namespace RemnantSaveGuardian.locales {
         public static string MetaGem_Bulletweaver {
             get {
                 return ResourceManager.GetString("MetaGem_Bulletweaver", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Charged Wounds.
+        /// </summary>
+        public static string MetaGem_ChargedWounds {
+            get {
+                return ResourceManager.GetString("MetaGem_ChargedWounds", resourceCulture);
             }
         }
         
@@ -3850,6 +4102,15 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Miniboss.
+        /// </summary>
+        public static string Miniboss {
+            get {
+                return ResourceManager.GetString("Miniboss", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Abrasive Rounds.
         /// </summary>
         public static string Mod_AbrasiveRounds {
@@ -4219,11 +4480,29 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Nightweaver.
+        /// </summary>
+        public static string NightWeaver {
+            get {
+                return ResourceManager.GetString("NightWeaver", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Nightweaver&apos;s Web.
         /// </summary>
         public static string Nightweb {
             get {
                 return ResourceManager.GetString("Nightweb", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Nimue.
+        /// </summary>
+        public static string Nimue {
+            get {
+                return ResourceManager.GetString("Nimue", resourceCulture);
             }
         }
         
@@ -4237,11 +4516,29 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Oil Field.
+        /// </summary>
+        public static string OilField {
+            get {
+                return ResourceManager.GetString("OilField", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Gorge.
         /// </summary>
         public static string Oink {
             get {
                 return ResourceManager.GetString("Oink", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The One True King.
+        /// </summary>
+        public static string OneTrueKing {
+            get {
+                return ResourceManager.GetString("OneTrueKing", resourceCulture);
             }
         }
         
@@ -4260,6 +4557,15 @@ namespace RemnantSaveGuardian.locales {
         public static string OraclesRefuge {
             get {
                 return ResourceManager.GetString("OraclesRefuge", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The Awakened King.
+        /// </summary>
+        public static string OTK {
+            get {
+                return ResourceManager.GetString("OTK", resourceCulture);
             }
         }
         
@@ -4327,11 +4633,29 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Preacher.
+        /// </summary>
+        public static string Preacher {
+            get {
+                return ResourceManager.GetString("Preacher", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Proving Grounds.
         /// </summary>
         public static string ProvingGrounds {
             get {
                 return ResourceManager.GetString("ProvingGrounds", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Quest.
+        /// </summary>
+        public static string Quest {
+            get {
+                return ResourceManager.GetString("Quest", resourceCulture);
             }
         }
         
@@ -4413,6 +4737,15 @@ namespace RemnantSaveGuardian.locales {
         public static string Quests {
             get {
                 return ResourceManager.GetString("Quests", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Corrupted Ravager.
+        /// </summary>
+        public static string Ravager {
+            get {
+                return ResourceManager.GetString("Ravager", resourceCulture);
             }
         }
         
@@ -6487,6 +6820,15 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Rookery.
+        /// </summary>
+        public static string Rookery {
+            get {
+                return ResourceManager.GetString("Rookery", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Root.
         /// </summary>
         public static string Root {
@@ -6658,6 +7000,15 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Shrewd.
+        /// </summary>
+        public static string Shrewd {
+            get {
+                return ResourceManager.GetString("Shrewd", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Dungeon.
         /// </summary>
         public static string SideD {
@@ -6667,11 +7018,29 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Siege.
+        /// </summary>
+        public static string Siege {
+            get {
+                return ResourceManager.GetString("Siege", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to The Statues.
         /// </summary>
         public static string SilverGold {
             get {
                 return ResourceManager.GetString("SilverGold", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Simulacrum.
+        /// </summary>
+        public static string Simulacrum {
+            get {
+                return ResourceManager.GetString("Simulacrum", resourceCulture);
             }
         }
         
@@ -6789,6 +7158,15 @@ namespace RemnantSaveGuardian.locales {
         public static string TheChimney {
             get {
                 return ResourceManager.GetString("TheChimney", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The Claw.
+        /// </summary>
+        public static string TheClaw {
+            get {
+                return ResourceManager.GetString("TheClaw", resourceCulture);
             }
         }
         
@@ -8490,6 +8868,15 @@ namespace RemnantSaveGuardian.locales {
         public static string Witch {
             get {
                 return ResourceManager.GetString("Witch", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Wither.
+        /// </summary>
+        public static string Wither {
+            get {
+                return ResourceManager.GetString("Wither", resourceCulture);
             }
         }
         

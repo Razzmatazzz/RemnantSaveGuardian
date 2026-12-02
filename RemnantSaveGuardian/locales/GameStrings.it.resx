@@ -71,7 +71,7 @@
     <value>Il Carnefice</value>
   </data>
   <data name="AdventureMode" xml:space="preserve">
-    <value>Modalità Avventura</value>
+    <value>Modalità avventura</value>
   </data>
   <data name="AbyssalRift" xml:space="preserve">
     <value>Fessura abissale</value>
@@ -89,7 +89,7 @@
     <value>Palazzo e Giullare</value>
   </data>
   <data name="Amulets" xml:space="preserve">
-    <value>Amuleti</value>
+    <value>Amuleto</value>
   </data>
   <data name="AncientCanopyStory" xml:space="preserve">
     <value>Storia: Chioma antica</value>
@@ -518,7 +518,7 @@
     <value>Chioma antica</value>
   </data>
   <data name="Archetypes" xml:space="preserve">
-    <value>Archetipi</value>
+    <value>Archetipo</value>
   </data>
   <data name="Archon" xml:space="preserve">
     <value>Arconte</value>
@@ -923,7 +923,7 @@
     <value>Cinta nano-placcata</value>
   </data>
   <data name="Armor_Leto2" xml:space="preserve">
-    <value>Tipo 2 di Leto</value>
+    <value>Armatura tipo 2 di Leto</value>
   </data>
   <data name="Armor_LodestoneCrown" xml:space="preserve">
     <value>Corona di magnetite</value>
@@ -938,7 +938,7 @@
     <value>Elmo del navigatore</value>
   </data>
   <data name="Armor_Radiant" xml:space="preserve">
-    <value>Radioso</value>
+    <value>Set Armatura radiosa</value>
   </data>
   <data name="Armor_RedPrince" xml:space="preserve">
     <value>Corona del Principe rosso</value>
@@ -965,7 +965,7 @@
     <value>Vera corona cremisi</value>
   </data>
   <data name="Armor_Void" xml:space="preserve">
-    <value>Vuoto</value>
+    <value>Set Armatura del vuoto</value>
   </data>
   <data name="Armor_Warden" xml:space="preserve">
     <value>Guardia</value>
@@ -1007,7 +1007,7 @@
     <value>Palazzo beatifico</value>
   </data>
   <data name="BicentennialMan" xml:space="preserve">
-    <value>Prototipo</value>
+    <value>Il prototipo</value>
   </data>
   <data name="BlackAndWhite" xml:space="preserve">
     <value>Le fiamme</value>
@@ -1079,7 +1079,7 @@
     <value>Penitente straziato</value>
   </data>
   <data name="CoastPig" xml:space="preserve">
-    <value>Piccolo George</value>
+    <value>Piccola gola</value>
   </data>
   <data name="ConsecratedThrone" xml:space="preserve">
     <value>Trono consacrato</value>
@@ -1185,6 +1185,9 @@
   </data>
   <data name="FaeWarriorRing" xml:space="preserve">
     <value>Anello del guerriero Fae</value>
+  </data>
+  <data name="Fester" xml:space="preserve">
+    <value>Infetto</value>
   </data>
   <data name="FieryGraveyard" xml:space="preserve">
     <value>Cimitero in fiamme</value>
@@ -1364,7 +1367,7 @@
     <value>Il Labirinto</value>
   </data>
   <data name="LabyrinthBackrooms" xml:space="preserve">
-    <value>Le Backrooms</value>
+    <value>Le backroom</value>
   </data>
   <data name="LabyrinthStory" xml:space="preserve">
     <value>Il Labirinto</value>
@@ -1385,7 +1388,7 @@
     <value>Angeli piangenti</value>
   </data>
   <data name="Location" xml:space="preserve">
-    <value>Luogo</value>
+    <value>Posizione</value>
   </data>
   <data name="LuminousValeStory" xml:space="preserve">
     <value>Storia: Valle luminosa</value>
@@ -1880,7 +1883,7 @@
     <value>Banco di prova</value>
   </data>
   <data name="Quests" xml:space="preserve">
-    <value>Missioni</value>
+    <value>Missione</value>
   </data>
   <data name="Ravager" xml:space="preserve">
     <value>Predone corrotto</value>
@@ -2054,7 +2057,7 @@
     <value>Orizzonte della ritirata</value>
   </data>
   <data name="Rings" xml:space="preserve">
-    <value>Anelli</value>
+    <value>Anello</value>
   </data>
   <data name="RisingTides" xml:space="preserve">
     <value>Fogna allagata</value>
@@ -3005,7 +3008,7 @@
     <value>Riposo dell'Astropatico</value>
   </data>
   <data name="TheBackrooms" xml:space="preserve">
-    <value>Le Backrooms</value>
+    <value>Le backroom</value>
   </data>
   <data name="TheBloodlessThrone" xml:space="preserve">
     <value>Il trono del senza sangue</value>
@@ -3717,6 +3720,9 @@
   </data>
   <data name="Witch" xml:space="preserve">
     <value>Strega inabissata</value>
+  </data>
+  <data name="Wither" xml:space="preserve">
+    <value>Avvizzimento</value>
   </data>
   <data name="WitheredNecropolis" xml:space="preserve">
     <value>Necropoli appassita</value>

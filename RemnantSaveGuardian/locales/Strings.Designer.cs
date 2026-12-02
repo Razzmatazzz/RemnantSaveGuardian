@@ -79,6 +79,15 @@ namespace RemnantSaveGuardian.locales {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Active save is not valid; backup skipped..
+        /// </summary>
+        public static string Active_save_is_not_valid__backup_skipped_ {
+            get {
+                return ResourceManager.GetString("Active save is not valid; backup skipped.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Adventure.
         /// </summary>
         public static string Adventure {
@@ -516,6 +525,15 @@ namespace RemnantSaveGuardian.locales {
         public static string Game_Folder {
             get {
                 return ResourceManager.GetString("Game Folder", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Game folder not found....
+        /// </summary>
+        public static string Game_folder_not_found___ {
+            get {
+                return ResourceManager.GetString("Game folder not found...", resourceCulture);
             }
         }
         
@@ -984,6 +1002,33 @@ namespace RemnantSaveGuardian.locales {
         public static string Save_Folder {
             get {
                 return ResourceManager.GetString("Save Folder", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Save folder ({folder}) not found; reverting to default..
+        /// </summary>
+        public static string Save_folder___folder___not_found__reverting_to_default_ {
+            get {
+                return ResourceManager.GetString("Save folder ({folder}) not found; reverting to default.", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Save folder not found, creating....
+        /// </summary>
+        public static string Save_folder_not_found__creating___ {
+            get {
+                return ResourceManager.GetString("Save folder not found, creating...", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Save folder not set; reverting to default..
+        /// </summary>
+        public static string Save_folder_not_set__reverting_to_default_ {
+            get {
+                return ResourceManager.GetString("Save folder not set; reverting to default.", resourceCulture);
             }
         }
         

@@ -58,14 +58,26 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="/Items/Archetypes/Invoker/Engram/Engram_Invoker" xml:space="preserve">
+    <value>Aufrufer</value>
+  </data>
   <data name="AbandonedRuins" xml:space="preserve">
     <value>Verlassene Ruinen</value>
+  </data>
+  <data name="Abberation" xml:space="preserve">
+    <value>Abweichung</value>
+  </data>
+  <data name="Abomination" xml:space="preserve">
+    <value>Abschaum!</value>
   </data>
   <data name="AboveBelow" xml:space="preserve">
     <value>Der Henker</value>
   </data>
   <data name="AbyssalRift" xml:space="preserve">
     <value>Abgrundtiefer Riss</value>
+  </data>
+  <data name="AdventureMode" xml:space="preserve">
+    <value>Abenteuermodus</value>
   </data>
   <data name="AgronomySector" xml:space="preserve">
     <value>Agrarsektor</value>
@@ -742,6 +754,9 @@
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>Sägemeister</value>
   </data>
+  <data name="AsylumHouse" xml:space="preserve">
+    <value>Die Irrenanstalt</value>
+  </data>
   <data name="AsylumStory" xml:space="preserve">
     <value>Die Irrenanstalt</value>
   </data>
@@ -958,6 +973,9 @@
   <data name="Ironborough" xml:space="preserve">
     <value>Eisenbezirk</value>
   </data>
+  <data name="Item" xml:space="preserve">
+    <value>Gegenstand</value>
+  </data>
   <data name="Item_HiddenContainer_Material_Engram_Challenger" xml:space="preserve">
     <value>Draufgänger</value>
   </data>
@@ -988,8 +1006,20 @@
   <data name="KaeulasRest" xml:space="preserve">
     <value>Kaeulas Ruhestätte</value>
   </data>
+  <data name="KoaraKuri" xml:space="preserve">
+    <value>Nest der Koara Kuri</value>
+  </data>
   <data name="KoaraKuriNest" xml:space="preserve">
     <value>Nest der Koara Kuri</value>
+  </data>
+  <data name="Labyrinth" xml:space="preserve">
+    <value>Das Labyrinth</value>
+  </data>
+  <data name="LabyrinthBackrooms" xml:space="preserve">
+    <value>Die Hinterzimmer</value>
+  </data>
+  <data name="LabyrinthStory" xml:space="preserve">
+    <value>Das Labyrinth</value>
   </data>
   <data name="LemarkDistrict" xml:space="preserve">
     <value>Lemark-Bezirk</value>
@@ -999,6 +1029,9 @@
   </data>
   <data name="Lighthouse" xml:space="preserve">
     <value>Verfallener Leuchtturm</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Ort</value>
   </data>
   <data name="LogisticsBridge" xml:space="preserve">
     <value>Logistikbrücke</value>
@@ -1027,6 +1060,9 @@
   <data name="Medic" xml:space="preserve">
     <value>Doktor</value>
   </data>
+  <data name="Merchant" xml:space="preserve">
+    <value>Händler</value>
+  </data>
   <data name="MetaGem_Battery" xml:space="preserve">
     <value>Batterie</value>
   </data>
@@ -1041,6 +1077,9 @@
   </data>
   <data name="MetaGem_Bulletweaver" xml:space="preserve">
     <value>Kugelweber</value>
+  </data>
+  <data name="MetaGem_ChargedWounds" xml:space="preserve">
+    <value>Aufgeladene Wunden</value>
   </data>
   <data name="MetaGem_DeadlyCalm" xml:space="preserve">
     <value>Totenstille</value>
@@ -1330,17 +1369,26 @@
   <data name="NerudGuardian" xml:space="preserve">
     <value>Sha’Hala: Der Spektralwächter von N’erud</value>
   </data>
+  <data name="NightWeaver" xml:space="preserve">
+    <value>Nachtweberin</value>
+  </data>
   <data name="NimuesRetreat" xml:space="preserve">
     <value>Nimues Zufluchtsort</value>
   </data>
   <data name="Oink" xml:space="preserve">
     <value>Verschlinger</value>
   </data>
+  <data name="OneTrueKing" xml:space="preserve">
+    <value>Der Einzig Wahre König</value>
+  </data>
   <data name="OneTrueKingStory" xml:space="preserve">
     <value>Der erwachte König</value>
   </data>
   <data name="OraclesRefuge" xml:space="preserve">
     <value>Zuflucht des Orakels</value>
+  </data>
+  <data name="OTK" xml:space="preserve">
+    <value>Der erwachte König</value>
   </data>
   <data name="PalaceOfTheOneTrueKing" xml:space="preserve">
     <value>Palast des Einzig Wahren Königs</value>
@@ -1356,6 +1404,9 @@
   </data>
   <data name="PostulantsParlor" xml:space="preserve">
     <value>Salon des Postulanten</value>
+  </data>
+  <data name="Preacher" xml:space="preserve">
+    <value>Prediger</value>
   </data>
   <data name="ProvingGrounds" xml:space="preserve">
     <value>Bewährungsprobe</value>
@@ -1377,6 +1428,9 @@
   </data>
   <data name="Quest_Story_Empress_Zone01_Template01" xml:space="preserve">
     <value>Der rote Thron</value>
+  </data>
+  <data name="Ravager" xml:space="preserve">
+    <value>Verdorbener Verwüster</value>
   </data>
   <data name="RavagersLair" xml:space="preserve">
     <value>Versteck des Verwüsters</value>
@@ -2173,6 +2227,12 @@
   <data name="ShiftingSoldier" xml:space="preserve">
     <value>Der Steinwächter</value>
   </data>
+  <data name="Shrewd" xml:space="preserve">
+    <value>Phantom der Saat</value>
+  </data>
+  <data name="Simulacrum" xml:space="preserve">
+    <value>Simulakrum</value>
+  </data>
   <data name="SpectrumNexus" xml:space="preserve">
     <value>Spektrum des Nexus</value>
   </data>
@@ -2727,6 +2787,9 @@
   </data>
   <data name="Witch" xml:space="preserve">
     <value>Meereshexe</value>
+  </data>
+  <data name="Wither" xml:space="preserve">
+    <value>Verdorren</value>
   </data>
   <data name="WitheredNecropolis" xml:space="preserve">
     <value>Verwitterte Nekropole</value>

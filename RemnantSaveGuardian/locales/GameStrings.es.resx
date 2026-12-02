@@ -58,14 +58,26 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="/Items/Archetypes/Invoker/Engram/Engram_Invoker" xml:space="preserve">
+    <value>Convocador</value>
+  </data>
   <data name="AbandonedRuins" xml:space="preserve">
     <value>Ruinas abandonadas</value>
+  </data>
+  <data name="Abberation" xml:space="preserve">
+    <value>Aberración</value>
+  </data>
+  <data name="Abomination" xml:space="preserve">
+    <value>Abominación</value>
   </data>
   <data name="AboveBelow" xml:space="preserve">
     <value>El ejecutor</value>
   </data>
   <data name="AbyssalRift" xml:space="preserve">
     <value>Grieta abisal</value>
+  </data>
+  <data name="AdventureMode" xml:space="preserve">
+    <value>Modo Aventura</value>
   </data>
   <data name="AgronomySector" xml:space="preserve">
     <value>Sector de agronomía</value>
@@ -393,6 +405,9 @@
   </data>
   <data name="Archetypes" xml:space="preserve">
     <value>Arquetipo</value>
+  </data>
+  <data name="Archetype_Ritualist" xml:space="preserve">
+    <value>Ritualista</value>
   </data>
   <data name="Archon" xml:space="preserve">
     <value>Arconte</value>
@@ -757,6 +772,9 @@
   <data name="AsylumChainsaw" xml:space="preserve">
     <value>Sierra de hilo</value>
   </data>
+  <data name="AsylumHouse" xml:space="preserve">
+    <value>El manicomio</value>
+  </data>
   <data name="AsylumStory" xml:space="preserve">
     <value>El manicomio</value>
   </data>
@@ -786,6 +804,9 @@
   </data>
   <data name="BloodmoonAltar" xml:space="preserve">
     <value>Altar de la luna de sangre</value>
+  </data>
+  <data name="Boss" xml:space="preserve">
+    <value>Jefe</value>
   </data>
   <data name="BriellasGarden" xml:space="preserve">
     <value>Jardín de Briella</value>
@@ -904,6 +925,9 @@
   <data name="FaithlessThicket" xml:space="preserve">
     <value>Espesura Infiel</value>
   </data>
+  <data name="Fester" xml:space="preserve">
+    <value>Ulceroso</value>
+  </data>
   <data name="ForgottenField" xml:space="preserve">
     <value>Campo Olvidado</value>
   </data>
@@ -961,6 +985,9 @@
   <data name="Ironborough" xml:space="preserve">
     <value>Ferroburgo</value>
   </data>
+  <data name="Item" xml:space="preserve">
+    <value>Objeto</value>
+  </data>
   <data name="Item_HiddenContainer_Material_Engram_Alchemist" xml:space="preserve">
     <value>Alquimista</value>
   </data>
@@ -997,8 +1024,20 @@
   <data name="KaeulasRest" xml:space="preserve">
     <value>Descanso de Kaeula</value>
   </data>
+  <data name="KoaraKuri" xml:space="preserve">
+    <value>Nido de koara kuri</value>
+  </data>
   <data name="KoaraKuriNest" xml:space="preserve">
     <value>Nido de koara kuri</value>
+  </data>
+  <data name="Labyrinth" xml:space="preserve">
+    <value>El laberinto</value>
+  </data>
+  <data name="LabyrinthBackrooms" xml:space="preserve">
+    <value>Las salas traseras</value>
+  </data>
+  <data name="LabyrinthStory" xml:space="preserve">
+    <value>El laberinto</value>
   </data>
   <data name="LemarkDistrict" xml:space="preserve">
     <value>Distrito de Lemark</value>
@@ -1008,6 +1047,9 @@
   </data>
   <data name="Lighthouse" xml:space="preserve">
     <value>Faro abandonado</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Ubicación</value>
   </data>
   <data name="LogisticsBridge" xml:space="preserve">
     <value>Puente de logística</value>
@@ -1027,6 +1069,9 @@
   <data name="MaleficPalace" xml:space="preserve">
     <value>Palacio Maléfico</value>
   </data>
+  <data name="Mantagora" xml:space="preserve">
+    <value>Mantágora</value>
+  </data>
   <data name="ManyFaces" xml:space="preserve">
     <value>Profanador</value>
   </data>
@@ -1038,6 +1083,9 @@
   </data>
   <data name="Medic" xml:space="preserve">
     <value>Médico</value>
+  </data>
+  <data name="Merchant" xml:space="preserve">
+    <value>Mercader</value>
   </data>
   <data name="MetaGem_Bandit" xml:space="preserve">
     <value>Bandido</value>
@@ -1056,6 +1104,9 @@
   </data>
   <data name="MetaGem_Bulletweaver" xml:space="preserve">
     <value>Tejedor de balas</value>
+  </data>
+  <data name="MetaGem_ChargedWounds" xml:space="preserve">
+    <value>Heridas cargadas</value>
   </data>
   <data name="MetaGem_DeadlyCalm" xml:space="preserve">
     <value>Calma mortífera</value>
@@ -1363,17 +1414,26 @@
   <data name="NerudGuardian" xml:space="preserve">
     <value>Sha'Hala: guardián espectral de N'erud</value>
   </data>
+  <data name="NightWeaver" xml:space="preserve">
+    <value>Tejedora Nocturna</value>
+  </data>
   <data name="NimuesRetreat" xml:space="preserve">
     <value>Retiro de Nimue</value>
   </data>
   <data name="Oink" xml:space="preserve">
     <value>Garganta</value>
   </data>
+  <data name="OneTrueKing" xml:space="preserve">
+    <value>El Rey Verdadero</value>
+  </data>
   <data name="OneTrueKingStory" xml:space="preserve">
     <value>El rey despertado</value>
   </data>
   <data name="OraclesRefuge" xml:space="preserve">
     <value>Refugio del oráculo</value>
+  </data>
+  <data name="OTK" xml:space="preserve">
+    <value>El rey despertado</value>
   </data>
   <data name="PalaceOfTheOneTrueKing" xml:space="preserve">
     <value>Palacio del Rey Verdadero</value>
@@ -1390,8 +1450,14 @@
   <data name="PostulantsParlor" xml:space="preserve">
     <value>Salón del Postulante</value>
   </data>
+  <data name="Preacher" xml:space="preserve">
+    <value>Predicador</value>
+  </data>
   <data name="ProvingGrounds" xml:space="preserve">
     <value>Campos de pruebas</value>
+  </data>
+  <data name="Quest" xml:space="preserve">
+    <value>Misión</value>
   </data>
   <data name="Quests" xml:space="preserve">
     <value>Misión</value>
@@ -1413,6 +1479,9 @@
   </data>
   <data name="Quest_Story_Empress_Zone01_Template01" xml:space="preserve">
     <value>El Trono Rojo</value>
+  </data>
+  <data name="Ravager" xml:space="preserve">
+    <value>Saqueador corrupto</value>
   </data>
   <data name="RavagersLair" xml:space="preserve">
     <value>Guarida del Saqueador</value>
@@ -2218,6 +2287,12 @@
   <data name="ShiftingSoldier" xml:space="preserve">
     <value>El guardián de piedra</value>
   </data>
+  <data name="Shrewd" xml:space="preserve">
+    <value>Perspicaz</value>
+  </data>
+  <data name="Simulacrum" xml:space="preserve">
+    <value>Simulacro</value>
+  </data>
   <data name="SpectrumNexus" xml:space="preserve">
     <value>Nexo del espectro</value>
   </data>
@@ -2799,6 +2874,9 @@
   </data>
   <data name="Witch" xml:space="preserve">
     <value>Bruja sumergida</value>
+  </data>
+  <data name="Wither" xml:space="preserve">
+    <value>Marchitar</value>
   </data>
   <data name="WitheredNecropolis" xml:space="preserve">
     <value>Necrópolis marchita</value>
