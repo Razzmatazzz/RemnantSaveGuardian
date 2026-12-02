@@ -132,7 +132,10 @@
             {
                 return null;
             }
-            return $"{Loc.GameT(zone)} ({Loc.T(mode.ToString())})";
+            // Game strings are keyed by location key ("ForlornCoast") or, in older tables, by English name.
+            var key = LocationKeys.FromName(zone);
+            var name = Loc.GameTHas(key) ? Loc.GameT(key) : Loc.GameT(zone);
+            return $"{name} ({Loc.T(mode.ToString())})";
         }
     }
 

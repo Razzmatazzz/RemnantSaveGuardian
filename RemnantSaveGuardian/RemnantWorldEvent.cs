@@ -51,12 +51,19 @@ namespace RemnantSaveGuardian
                 return false;
             }
             var zone = NormalizeZoneName(zoneLabel);
-            return _locations.Skip(1).Any(loc => NormalizeZoneName(loc) == zone);
+            return zone.Length > 0 && _locations.Skip(1).Any(loc => NormalizeZoneName(loc) == zone);
         }
 
-        // game.json and the save don't always agree on a leading "The" or the apostrophe style.
-        private static string NormalizeZoneName(string name) =>
-            Regex.Replace(name.Replace('’', '\'').Trim(), @"^The\s+", "", RegexOptions.IgnoreCase).ToLowerInvariant();
+        /// <summary>
+        /// A form of a zone name that ignores case, spacing, punctuation and a leading "The", so a display
+        /// name ("The Dark Conduit", "Widow's Court") matches both the other spellings game.json uses
+        /// ("Dark Conduit", "Widow’s Court") and the location's key ("TheDarkConduit", "WidowsCourt").
+        /// </summary>
+        private static string NormalizeZoneName(string name)
+        {
+            var key = LocationKeys.FromName(name).ToLowerInvariant();
+            return key.StartsWith("the") && key.Length > 3 ? key.Substring(3) : key;
+        }
         public string Name
         {
             get
