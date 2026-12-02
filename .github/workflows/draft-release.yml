@@ -24,11 +24,25 @@ jobs:
       - name: Find latest build of main
         id: run
         run: |
-          read -r run_id sha < <(gh run list --workflow dotnet-desktop.yml --branch main --event push --status success \
-            --limit 1 --json databaseId,headSha --jq '.[0] | "\(.databaseId) \(.headSha)"')
-          if [ -z "$run_id" ]; then
+          # Filter the runs here rather than with the API's branch/event/status parameters: GitHub serves those
+          # filtered queries from an index that can lag minutes behind, which returns an older build of main.
+          runs=$(gh api "repos/$GH_REPO/actions/workflows/dotnet-desktop.yml/runs?per_page=100" \
+            --jq '[.workflow_runs[] | select(.head_branch == "main" and .event == "push")]')
+          head_sha=$(gh api "repos/$GH_REPO/commits/main" --jq .sha)
+
+          head_status=$(jq -r --arg sha "$head_sha" '[.[] | select(.head_sha == $sha)][0].status // empty' <<< "$runs")
+          if [ -n "$head_status" ] && [ "$head_status" != "completed" ]; then
+            echo "::error::The build of main's latest commit ($head_sha) is still $head_status. Run this again once it finishes."
+            exit 1
+          fi
+
+          read -r run_id sha < <(jq -r '[.[] | select(.conclusion == "success")][0] | "\(.id) \(.head_sha)"' <<< "$runs")
+          if [ -z "$run_id" ] || [ "$run_id" = "null" ]; then
             echo "::error::No successful build of main found."
             exit 1
+          fi
+          if [ "$sha" != "$head_sha" ]; then
+            echo "::warning::main's latest commit ($head_sha) has no successful build; using the build of $sha instead."
           fi
           echo "Using build run $run_id ($sha)"
           echo "id=$run_id" >> "$GITHUB_OUTPUT"
