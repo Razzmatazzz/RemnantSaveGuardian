@@ -42,6 +42,28 @@ namespace RemnantSaveGuardian
                 return Loc.GameT(_type);
             }
         }
+
+        /// <summary>True if the event is in the zone with this English label (as stored in the save).</summary>
+        public bool IsInZone(string? zoneLabel)
+        {
+            if (string.IsNullOrEmpty(zoneLabel))
+            {
+                return false;
+            }
+            var zone = NormalizeZoneName(zoneLabel);
+            return zone.Length > 0 && _locations.Skip(1).Any(loc => NormalizeZoneName(loc) == zone);
+        }
+
+        /// <summary>
+        /// A form of a zone name that ignores case, spacing, punctuation and a leading "The", so a display
+        /// name ("The Dark Conduit", "Widow's Court") matches both the other spellings game.json uses
+        /// ("Dark Conduit", "Widow’s Court") and the location's key ("TheDarkConduit", "WidowsCourt").
+        /// </summary>
+        private static string NormalizeZoneName(string name)
+        {
+            var key = LocationKeys.FromName(name).ToLowerInvariant();
+            return key.StartsWith("the") && key.Length > 3 ? key.Substring(3) : key;
+        }
         public string Name
         {
             get
@@ -1909,6 +1931,19 @@ namespace RemnantSaveGuardian
                 {
                     continue;
                 }
+                var location = string.IsNullOrEmpty(tree.CurrentZone?.Label) ? null : tree.CurrentZone.Label;
+                if (mode == ProcessMode.Campaign)
+                {
+                    character.CampaignLocation = location;
+                }
+                else
+                {
+                    character.AdventureLocation = location;
+                }
+                if (tree == world.ActiveTree)
+                {
+                    character.ActiveMode = mode == ProcessMode.Campaign ? RemnantCharacter.ProcessMode.Campaign : RemnantCharacter.ProcessMode.Adventure;
+                }
                 var areas = SaveArea.FromQuestTree(tree);
                 var questNames = areas.SelectMany(a => a.Events).Select(q => new RemnantWorldEvent(q).RawName).ToHashSet();
                 ProcessEvents(character, areas, noInjectables, mode, questNames);
@@ -1919,6 +1954,10 @@ namespace RemnantSaveGuardian
         {
             var savePath = character.Save.WorldSaves[character.WorldIndex];
             var saveData = RemnantSave.DecompressSave(savePath);
+            // Only the structured reader knows where the player is.
+            character.CampaignLocation = null;
+            character.AdventureLocation = null;
+            character.ActiveMode = null;
     #if DEBUG
             System.IO.File.WriteAllText(savePath.Replace(".sav", ".txt"), System.Text.Encoding.ASCII.GetString(saveData));
     #endif
